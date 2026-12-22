@@ -1,0 +1,545 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="data:,">
+  <title>LANTERN · Higgsfield asset selections</title>
+  <style>:root {
+  color-scheme:dark;
+  --page:#0a0e11;
+  --card:#12181d;
+  --edge:#283036;
+  --line:#334047;
+  --ink:#f5f4f1;
+  --mute:#9eacb4;
+  --amber:#ffc06d;
+  --pick:#8ed7bc;
+  --nav:68px;
+  --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  font:15px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue","Segoe UI",Arial,sans-serif;
+  background:var(--page);
+  color:var(--ink);
+  scroll-padding-top:calc(var(--nav) + 16px);
+}
+*{box-sizing:border-box}
+body,button,input,select,dialog,h1,h2,h3,p,dl,dd,figure{margin:0;padding:0}
+button,input,select,a{font:inherit;color:inherit}
+input,button,select{background:none;border:0}
+button,select,a{cursor:pointer}
+button{display:inline-flex;align-items:center;justify-content:center;gap:7px}
+button:not(:disabled):hover,a:hover{color:var(--amber)}
+button:disabled{opacity:.4;cursor:default}
+a{text-decoration:none}
+svg{width:17px;height:17px;flex-shrink:0;display:block}
+button,a,select{transition:background-color .18s,border-color .18s,color .18s}
+:focus-visible{outline:2px solid var(--amber);outline-offset:2px}
+[hidden]{display:none!important}
+img,video,audio{display:block}
+.inside{width:min(91.66%,1520px);margin:auto}
+.skip{position:fixed;top:-100px;left:12px;padding:12px;background:var(--page);z-index:9}
+.skip:focus{top:8px}
+header{position:relative;isolation:isolate;overflow:hidden;background:#030507}
+header::before,header::after{content:"";position:absolute;inset:0;z-index:-1}
+header::before{
+  inset:0 auto 0 max(24%, 50% - 410px);width:min(72%,1140px);
+  background:url("thumbs/glasswake.jpg") no-repeat center 43%/100% auto;
+  mask-image:linear-gradient(90deg,transparent 0%,#000 37%,#000 86%,transparent 100%)
+}
+header::after{background:linear-gradient(90deg,#05090c 0%,rgba(5,9,12,.93) 20%,transparent 58%,rgba(2,6,9,.03) 72%,#05090c 100%),linear-gradient(0deg,#05090c7d,transparent 35%)}
+header .inside{position:relative;padding-block:clamp(34px,3.35vw,60px) clamp(36px,3.5vw,64px)}
+.brand{display:flex;align-items:center;gap:18px;font:11px/1 var(--mono);color:var(--amber);text-transform:uppercase;letter-spacing:.2em}
+.brand i{height:15px;width:1px;background:#566067}
+.wordmark{display:block;width:150px;height:22px;background:url("thumbs/ident.jpg") no-repeat center/121% auto;mix-blend-mode:screen}
+h1{font-size:clamp(39px,4.65vw,83px);line-height:1.02;letter-spacing:-.049em;font-weight:500;margin-block:22px 14px}
+#totals{display:flex;align-items:center;gap:15px;color:#cad1d5;font-size:15px;letter-spacing:.002em;font-variant-numeric:tabular-nums}
+#totals i{width:3px;height:3px;background:var(--amber);border-radius:50%}
+#totals b{color:#fff;font-weight:500}
+.screen{position:absolute;right:0;bottom:24px;padding:10px 15px;border:1px solid #ffffff52;border-radius:24px;background:#05090cc7;color:#f4f7f8;backdrop-filter:blur(8px);font-size:13px}
+.screen span{font:11px var(--mono);color:#bec9cf;margin-left:4px}
+.screen svg{color:var(--amber);width:14px;height:14px}
+.screen:hover{border-color:var(--amber)}
+nav{position:sticky;z-index:4;top:0;background:#0c1014f5;box-shadow:inset 0 1px #ffffff18,inset 0 -1px var(--edge);backdrop-filter:blur(12px)}
+nav .inside,#categories,.filters,.search,.jump{display:flex;align-items:center}
+nav .inside{justify-content:space-between;height:var(--nav);gap:24px}
+#categories{gap:clamp(16px,2.2vw,36px);height:100%}
+#categories button{gap:8px;height:100%;font-size:14px;color:#b6c1c8;font-weight:500;position:relative;white-space:nowrap}
+#categories button span{font:11px var(--mono);color:#8b9aa4}
+#categories button[aria-pressed=true]{color:var(--amber)}
+#categories button[aria-pressed=true] span{color:inherit}
+#categories button[aria-pressed=true]::after{content:"";position:absolute;bottom:0;height:2px;background:var(--amber);left:0;right:0}
+#categories button:hover{color:white}
+.filters{gap:12px}
+.search,.jump{height:36px;position:relative;border-radius:5px;color:var(--mute);font-size:13px}
+.search{padding-inline:12px;gap:9px;border:1px solid var(--line);background:#151b20}
+.search:hover{border-color:#66767f}
+.search:focus-within{border-color:var(--amber)}
+input{width:clamp(100px,11.5vw,226px);outline:none!important}
+input::placeholder{color:var(--mute)}
+input::-webkit-search-cancel-button{cursor:pointer}
+.loupe svg{width:16px;height:16px}
+kbd{border:1px solid #465158;padding:2px 5px;font:11px var(--mono);border-radius:3px}
+input:not(:placeholder-shown) + kbd{visibility:hidden}
+.jump{color:#c4ccd0}
+.jump svg{position:absolute;right:6px;pointer-events:none;width:14px;height:14px;color:var(--mute)}
+select{appearance:none;padding:0 25px 0 5px;width:116px;height:100%;text-overflow:ellipsis}
+option{background-color:var(--card);color:var(--ink)}
+select:hover{color:var(--amber)}
+#summary{margin-top:23px;padding-bottom:17px;border-bottom:1px solid var(--edge);display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px}
+#matches{color:var(--mute)}
+#reset{color:var(--amber);white-space:nowrap}
+#reset:hover{text-decoration:underline}
+#main{min-height:36vh}
+#gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-flow:row dense;gap:36px clamp(14px,1.5vw,25px);padding-block:31px 50px}
+.group{min-width:0;display:flex;flex-direction:column;grid-column:span var(--columns)}
+.grouphead{display:flex;align-items:center;gap:13px;margin-bottom:15px;min-height:27px}
+.number{font:12px/1 var(--mono);letter-spacing:.08em;color:var(--amber)}
+h2{font-size:22px;font-weight:500;letter-spacing:-.027em;line-height:1.2}
+.grouphead .rule{flex:1;height:1px;background:var(--edge)}
+.amount{color:var(--mute);font:11px/1.5 var(--mono);white-space:nowrap}
+.cards{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:clamp(14px,1.5vw,25px);flex:1}
+.job{display:flex;flex-direction:column;overflow:hidden;min-width:0;border-radius:6px;background:var(--card);border:1px solid var(--edge);transition:border-color .18s}
+.job:focus-within,.job:hover{border-color:#5b6a72}
+.media{display:block;position:relative;aspect-ratio:2/1;width:100%;overflow:hidden;background:#080b0d}
+.media button:focus-visible,.media:focus-visible{outline-offset:-3px}
+.media img{width:100%;height:100%;object-fit:contain}
+.media.sheet{background:#d7d7d7}
+.media.sheet img{display:block;object-fit:contain;position:absolute;inset:0}
+.media.single img{object-fit:cover;position:absolute;inset:0}
+.media.single.full img{object-fit:contain;background:#000}
+.media.single .expand,.media.sheet .expand{position:absolute;right:10px;bottom:10px;display:flex;align-items:center;justify-content:center;opacity:0;background:#081015da;color:#fff;padding:8px;border-radius:50%;transition:opacity .15s}
+.media:hover .expand,.media:focus-visible .expand{opacity:1}
+.media.turntable{display:flex;gap:2px;background:#0a1015}
+.turntable>button{flex:1;background:#162129;min-width:0}
+.turntable .rail{height:100%;width:16.5%;display:flex;flex-direction:column;gap:2px}
+.rail button{flex:1;min-height:0;background:#162129} .turntable:has(.rail button:nth-child(4)) .rail{width:12.25%}
+.turntable button{position:relative;overflow:hidden}
+.turntable img{position:absolute;inset:0}
+.turntable>button img{left:50%;transform:translateX(-50%);width:auto;aspect-ratio:1;mask-image:linear-gradient(90deg,transparent 0%,#000 6%,#000 94%,transparent 100%)}
+.turntable button:hover:after{content:"";position:absolute;inset:0;box-shadow:inset 0 0 0 1.5px var(--amber)}
+.media video{width:100%;height:100%;object-fit:contain}
+.audio{background:linear-gradient(160deg,#1e303a,#112028);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;padding-inline:6%;width:100%}
+.audio audio{width:100%;height:50px;max-width:480px}
+.wave{color:var(--amber);width:100%;height:33%;max-height:100px;min-height:45px}
+.copy{padding:16px 17px 14px;display:flex;flex-direction:column;flex:1}
+.title{display:flex;align-items:center;justify-content:space-between;gap:6px}
+.title button{text-align:left;font-weight:550;font-size:16px;letter-spacing:-.014em}
+.picked{display:inline-flex;align-items:center;gap:4px;color:var(--pick);font-size:12px}
+.picked svg{width:14px;height:14px;stroke-width:2}
+.model{display:flex;align-items:center;gap:8px;color:var(--mute);margin-top:4px;font-size:13px}
+.model i{height:3px;width:3px;background:#6a7982;border-radius:50%}
+.reason{color:#c9d1d5;line-height:1.47;font-size:14px;margin:12px 0 14px}
+.actions{display:flex;align-items:center;justify-content:space-between;padding-top:12px;border-top:1px solid var(--edge);margin-top:auto;font-size:13px;color:#dae1e4}
+.actions button{gap:5px}
+.actions button svg{width:14px;height:14px;color:var(--amber)}
+.download{display:inline-flex;align-items:center;gap:6px;font:11px/1.5 var(--mono);color:var(--mute)}
+.download svg{width:15px;height:15px}
+footer.inside{border-top:1px solid var(--edge);padding-block:24px 38px;color:var(--mute);font-size:13px;display:flex;justify-content:space-between}
+body:has(dialog[open]){overflow:hidden}
+dialog{padding:0;margin:auto;background:var(--page);border:1px solid #47545d;border-radius:8px;width:min(94vw,1400px);height:min(92dvh,880px);max-height:none;color:inherit;overflow:hidden}
+dialog::backdrop{background:rgba(0,4,7,.82);backdrop-filter:blur(7px)}
+.bar{height:56px;padding:8px 16px;border-bottom:1px solid var(--edge);display:flex;align-items:center;gap:6px;background:var(--card)}
+.bar button{width:36px;height:36px;border-radius:50%}
+.bar button:hover{background:#ffffff0c}
+.bar #close{margin-left:auto}
+#counter{color:#bcc7cb;font:12px var(--mono)}
+.inspection{height:calc(100% - 56px);display:grid;grid-template-columns:minmax(0,1fr) clamp(370px,34%,480px)}
+#stage{display:flex;align-items:center;justify-content:center;flex-direction:column;gap:14px;min-height:0;padding:22px;background:#060a0d}
+#stage>.large,#stage video{min-height:0;width:100%;height:100%;object-fit:contain}
+#stage .audio{height:50%;min-height:150px;max-width:550px;border-radius:6px}
+#stage .viewlist{display:flex;align-items:flex-end;gap:12px;flex-shrink:0}
+.viewlist button{flex-direction:column;color:var(--mute);gap:5px;font-size:12px}
+.viewlist button img{height:clamp(48px,10vh,84px);border:1px solid var(--edge);border-radius:3px}
+.viewlist button[aria-pressed=true]{color:var(--amber)}
+.viewlist button[aria-pressed=true] img{border-color:var(--amber)}
+#details{border-left:1px solid var(--edge);overflow-y:auto;scrollbar-color:#3a474c transparent;background:var(--card);padding:23px 24px 30px;overflow-wrap:anywhere}
+h3{font-size:25px;font-weight:500;line-height:1.2;letter-spacing:-.027em;margin-block:8px}
+.kicker{display:flex;align-items:center;justify-content:space-between;color:var(--mute);font-size:13px}
+#details .reason{margin:9px 0 16px}
+#details .download{font:13px/1.4 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;background:var(--amber);color:#11171b;padding:10px 14px;border-radius:4px;gap:8px;margin-bottom:5px}
+#details .download:hover{background:#ffd395}
+#details dl{font-size:14px;color:#e1e7e9}
+dt{font:11px var(--mono);text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin-block:19px 6px}
+dd>code{display:block;font:12px/1.5 var(--mono);color:#b2c1ca;user-select:all}
+dd a{color:var(--amber);display:block;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#ffc06d61;line-height:1.8}
+#details .prompt{line-height:1.61}
+@media(min-width:1600px){.copy{padding:22px}.reason{font-size:15px}}
+@media(max-width:1060px){
+  .filters{gap:5px}
+  #categories{gap:16px}
+  .search{padding-inline:8px;gap:6px}
+  .search kbd{display:none}
+  .copy{padding:14px}
+  #gallery{gap:30px 14px}
+  .grouphead{gap:10px}
+  h2{font-size:20px}
+  .amount{font-size:10px}
+}
+@media(max-width:900px){
+  #gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .group[data-count="3"],.group[data-count="6"]{--columns:2!important}
+  .inside{width:93%}
+  nav .inside{gap:8px}
+  .screen{bottom:18px;font-size:12px}
+  #categories{gap:14px}
+  #categories button{font-size:13px;gap:6px}
+  .inspection{grid-template-columns:minmax(0,1fr) 342px}
+  #details{padding:18px}
+  .viewlist button{font-size:10px}
+  .viewlist button img{height:44px}
+}
+@media(max-width:740px){
+  :root{--nav:101px}
+  nav .inside{flex-direction:column-reverse;gap:0;padding-top:12px}
+  .filters,#categories{width:100%;justify-content:space-between}
+  #categories{height:47px;gap:8px}
+  #categories button{gap:4px;font-size:13px}
+  #categories button span{font-size:10px}
+  .jump{display:flex;order:2}
+  .search{flex:1;min-width:0}
+  input{flex:1;min-width:0}
+  .inside{width:92%}
+  .brand{font-size:10px;gap:12px}
+  .wordmark{width:120px;height:17px}
+  header::before{inset:0;width:auto;background-position:110% center;background-size:80% auto}
+  .screen{right:0;bottom:14px;padding:7px 10px}
+  #totals{font-size:13px}
+  .inspection{display:flex;flex-direction:column;overflow-y:auto}
+  #stage{flex:0 0 auto;height:min(54vh,530px);padding:12px}
+  #details{overflow:visible;border:0;border-top:1px solid var(--edge)}
+  #stage .viewlist{gap:7px}
+  .viewlist button{font-size:10px}
+  .viewlist button img{height:clamp(39px,12vw,64px)}
+}
+@media(max-width:620px){
+  #gallery,.cards{display:flex;flex-direction:column}
+  #gallery{padding-block:24px}
+  .cards{gap:16px}
+  .copy{padding:16px}
+  .inside{width:calc(100% - 34px)}
+  header .inside{padding-block:24px 22px}
+  header::before{background-size:max(99%,398px) auto;background-position:calc(100% + 80px) center;opacity:.72;mask-image:linear-gradient(90deg,transparent,#000)}
+  header::after{background:linear-gradient(90deg,#05090cc9,transparent 94%),linear-gradient(0deg,#05090c88,transparent 93%)}
+  h1{font-size:clamp(32px,8.35vw,44px);margin-block:26px 10px}
+  #totals{gap:10px}
+  .screen{position:static;margin-top:18px}
+  kbd{display:none}
+  #categories button{font-size:12px}
+  #categories button span{font-size:10px}
+  .grouphead{margin-bottom:12px}
+  .amount{font-size:11px}
+  #details .download{font-size:12px}
+}
+@media(max-width:370px){
+  #categories button span{display:none}
+  #totals{font-size:12px;gap:8px}
+  .viewlist button{font-size:9px}
+  .filters{gap:6px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(min-width:741px) and (max-height:745px){
+  :root{--nav:61px}
+  header .inside{padding-block:28px 30px}
+  #gallery{padding-top:23px}
+  .grouphead{margin-bottom:12px}
+  h1{font-size:clamp(39px,4.3vw,60px);margin-block:18px 12px}
+  .copy{padding-top:14px}
+}
+@media(min-width:741px){
+  #gallery.solo{display:block}
+  .solo .cards{display:block}
+  .solo .job{display:grid;grid-template-columns:56% minmax(0,1fr)}
+  .solo .copy{padding:clamp(18px,2vw,32px)}
+  .solo .job>.media{align-self:center}
+  .solo .job>.media:has(video){aspect-ratio:16/9}
+  .solo .title button{font-size:20px}
+  .solo .reason{font-size:16px}
+}
+@media(min-width:741px) and (max-width:820px){
+  .solo .title button{font-size:17px}
+  .solo .reason{font-size:14px}
+  .solo .copy{padding:12px}
+  .search input{width:93px}
+  #categories{gap:12px}
+}
+</style>
+</head>
+<body>
+  <a class="skip" href="#filters">Skip to filters</a>
+  <header id="top">
+    <div class="inside">
+      <div class="brand"><span class="wordmark" role="img" aria-label="LANTERN"></span><i></i>Higgsfield</div>
+      <h1>Asset selections</h1>
+      <p id="totals"></p>
+      <button class="screen" id="preview"></button>
+    </div>
+  </header>
+  <nav id="filters" aria-label="Filter gallery">
+    <div class="inside">
+      <div id="categories" role="group" aria-label="Media type"></div>
+      <div class="filters">
+        <label class="jump"><select id="jump" aria-label="Jump to asset"></select></label>
+        <label class="search"><span class="loupe"></span><input id="find" type="search" placeholder="Search jobs" aria-label="Search job IDs, prompts, assets and files" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+      </div>
+    </div>
+  </nav>
+  <main class="inside" id="main">
+    <div id="summary" hidden><p role="status" id="matches"></p><button id="reset">Clear filters</button></div>
+    <noscript>This local gallery needs JavaScript to show the job records.</noscript>
+    <div id="gallery"></div>
+  </main>
+  <footer class="inside"><span>LANTERN &nbsp; / &nbsp; Higgsfield</span><a href="#top">Back to top ↑</a></footer>
+  <dialog id="inspector" aria-labelledby="jobTitle">
+    <div class="bar">
+      <button id="previous" title="Previous job (←)" aria-label="Previous job"></button>
+      <span id="counter"></span>
+      <button id="next" title="Next job (→)" aria-label="Next job"></button>
+      <button id="close" autofocus aria-label="Close" title="Close (Esc)"></button>
+    </div>
+    <div class="inspection">
+      <div id="stage"></div>
+      <div id="details"></div>
+    </div>
+  </dialog>
+  <script>const jobs=[{"name":"keeper","price":2,"cat":"image","model":"nano_banana_3","file":"keeper.png","id":"66eea8f7-6fd0-458e-ab61-1235501ae97e","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. From the pictured horticulture robot, keep the distinct two circular luminous lenses in a rounded rectangular cream head with dark teal inset, yellow roof, short central black bellows neck, wide weathered white body and yellow engraved G-03 front tag, two separated chunky caterpillar tread units, one single jointed yellow green irrigation arm folded up at its right side with spray nozzle like the reference. Show its entire ground contact. The tracks are short legs. It works without any humanlike face. No plants. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-1463.jpg","status":"completed","use":"G-03 robot turnaround","group":"G-03","reason":"Two round lenses and the off-center sprayer match the silhouette in the greenhouse.","picked":true,"time":"2026-12-21T21:28:04Z","title":"Turnaround sheet","bytes":20752203,"inputs":["inputs/orbit-1463.jpg"]},{"name":"keeper3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"keeper3.glb","id":"b2aa65fa-e7a4-40d3-abc0-3633102da547","prompt":"","input":"higgsfield/inputs/keeper-camera.jpg","status":"completed","use":"G-03 robot turnaround","group":"G-03","reason":"Two round lenses and the off-center sprayer match the silhouette in the greenhouse.","picked":true,"time":"2026-12-21T21:35:04Z","title":"3D model","bytes":15925392,"inputs":["inputs/keeper-camera.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"keeperBones","price":8,"cat":"3d","model":"meshy_rigging","file":"keeperBones.glb","id":"59114c22-33dd-46e7-a0ab-98396de79987","prompt":"","input":"higgsfield/keeper3.glb","status":"completed","use":"Garden · tracked caretaker motion and gaze","group":"G-03","reason":"The 24-joint Meshy skeleton supplies the source animation. Its binding was adapted for the tracked chassis.","picked":true,"time":"2026-12-21T21:39:04Z","title":"Rigged model","bytes":16854388,"inputs":["keeper3.glb"],"views":["Three-quarter","Front","Side","Rear","Source rig"]},{"name":"irrigate","price":0.75,"cat":"audio","model":"mirelo_text_to_audio","file":"irrigate.mp3","id":"ece9e836-2b59-4cf2-b727-039a964e8b04","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Single isolated close-mic foley sound effect. A nozzle spraying a very fine burst of water mist, tiny droplets pattering delicately on soft leaves. Quiet studio silence behind it. No music, voices or other sounds.","input":"","status":"completed","use":"G-03 mist","group":"G-03","reason":"A soft spray locates the moving nozzle.","picked":true,"time":"2026-12-21T21:38:32Z","title":"Irrigation spray","bytes":57883,"inputs":[],"seconds":3,"bars":[18,100,53,24,26,15,12,78,60,53,34,29,14,7,7,6,4,3,3,3,2,2,2,1,1,2,2,1,1,1,1,1,1,1,1,1,1,0,0,1,1,0,0,0,1,1,1,1,1,1,1,1,1,1,1,1,6,2,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1]},{"name":"track","price":1.5,"cat":"audio","model":"mirelo_text_to_audio","file":"track.mp3","id":"38996140-1f09-4de0-9a44-ffa42842738e","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Single isolated close-mic foley sound effect. Steady little rubber caterpillar treads rolling over corrugated metal decking, a close quiet whirring electric motor, steady speed, clean loop. Quiet studio silence behind it. No music, voices or other sounds.","input":"","status":"completed","use":"G-03 motor","group":"G-03","reason":"A rolling motor tone can follow the robot down the aisle.","picked":true,"time":"2026-12-21T21:38:32Z","title":"Track motor","bytes":106428,"inputs":[],"seconds":6,"bars":[39,4,18,19,2,2,9,7,2,2,2,1,2,2,2,2,2,1,1,2,2,1,1,2,1,2,3,5,3,2,2,1,1,2,2,2,1,2,1,2,2,2,2,2,6,6,9,14,12,16,11,12,15,17,13,15,19,18,16,18,21,15,25,58,85,68,98,91,95,100,82,80,85,64,62,61,57,43,47,35,21,18,22,32,37,29,24,22,23,20,16,16,17,29,25,18,15,46,16,27,18,15,9,5,9,6,5,5,6,4,2,3,2,2,3,4,4,3,4,3,5,8,4,3,3,3,4,3]},{"name":"nod","price":0.5,"cat":"audio","model":"mirelo_text_to_audio","file":"nod.mp3","id":"7ba75b3b-267d-436a-9ed9-955c56afb5ca","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Single isolated close-mic foley sound effect. A tiny articulated lamp's electric servo spooling up and quickly stopping. Two gentle pitched mechanical movements with character. Quiet studio silence behind it. No music, voices or other sounds.","input":"","status":"completed","use":"G-03 head turn","group":"G-03","reason":"The brief servo movement accents the turn to face the player.","picked":true,"time":"2026-12-21T21:38:32Z","title":"Head servo","bytes":42504,"inputs":[],"seconds":2,"bars":[31,59,56,41,40,40,33,47,37,41,34,20,28,35,28,28,27,31,34,34,43,44,43,40,29,35,34,46,33,41,40,29,37,38,29,35,38,29,31,30,31,37,23,33,23,32,28,39,27,25,44,33,31,51,35,36,42,31,24,32,31,36,42,41,35,35,52,42,33,24,23,51,28,32,44,44,26,39,30,35,29,20,34,31,34,37,26,19,29,25,33,36,27,33,42,41,52,57,34,54,80,49,67,47,72,61,65,90,79,78,83,93,79,78,75,79,70,100,67,69,74,68,62,67,75,58,68,84]},{"name":"suit","price":2,"cat":"image","model":"nano_banana_3","file":"suit.png","id":"88a8ae9a-af0b-4e58-bf37-7af66fc70017","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Show one entire unoccupied pressure suit on an invisible mannequin, matching these warm ivory canvas sleeves, vermilion forearm bands, brushed blue cuff rings, contrasting graphite fingertip pads and ivory EVA gloves with articulated fingers. Humanoid A-pose, arms down diagonally away from the body, hands relaxed and open, fingers separated. Legs slightly spread, heavy boots, small oxygen pack, closed opaque reflective black visor on helmet. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-0407.jpg, higgsfield/inputs/orbit-1910.jpg","status":"completed","use":"Technician body, gloves and arm rig","group":"Pressure suit","reason":"The open A-pose separates the gloves and preserves the film’s orange sleeve tape.","picked":true,"time":"2026-12-21T21:29:26Z","title":"Turnaround sheet","bytes":17344685,"inputs":["inputs/orbit-0407.jpg","inputs/orbit-1910.jpg"]},{"name":"suit3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"suit3.glb","id":"156d9c20-87f1-48ab-b59b-fcace13780c3","prompt":"","input":"higgsfield/inputs/suit-front.jpg","status":"completed","use":"Technician body, gloves and arm rig","group":"Pressure suit","reason":"The open A-pose separates the gloves and preserves the film’s orange sleeve tape.","picked":true,"time":"2026-12-21T21:34:08Z","title":"3D model","bytes":18455584,"inputs":["inputs/suit-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"suitBones","price":8,"cat":"3d","model":"meshy_rigging","file":"suitBones.glb","id":"0c29a8f4-3e39-47dc-bb49-1128b026ce6d","prompt":"","input":"higgsfield/suit3.glb","status":"completed","use":"First-person pressure suit, wrists and articulated gloves","group":"Pressure suit","reason":"The 24-joint Meshy skeleton supplies the source animation. Its binding was adapted for the pressure gloves.","picked":true,"time":"2026-12-21T21:37:26Z","title":"Rigged model","bytes":19330772,"inputs":["suit3.glb"],"views":["Three-quarter","Front","Side","Rear","Source rig"]},{"name":"towboat","price":2,"cat":"image","model":"nano_banana_3","file":"towboat.png","id":"48a1ff3f-8fd4-404a-8e37-f879ecd91363","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Orthographic views of the whole compact heavy tug TUG 9 from the exterior. Barrel-shaped short and stocky orbital workhorse, two massive symmetrical gimballed bell thrusters protrude at rear, four smaller RCS clusters, chipped cream segmented shields with twin orange racing bands, dark splayed forward trapezoid cockpit windows like reference, yellow-striped circular mechanical coupler protrudes below cockpit, no flames. Use blue Earth photograph to identify the small tug attached to the leftmost end of the station. Exclude space station itself. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-2157.jpg, higgsfield/inputs/orbit-0407.jpg","status":"completed","use":"Tug exterior","group":"Tug 9","reason":"The little cream tug has an axial collar and four readable thruster bells.","picked":true,"time":"2026-12-21T21:29:26Z","title":"Turnaround sheet","bytes":16790145,"inputs":["inputs/orbit-2157.jpg","inputs/orbit-0407.jpg"]},{"name":"towboat3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"towboat3.glb","id":"1c0854df-1a0e-47e2-9325-1deb7ff77334","prompt":"","input":"higgsfield/inputs/towboat-front.jpg","status":"completed","use":"Tug exterior","group":"Tug 9","reason":"The little cream tug has an axial collar and four readable thruster bells.","picked":true,"time":"2026-12-21T21:34:21Z","title":"3D model","bytes":20619860,"inputs":["inputs/towboat-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"badge","price":2,"cat":"image","model":"nano_banana_3","file":"badge.png","id":"0971d5ce-00ef-4aa7-ae13-2b3201cf8efe","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Original flat graphic for this mission. One vintage embroidered circular space patch filling the frame on a pure black background. Clean gold double ring border, black-navy background, a bold minimal graphic motif of a gold honeycomb mirror and white wheel station rising over a slim pale blue earth crescent, four stars. Technical, spare, utilitarian. Clearly embroidered text LANTERN-4 above, TUG 9 below. No other lettering. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-0147.jpg","status":"completed","use":"Tug 9 · mission insignia","group":"Mission patch","reason":"Embroidered lettering combines the mirror, wheel and tug number.","picked":true,"time":"2026-12-21T21:44:26Z","title":"Tug insignia","bytes":29314595,"inputs":["inputs/orbit-0147.jpg"]},{"name":"console","price":2,"cat":"image","model":"nano_banana_3","file":"console.png","id":"20b1ff31-c8dc-4614-b0ab-e594179dabf9","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Isolate the central CRT cabinet as a tug vehicle part. Compact petrol green metal box, 1.5 times as wide as tall, large rectangular powered OFF pitch black blank screen taking up most of front. Thick beveled housing, grille slots, a neat row of five small ivory and amber keycaps at bottom edge, and white paint stencil TUG 9 at top edge. No gloves, sticks, cabin or background. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-0407.jpg","status":"completed","use":"Docking instrument housing","group":"Cockpit CRT","reason":"The recessed glass can hold live numbers and alignment marks.","picked":true,"time":"2026-12-21T21:39:55Z","title":"Turnaround sheet","bytes":17258566,"inputs":["inputs/orbit-0407.jpg"]},{"name":"console3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"console3.glb","id":"1b55eb5b-a69a-45a3-a2a6-3130b8058c95","prompt":"","input":"higgsfield/inputs/console-front.jpg","status":"completed","use":"Docking instrument housing","group":"Cockpit CRT","reason":"The recessed glass can hold live numbers and alignment marks.","picked":true,"time":"2026-12-21T21:42:28Z","title":"3D model","bytes":12515196,"inputs":["inputs/console-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"glasswake","price":80,"cat":"video","model":"seedance_2_6","file":"glasswake.mp4","id":"39ee822c-efc4-44d8-b404-9efdffd5f0b8","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Uninterrupted view from a small orbital tug camera approaching this exact decommissioned LANTERN-4 solar power station. Move slowly forward along its axis. Maintain its engineered proportions, single white habitat ring, golden hexagon mosaic solar collector and axial truss. Mirror glints sweep gently as blue sunlit Earth and its white cyclone drift beneath. Hard sunlight, deep black space, restrained lens flare. Silent space photography with physical inertia. No graphics, no subtitles, no people, no camera cuts.","input":"higgsfield/inputs/orbit-0147.jpg","status":"completed","use":"Looping approach footage on the right-hand cockpit monitor","group":"Tug video monitor","reason":"The tracking shot preserves both the single wheel and the off-axis honeycomb reflector.","picked":true,"time":"2026-12-21T21:28:07Z","title":"Approach footage","bytes":2811412,"inputs":["inputs/orbit-0147.jpg"],"seconds":5.04,"width":1920,"height":1080},{"name":"stick","price":2,"cat":"image","model":"nano_banana_3","file":"stick.png","id":"df787a2d-d9a4-4bee-ac8f-f086b18bc2ab","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Just ONE chunky, tall, worn control joystick from this cockpit, vertical on flared ribbed black concertina boot, hefty cast metal pale grey grip with black rubber finger indents, single red thumb switch and luminous blue rectangular button on top. No hand, cables or extra parts. Full grip and boot. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-0407.jpg","status":"completed","use":"Twin flight sticks","group":"Cockpit sticks","reason":"Rubber bellows and blue thumb pads clarify the pilot’s grip.","picked":true,"time":"2026-12-21T21:39:55Z","title":"Turnaround sheet","bytes":17768824,"inputs":["inputs/orbit-0407.jpg"]},{"name":"stick3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"stick3.glb","id":"4231a2be-b82b-41b9-a486-5b2ee42e2801","prompt":"","input":"higgsfield/inputs/stick-front.jpg","status":"completed","use":"Twin flight sticks","group":"Cockpit sticks","reason":"Rubber bellows and blue thumb pads clarify the pilot’s grip.","picked":true,"time":"2026-12-21T21:42:30Z","title":"3D model","bytes":17482860,"inputs":["inputs/stick-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"control","price":2,"cat":"image","model":"nano_banana_3","file":"control.png","id":"47ffb26d-7286-4dc6-ab85-43b7bbcf34ac","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Texture ONLY of auxiliary side dashboard of this cockpit. Full square flat panel of dark graphite analog tug flight controls. Flush black tactical raised switches, rows of marigold and milk white illuminated key caps, three slender gauges in dusty oxidized metal sockets. Dense orderly lines, all switches strictly aligned to grid and readable. Ivory stencil legends RCS, AUX, CABIN, BUS 1. No screens, gloves, windows, scenery, hands, or room. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-0407.jpg","status":"completed","use":"Tug · flight deck","group":"Cockpit controls","reason":"The dense side panel has distinct switch groups and readable legends.","picked":true,"time":"2026-12-21T21:41:43Z","title":"Flight deck","bytes":29015736,"inputs":["inputs/orbit-0407.jpg"]},{"name":"berth","price":2,"cat":"image","model":"nano_banana_3","file":"berth.png","id":"09467d9b-363c-4ae0-a52d-817bf37a958f","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Isolate only the cylindrical receiving berth at the center of the reference station. Thick circular nested layered silver and dark graphite docking socket with a deeply recessed inner sealed pressure plug, yellow black warning banding, amber clamping jaws at four cardinal points, cold white alignment lamps. Marigold DOCK A placard across upper edge. No gloves, cockpit, screen or pilot, Earth or surrounding station. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-0407.jpg","status":"completed","use":"Dock A capture interface","group":"Dock A","reason":"A yellow identifier and deep concentric lip frame the alignment target.","picked":true,"time":"2026-12-21T21:29:26Z","title":"Turnaround sheet","bytes":21444173,"inputs":["inputs/orbit-0407.jpg"]},{"name":"berth3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"berth3.glb","id":"fbcc69db-940a-4b41-9bf4-730e1b78e58d","prompt":"","input":"higgsfield/inputs/berth-front.jpg","status":"completed","use":"Dock A capture interface","group":"Dock A","reason":"A yellow identifier and deep concentric lip frame the alignment target.","picked":true,"time":"2026-12-21T21:34:23Z","title":"3D model","bytes":21651176,"inputs":["inputs/berth-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"collar","price":0.75,"cat":"audio","model":"mirelo_text_to_audio","file":"collar.mp3","id":"9e95ccdc-7bd7-4831-b4cc-5771b965314e","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Single isolated close-mic foley sound effect. One immense metal docking collar engaging with a deep heavy double clunk, steel teeth striking steel and settling under hydraulic tension. Quiet studio silence behind it. No music, voices or other sounds.","input":"","status":"completed","use":"Dock A contact","group":"Docking ring","reason":"A double impact marks the mechanical lock.","picked":true,"time":"2026-12-21T21:38:32Z","title":"Collar impact","bytes":60441,"inputs":[],"seconds":3,"bars":[9,5,2,2,3,4,3,3,2,5,4,3,3,2,2,3,5,2,2,4,2,1,2,1,2,10,28,100,99,95,85,69,58,56,70,59,65,82,59,51,83,68,68,77,80,64,58,55,67,78,58,58,58,56,66,49,46,77,52,46,73,53,57,40,45,29,30,53,33,42,35,43,25,38,37,32,36,31,31,29,25,24,25,31,27,26,26,20,17,18,18,20,16,20,16,13,13,9,13,10,9,7,8,9,11,14,8,14,6,8,6,8,7,5,5,6,9,7,5,6,6,6,7,5,6,6,2,4]},{"name":"bottle","price":2,"cat":"image","model":"nano_banana_3","file":"bottle.png","id":"d8958c55-6c1e-45c6-a76c-60ef95aa1299","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. A single silver foil soft drink pouch that floats in the film, rectangular reflective quilted mylar foil with crumpled corners, folded seams, little red screw cap on top, central navy blue printed label WATER in cream capitals with a small pale blue droplet symbol. No other objects or context. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-0673.jpg","status":"completed","use":"Floating cargo","group":"Water pouch","reason":"A bright foil silhouette and red cap match the drifting pouch.","picked":true,"time":"2026-12-21T21:39:55Z","title":"Turnaround sheet","bytes":18534127,"inputs":["inputs/orbit-0673.jpg"]},{"name":"bottle3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"bottle3.glb","id":"10190fb1-b6f5-4447-b34a-9e3cbc4d4e45","prompt":"","input":"higgsfield/inputs/bottle-front.jpg","status":"completed","use":"Floating cargo","group":"Water pouch","reason":"A bright foil silhouette and red cap match the drifting pouch.","picked":true,"time":"2026-12-21T21:42:34Z","title":"3D model","bytes":10577932,"inputs":["inputs/bottle-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"inventory","price":2,"cat":"image","model":"nano_banana_3","file":"inventory.png","id":"973985a3-a863-4d69-877b-9d7e0fb8f696","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. A straight-on full-frame print file for the floating yellow-edged checklist card in this scene. A single portrait ivory laminated industrial checklist card, square corners, chipped golden-yellow border following the edge of image. Entire graphic is flat. Centered deep navy rectangular title header reading LOCK CHECK. Beneath that EXACTLY four clean short dark lines, each prefixed by a hand ticked checkbox. CHECK SUIT / SEAL INNER / STOW KIT / LOG EXIT. Little blue LANTERN-4 at bottom with two diagonal stripes. Do not print slash separators, absolutely no other words. No string, hands, shadow, holes, background, or perspective. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-0673.jpg","status":"completed","use":"Passage · drifting checklist","group":"Lock check","reason":"The four ticks and folded borders remain legible as the card drifts.","picked":true,"time":"2026-12-21T21:44:26Z","title":"Drifting checklist","bytes":18288647,"inputs":["inputs/orbit-0673.jpg"]},{"name":"rib","price":2,"cat":"image","model":"nano_banana_3","file":"rib.png","id":"95189906-1d2e-480b-9d7f-60545ab3a98a","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Extract one heavy oval-cornered rectangular doorway frame from the white and blue corridor. Isolate the rigid open bulkhead doorway itself against the light gray studio. Almost square, slightly wider than tall, thick sealed rubber lining and metal stepped inner edge. 80% completely OPEN EMPTY hole through center so background visible through the frame. Yellow black stripes on threshold, thick aquamarine steel corner guards, two small horizontal illuminated strips over door, no door leaf, no other walls, floors, characters or scenery. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-0673.jpg","status":"completed","use":"Passage bulkheads","group":"Pressure frames","reason":"The real aperture can surround the playable path without hiding it.","picked":true,"time":"2026-12-21T21:39:55Z","title":"Turnaround sheet","bytes":17555835,"inputs":["inputs/orbit-0673.jpg"]},{"name":"rib3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"rib3.glb","id":"10a50907-7ce7-48fb-b3aa-894c9956ad7e","prompt":"","input":"higgsfield/inputs/rib-front.jpg","status":"completed","use":"Passage bulkheads","group":"Pressure frames","reason":"The real aperture can surround the playable path without hiding it.","picked":true,"time":"2026-12-21T21:42:32Z","title":"3D model","bytes":12478364,"inputs":["inputs/rib-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"labels","price":2,"cat":"image","model":"nano_banana_3","file":"labels.png","id":"b665e1d7-1fcb-49c1-a8cd-9d472e7c24d7","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Flat image of exactly eight narrow horizontal steel wayfinding signs perfectly stacked, all precisely one eighth of image height. Each row fills width with a SINGLE centered text in uppercase condensed ivory industrial lettering on dark petrol blue paint. From top down, the EXACT eight rows read (1) DOCK A (2) STORES (3) PUMP BAY (4) AVIONICS (5) HATCH 05 (6) HORTICULTURE (7) CUPOLA (8) EGRESS. Do NOT print numbers in parentheses. Only text above. Fine weathering on each sign, subtle rivets in corners, precise alignment for cutting into strips. Full bleed no surrounding gap. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-0673.jpg","status":"completed","use":"Station · wayfinding strips","group":"Wayfinding","reason":"All eight signs are spelled correctly and stack in regular strips.","picked":true,"time":"2026-12-21T21:44:26Z","title":"Station signage","bytes":18241279,"inputs":["inputs/orbit-0673.jpg"]},{"name":"passage","price":2,"cat":"image","model":"nano_banana_3","file":"passage.png","id":"e5eb80df-2bd1-454f-b23e-563cc31af325","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Isolate a single modular space corridor wall cabinet like the side of the corridor here. Tall rectangular complete wall panel, 1.6 times as tall as wide, approximately 30cm thick. Deep petrol-teal and cloudy white locker doors with protruding industrial hinges, dark horizontal grilles, cabling along its right edge, white quilted pad, orange equipment latch set into the front, inset seam, rubber edge bars, chipped bolt heads. Flat top and bottom to connect to adjacent modules. No room, no loose objects or rails. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-0673.jpg","status":"completed","use":"Pressure corridor wall module","group":"Corridor lockers","reason":"Teal cupboards and a quilted bag break up the corridor.","picked":true,"time":"2026-12-21T21:29:26Z","title":"Turnaround sheet","bytes":18435855,"inputs":["inputs/orbit-0673.jpg"]},{"name":"passage3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"passage3.glb","id":"797cfc1b-8ba7-42eb-8171-da270c8967e7","prompt":"","input":"higgsfield/inputs/passage-front.jpg","status":"completed","use":"Pressure corridor wall module","group":"Corridor lockers","reason":"Teal cupboards and a quilted bag break up the corridor.","picked":true,"time":"2026-12-21T21:34:26Z","title":"3D model","bytes":14747516,"inputs":["inputs/passage-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"flax","price":2,"cat":"image","model":"nano_banana_3","file":"flax.png","id":"bbbf4181-77a8-468e-a85c-388cdf1789af","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Close straight-on square texture filling the whole frame of off-white canvas insulation padding. Subtle uniform diamond quilt stitching, wrinkled surface, quilt puffs, orbital station utility panel. Fine worn textile fibers and slightly soiled seams. Single ochre orange narrow cargo strap laid across the textile horizontally at the middle. No buckles, no handles, no writing. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-0673.jpg","status":"completed","use":"Station · cargo bags","group":"Insulation","reason":"A single ochre belt repeats the lockers’ stowed quilt.","picked":true,"time":"2026-12-21T21:44:26Z","title":"Cargo wrap","bytes":36295642,"inputs":["inputs/orbit-0673.jpg"]},{"name":"gasket","price":2,"cat":"image","model":"nano_banana_3","file":"gasket.png","id":"cc5214b6-90b5-42c8-b4e4-addb7f404948","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Seamless yellow industrial marigold enamel paint surface. Uniform flat material sample filling canvas. Subtle fine grain, authentic random specks and tiny black scuffs, chips through to bare metal and faint uneven staining. No objects, words, edges, vents or panel subdivisions, just yellow paint. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-1261.jpg","status":"completed","use":"Service hatch · painted grab bars","group":"Handrails","reason":"Scuffs break up the high-contrast safety paint.","picked":true,"time":"2026-12-21T21:44:26Z","title":"Safety paint","bytes":27865715,"inputs":["inputs/orbit-1261.jpg"]},{"name":"mitt","price":0.5,"cat":"audio","model":"mirelo_text_to_audio","file":"mitt.mp3","id":"06b6acdc-5dbd-421c-860d-a6401f2f0962","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Single isolated close-mic foley sound effect. Leather astronaut glove catching a painted metal rail, soft muffled thump and brief squeak. Quiet studio silence behind it. No music, voices or other sounds.","input":"","status":"completed","use":"Rail grab","group":"Handrails","reason":"The short fabric contact distinguishes a grab from a motor starting.","picked":true,"time":"2026-12-21T21:38:32Z","title":"Glove contact","bytes":43549,"inputs":[],"seconds":2,"bars":[46,87,76,89,76,75,63,72,61,70,68,71,67,87,78,74,66,80,100,67,45,51,62,78,62,38,50,52,81,57,59,48,36,42,46,48,42,43,39,33,37,49,52,31,34,43,43,34,24,25,22,22,36,22,18,26,27,21,20,20,18,15,21,12,21,13,12,13,13,19,17,14,12,13,11,14,21,24,15,22,18,17,16,13,12,16,9,8,6,8,7,9,8,9,7,6,11,11,8,7,7,9,9,6,6,6,3,4,5,4,6,4,7,3,8,7,4,4,6,4,7,6,9,9,6,9,11,11]},{"name":"visor","price":2,"cat":"image","model":"nano_banana_3","file":"visor.png","id":"26bff4cf-d647-4684-a83f-9b6968bac970","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. ONLY faint imperfections on a large clear tempered glass pane seen against absolutely pitch-black space. A sparse fine optical texture of very thin cleaning marks, slight dusty crescent wipe tracks concentrated on outer corners, micro scratches and scattered subtle clear dust motes. Extremely low contrast pale grey on pure black. Vast majority of image completely black, center clear. No highlights, gradients, sun, reflections, stars, people, hardware, lettering or frame. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-0407.jpg","status":"completed","use":"Suit glass · dust scattering","group":"Visor dust","reason":"The center stays clear while faint scratches frame the edge.","picked":true,"time":"2026-12-21T21:44:26Z","title":"Glass texture","bytes":5633742,"inputs":["inputs/orbit-0407.jpg"]},{"name":"tread","price":2,"cat":"image","model":"nano_banana_3","file":"tread.png","id":"3ef01034-4815-4091-a65d-36d76c543c66","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Material sample of a square utilitarian gunmetal steel FLOOR panel in the space-station corridor, straight overhead orthographic, full bleed edge to edge. Center broad walking surface with subtle dingy boot scuffs, four corner countersunk screwheads and narrow edge strips containing a pair of small black rectangular air grilles, small patches of yellow diagonal hash marks. Muted cool tones, no dramatic lighting, no writing, no big symbols or long stripes. No walls or environment. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-0673.jpg","status":"completed","use":"Passage · floor tile","group":"Transfer deck","reason":"Boot scuffs leave a quiet surface for shafts of light.","picked":true,"time":"2026-12-21T21:41:43Z","title":"Floor tile","bytes":29573865,"inputs":["inputs/orbit-0673.jpg"]},{"name":"sill","price":2,"cat":"image","model":"nano_banana_3","file":"sill.png","id":"abb3ae92-a20c-419b-ba04-be4c585f91a8","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Ceiling panel from the corridor, dead square orthographic view, straight up. Square warm ivory painted access panels and graphite recessed cable channels. Two long dark channels, one each near the left and right edge, containing bundles of red and black wires and copper pipes, screws, clamps. Subtle black scuffs on enamel. Totally full bleed, no letters, no lights, no people, no floor or walls. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-0673.jpg","status":"completed","use":"Passage · ceiling panels","group":"Ceiling trays","reason":"Paired cable channels leave space for ceiling fixtures.","picked":true,"time":"2026-12-21T21:41:43Z","title":"Ceiling panels","bytes":28476723,"inputs":["inputs/orbit-0673.jpg"]},{"name":"liner","price":2,"cat":"image","model":"nano_banana_3","file":"liner.png","id":"e9bbe25d-2a78-40fa-848f-e164f6eab42e","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Surface material texture, square tile, orthogonal flat straight-on view. Close on a wall of four bone-white square enamel panels, exactly two by two, shallow stepped silver seams and flush black screws, tiny sporadic chipping and subtle dirty weathering toward the corners only. Fine grain, no strong shadows. No typography, numbers, vents, surrounds, dramatic lighting, handles or other objects, entire wall filling all pixels. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-0673.jpg","status":"completed","use":"Passage · lining","group":"Enamel lining","reason":"Small chips along seams break the repeated panels.","picked":true,"time":"2026-12-21T21:41:43Z","title":"Wall panel","bytes":16572419,"inputs":["inputs/orbit-0673.jpg"]},{"name":"current","price":2,"cat":"image","model":"nano_banana_3","file":"current.png","id":"7b0caa11-0311-41fb-b6be-838b3854d34f","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Isolate a single tall rectangular fully equipped spacecraft electronics rack like those in this photograph, about 1.9 times as tall as wide. Three tiers of densely detailed avionics card drawers, fan guards, recessed optical patch panels with short loops of dark red and black wire, tiny markings, thick vertical rails, rack ears and bolts. No red lighting, orange equipment or personnel. Neutral light. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-1120.jpg","status":"completed","use":"Avionics electronics bay","group":"Avionics bays","reason":"Recessed breakers and repeated banks make the flight recorder stand out.","picked":true,"time":"2026-12-21T21:29:26Z","title":"Turnaround sheet","bytes":21828320,"inputs":["inputs/orbit-1120.jpg"]},{"name":"current3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"current3.glb","id":"856df6e4-797c-482f-a05c-956047966387","prompt":"","input":"higgsfield/inputs/current-front.jpg","status":"completed","use":"Avionics electronics bay","group":"Avionics bays","reason":"Recessed breakers and repeated banks make the flight recorder stand out.","picked":true,"time":"2026-12-21T21:34:28Z","title":"3D model","bytes":14171596,"inputs":["inputs/current-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"bus","price":2,"cat":"image","model":"nano_banana_3","file":"bus.png","id":"8a48631a-c9da-4bf7-844c-aaeea8836903","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Fill the square picture with a meticulously detailed dark wall of vertical avionics cable runs. Dense black fabric conduits, a few shiny copper pipes, zip tied insulated red and blue cables and bolted brackets, connectors in gunmetal, backing dark steel. Mostly dark. No case, no lettering, no text, no person. Straight-on orthographic surface detail. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-1120.jpg","status":"completed","use":"Avionics · cable trays","group":"Bay conduits","reason":"Cables and clamps remain readable in the lamp beam.","picked":true,"time":"2026-12-21T21:41:43Z","title":"Cable trays","bytes":37445837,"inputs":["inputs/orbit-1120.jpg"]},{"name":"salvage","price":2,"cat":"image","model":"nano_banana_3","file":"salvage.png","id":"6fbcf681-f576-455f-b8c8-d7027359a87f","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Isolate the actual orange flight recorder cassette in the picture, rectangular rounded reinforced case, machined corner screws, front exactly twice as wide as high, depth similar to height. Integrated black vertical carry grip at the far right, hinge posts, black latch on each side, long dark lower front inset with five unlit LED lenses. Stencil precisely FLIGHT RECORDER in two black lines. No cables or gloves. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-1120.jpg","status":"completed","use":"Cassette and two movable catches","group":"Recorder","reason":"Five individual sockets and one projecting grip make the extraction easy to read.","picked":true,"time":"2026-12-21T21:29:26Z","title":"Turnaround sheet","bytes":17376627,"inputs":["inputs/orbit-1120.jpg"]},{"name":"salvage3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"salvage3.glb","id":"23055e67-4fe5-4bd2-967d-e4b9f372248d","prompt":"","input":"higgsfield/inputs/salvage-front.jpg","status":"completed","use":"Cassette and two movable catches","group":"Recorder","reason":"Five individual sockets and one projecting grip make the extraction easy to read.","picked":true,"time":"2026-12-21T21:34:15Z","title":"3D model","bytes":12966444,"inputs":["inputs/salvage-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"isolator","price":0.5,"cat":"audio","model":"mirelo_text_to_audio","file":"isolator.mp3","id":"4f924572-c227-4c76-b9b0-7e4500277fe9","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Single isolated close-mic foley sound effect. Single tactile click and spring-loaded clack of a chunky safety catch on a metal equipment case. Quiet studio silence behind it. No music, voices or other sounds.","input":"","status":"completed","use":"Recorder latches","group":"Recorder latch","reason":"A short catch sound gives each release its own cue.","picked":true,"time":"2026-12-21T21:38:32Z","title":"Latch release","bytes":42508,"inputs":[],"seconds":2,"bars":[3,100,49,37,28,28,21,19,12,15,10,10,10,8,11,6,7,6,6,6,5,5,4,5,4,5,6,4,6,28,17,58,38,25,16,24,14,78,96,55,30,13,11,10,9,67,97,41,27,17,15,14,13,6,8,9,7,6,7,6,5,4,5,4,7,4,4,4,4,3,3,4,3,5,5,2,4,5,2,5,4,3,4,4,4,4,3,4,3,4,3,4,5,4,4,5,4,4,3,4,4,4,3,2,3,4,3,4,4,3,3,2,3,3,4,4,4,3,3,3,3,5,4,3,3,3,3,3]},{"name":"gate","price":2,"cat":"image","model":"nano_banana_3","file":"gate.png","id":"c9330fa5-7b01-44b2-b933-126731cdf1fc","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Isolate one industrial teal enamel sliding hatch slab from the photo. Full door, near square taller than wide with diagonally cut corners, rubber seal, recessed panels, bright yellow grab bar on left, black and yellow hazard stripes at sill. Stencil small white 05 on upper right. Empty flat middle circular mounting boss for separate valve wheel. No valve wheel or latch at centre, no surrounding room, no hand. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-1261.jpg, higgsfield/inputs/orbit-0673.jpg","status":"completed","use":"Hatch 05","group":"Hatch 05","reason":"The large stencil leaves the central wheel socket clear.","picked":true,"time":"2026-12-21T21:29:26Z","title":"Turnaround sheet","bytes":21769186,"inputs":["inputs/orbit-1261.jpg","inputs/orbit-0673.jpg"]},{"name":"gate3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"gate3.glb","id":"d89fc5df-8757-4152-8556-1e0e9f9b404b","prompt":"","input":"higgsfield/inputs/gate-front.jpg","status":"completed","use":"Hatch 05","group":"Hatch 05","reason":"The large stencil leaves the central wheel socket clear.","picked":true,"time":"2026-12-21T21:34:17Z","title":"3D model","bytes":22402916,"inputs":["inputs/gate-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"breach","price":1,"cat":"audio","model":"mirelo_text_to_audio","file":"breach.mp3","id":"575288bd-8701-43fe-86ed-3088b19ce1e6","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Single isolated close-mic foley sound effect. Compressed air releases, then heavy pressure door slides on grooved bearings and comes to a cushioned stop. Quiet studio silence behind it. No music, voices or other sounds.","input":"","status":"completed","use":"Bulkhead slides away","group":"Hatch 05","reason":"Pressure and sliding sounds mark the movement of the heavy door.","picked":true,"time":"2026-12-21T21:38:32Z","title":"Hatch motion","bytes":73212,"inputs":[],"seconds":4,"bars":[13,8,16,26,15,7,9,50,23,16,9,5,5,5,4,4,4,4,4,4,3,3,3,4,3,3,2,4,3,2,3,2,2,2,2,3,3,3,3,3,3,3,3,3,3,2,4,3,3,3,3,4,3,4,2,2,4,3,2,3,3,2,3,2,2,3,3,3,3,2,3,3,2,2,2,3,2,3,3,2,2,3,3,3,3,2,16,100,51,22,15,12,10,8,4,4,3,3,3,3,3,5,5,20,12,16,21,30,42,38,54,45,51,45,19,11,27,28,19,22,12,17,13,11,9,14,10,14]},{"name":"wheel","price":2,"cat":"image","model":"nano_banana_3","file":"wheel.png","id":"39b6c101-3efe-4c67-bd9d-3c90d3f0c742","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. A single three spoke bright chipped safety yellow metal circular crank wheel with a front-facing axle nut, cylindrical metal spindle and one protruding dark fluted rubber cylindrical spinner handle at its twelve o’clock upper rim. The wheel and projecting handle only. No hatch, gloves or arm. Clean separated silhouette on blank background. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-1261.jpg","status":"completed","use":"Turnable crank","group":"Release crank","reason":"An offset black spinner makes the hand’s travel visible.","picked":true,"time":"2026-12-21T21:29:26Z","title":"Turnaround sheet","bytes":18878031,"inputs":["inputs/orbit-1261.jpg"]},{"name":"wheel3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"wheel3.glb","id":"f67c841a-034d-43b5-8eee-a975dfd1a24e","prompt":"","input":"higgsfield/inputs/wheel-camera.jpg","status":"completed","use":"Turnable crank","group":"Release crank","reason":"An offset black spinner makes the hand’s travel visible.","picked":true,"time":"2026-12-21T21:35:06Z","title":"3D model","bytes":18619044,"inputs":["inputs/wheel-camera.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"spool","price":1,"cat":"audio","model":"mirelo_text_to_audio","file":"spool.mp3","id":"d5518586-953b-4f38-bbc9-86bec74fd068","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Single isolated close-mic foley sound effect. Slow mechanical roll of a large hand-driven ratchet, constant dry shick shick shick of the pawl catching each tooth, real metal. Quiet studio silence behind it. No music, voices or other sounds.","input":"","status":"completed","use":"Hatch 05","group":"Release crank","reason":"The ratchet separates repeated turns.","picked":true,"time":"2026-12-21T21:38:32Z","title":"Crank ratchet","bytes":74366,"inputs":[],"seconds":4,"bars":[37,16,16,15,31,22,37,18,31,17,21,16,20,20,20,23,32,28,41,38,100,48,55,43,21,44,21,16,20,20,23,17,21,18,13,39,22,19,15,12,12,29,16,15,56,21,16,17,21,22,36,17,14,14,12,10,15,14,13,20,16,14,67,14,17,14,14,11,15,14,13,18,15,12,15,13,15,18,19,14,30,16,21,26,18,22,15,22,21,24,21,16,36,21,15,22,16,18,17,11,14,14,17,18,13,13,14,16,15,13,15,12,15,13,15,14,12,13,12,12,13,9,14,16,12,22,13,17]},{"name":"greens","price":2,"cat":"image","model":"nano_banana_3","file":"greens.png","id":"3ecd1f00-c266-48d5-8a8e-888c43bc031d","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Isolate one freestanding hydroponic growing rack from the photo with three stacked tiers, dark petrol green metal lattice uprights, thick white water trays, conduit risers, full spectrum strip lights beneath each shelf. Lush individual green lettuces in rows on top shelf, green herbs on central shelf, leafy tomato clusters with tiny red fruits on bottom. No floor or robot. Open back. Rectangular 1.8m wide 2.6m tall 0.62m deep. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-1463.jpg","status":"completed","use":"Production hydroponics rack with crops","group":"Hydroponic rack","reason":"Three shelves put foliage at robot, hand and eye height.","picked":true,"time":"2026-12-21T21:29:26Z","title":"Turnaround sheet","bytes":21644035,"inputs":["inputs/orbit-1463.jpg"]},{"name":"greens3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"greens3.glb","id":"7b41413b-cb77-4c2e-bee0-c131c0b6a512","prompt":"","input":"higgsfield/inputs/greens-front.jpg","status":"completed","use":"Production hydroponics rack with crops","group":"Hydroponic rack","reason":"Three shelves put foliage at robot, hand and eye height.","picked":true,"time":"2026-12-21T21:34:30Z","title":"3D model","bytes":17801952,"inputs":["inputs/greens-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"roverDeck","price":2,"cat":"image","model":"nano_banana_3","file":"roverDeck.png","id":"8bc1de9f-6f9e-4ff5-abee-bd5998dbaa50","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Surface texture only, dead overhead square floor module for the film’s greenhouse. Gunmetal steel two sets of six narrow horizontal grippy recessed tread plates, two brass metal long parallel irrigation drains close to left and right edges, tiny black drain gaps, subtle condensation and scratches, warm neutral tone. Perfectly orthographic top down. No plants or robot, no lettering or light fixtures. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-1463.jpg","status":"completed","use":"Garden · floor tile","group":"Growing deck","reason":"The drains lead the eye down the robot’s route.","picked":true,"time":"2026-12-21T21:41:43Z","title":"Drainage tile","bytes":28490793,"inputs":["inputs/orbit-1463.jpg"]},{"name":"harvest","price":2,"cat":"image","model":"nano_banana_3","file":"harvest.png","id":"6bc07b2f-8822-4e32-91c1-35594d3a9e67","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Single freestanding densely branched dwarf tomato plant from a hydroponic bed. Rich emerald veined green leaves, realistic overlapping foliage, several red and amber cherry tomato clusters, a white cylindrical growth plug in a low cream hydroponic pot. Asymmetric individual branches, airy natural silhouette. Barely any visible soil. No standalone fruit or gardening equipment. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-1463.jpg","status":"completed","use":"Fruit and plant close-up","group":"Tomatoes","reason":"A few red fruits make the green canopy and the size of the pots legible.","picked":true,"time":"2026-12-21T21:29:26Z","title":"Turnaround sheet","bytes":20153853,"inputs":["inputs/orbit-1463.jpg"]},{"name":"harvest3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"harvest3.glb","id":"387c7045-5790-4c4e-aecf-1b4f4ca6a5a0","prompt":"","input":"higgsfield/inputs/harvest-front.jpg","status":"completed","use":"Fruit and plant close-up","group":"Tomatoes","reason":"A few red fruits make the green canopy and the size of the pots legible.","picked":true,"time":"2026-12-21T21:34:31Z","title":"3D model","bytes":14622948,"inputs":["inputs/harvest-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"flux","price":2,"cat":"image","model":"nano_banana_3","file":"flux.png","id":"3453c701-1445-4b3e-bc4b-4fa71d325844","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Edge-to-edge texture of hundreds of dark green softly lit basil leaves growing densely, translucent veins, tiny drops of water, a few bright new leaves, no ground. Straight on close view right into thick foliage, leaves overlapping, dark gaps between plants. No equipment, robot, writing, pots, soil or stems. The entire surface filled, a few sunlit leaves near the upper edge. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-1463.jpg","status":"completed","use":"Greenhouse · hydroponic backing","group":"Basil","reason":"Veins and overlapping leaves give depth behind the moving tomato plants.","picked":true,"time":"2026-12-21T21:44:26Z","title":"Foliage texture","bytes":31089109,"inputs":["inputs/orbit-1463.jpg"]},{"name":"pilot","price":2,"cat":"image","model":"nano_banana_3","file":"pilot.png","id":"51c525ca-7af9-4d0e-b302-fa235e3983f8","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Extract the rugged flight computer tablet alone. Front is 2.1 times as wide as tall. Blank recessed rectangular black LCD centered, square corners, chunky petrol blue enamel chassis, milled silver crash bars, screws, ample dark control keys at left and orange safety pushbutton on right. Thin but armored. No gloves, no reflection, no graphics on screen. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-1910.jpg","status":"completed","use":"Tablet and physical controls","group":"Tablet","reason":"A broad black screen holds the live choice while the orange guard catches light.","picked":true,"time":"2026-12-21T21:29:26Z","title":"Turnaround sheet","bytes":16956043,"inputs":["inputs/orbit-1910.jpg"]},{"name":"pilot3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"pilot3.glb","id":"f02f2bfd-0c3b-48ba-bb3f-63ec4c2d4c1c","prompt":"","input":"higgsfield/inputs/pilot-front.jpg","status":"completed","use":"Tablet and physical controls","group":"Tablet","reason":"A broad black screen holds the live choice while the orange guard catches light.","picked":true,"time":"2026-12-21T21:37:27Z","title":"3D model","bytes":14265504,"inputs":["inputs/pilot-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"plants","price":2,"cat":"image","model":"nano_banana_3","file":"plants.png","id":"bd2705c8-64e0-43c7-9be3-6ea1fecc042b","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Sheet of exactly eight narrow horizontal elongated crop nameplates stacked directly adjacent with no gaps. Each rectangle precisely one eighth of image height. Each row fills the width with a SINGLE clear text centered in uppercase black industrial print on aged cream plastic. In order eight equal rows read (1) GENOVESE BASIL (2) CHERRY TOMATO (3) LITTLE GEM (4) CHARD (5) SWEET PEPPER (6) ROMA TOMATO (7) MINT (8) DWARF PEA. Do not print numbers in parentheses, no other words or elements. Slight darkened edges, tiny screw heads at left and right. Absolutely flat full bleed. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-1463.jpg","status":"completed","use":"Greenhouse · row labels","group":"Row signs","reason":"Eight crisp plant labels give the racks individual names.","picked":true,"time":"2026-12-21T21:44:26Z","title":"Crop labels","bytes":23133205,"inputs":["inputs/orbit-1463.jpg"]},{"name":"fuselage","price":2,"cat":"image","model":"nano_banana_3","file":"fuselage.png","id":"290b7a0b-01e1-437b-8304-dcacec38cc0f","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Model ONLY the central spacecraft seen down the axis of this station, a long narrow detailed industrial cylindrical freighter hub, six times longer than wide. Exclude mirror, wheel, solar panels, space and planet. Bone-white segmented pressure pods, deeply recessed plumbing, dark accordion rings, fuel pipes, tiny yellow strobes, small antennae; one symmetrical round axial docking socket on the nearer end. Main axis points upward across the three views, rocket nose pointing up. Stand the hub vertically. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-0147.jpg","status":"completed","use":"Spine of LANTERN-4","group":"Station spine","reason":"The long, narrow pressure pods work between wheel and port.","picked":true,"time":"2026-12-21T21:39:55Z","title":"Turnaround sheet","bytes":13752399,"inputs":["inputs/orbit-0147.jpg"]},{"name":"fuselage3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"fuselage3.glb","id":"e4c66573-56db-4a9e-be7d-5079c1655c39","prompt":"","input":"higgsfield/inputs/fuselage-front.jpg","status":"completed","use":"Spine of LANTERN-4","group":"Station spine","reason":"The long, narrow pressure pods work between wheel and port.","picked":true,"time":"2026-12-21T21:42:24Z","title":"3D model","bytes":26008440,"inputs":["inputs/fuselage-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"array","price":2,"cat":"image","model":"nano_banana_3","file":"array.png","id":"50a4b1b9-8aab-442e-b37b-dc1a3399e8de","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Only one photovoltaic surface texture. Seamless orthographic straight-on intricate repeating square grid of dark midnight navy blue crystalline solar panel cells, tiny silver horizontal conductive stripes and slim off-white seams. 8 rows of 8 square silicon cells, clipped corners, tantalum details. Fills edge to edge. Subtle cobalt blue iridescent blooms on cells, fine grain. No perspective, shadow, text, frames, space, imagery or spaceship. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-0147.jpg","status":"completed","use":"Station · photovoltaic tiles","group":"Solar panels","reason":"Silver conductors show the tilt of the dark photovoltaic wings.","picked":true,"time":"2026-12-21T21:41:43Z","title":"Photovoltaic tiles","bytes":27564348,"inputs":["inputs/orbit-0147.jpg"]},{"name":"halo","price":2,"cat":"image","model":"nano_banana_3","file":"halo.png","id":"151b4d41-cd36-47de-ab0c-2bfdeef90b76","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. The single massive circular spinning habitat wheel only from this spacecraft, removed as a subsystem. Ring with large open hole (84 percent diameter) all the way through. No other pieces, no central spokes, no background, no scene. The outside wrapped in pale ivory scuffed heat-resistant square tile panels. Exterior hatches, a few bands of silver metal, black structural girders and braces with gold piping visible all along the dark inside rim. Wheel standing vertically. Create ONE precise studio orthographic turnaround on seamless solid very light neutral grey. Three views of the SAME single object in exactly equal-width vertical thirds, all at identical scale, aligned, evenly lit, each whole silhouette fully inside its third with breathing room. Left third a near-frontal three-quarter about 18 degrees so depth is clear, centre third true side, right third back. No sheet titles, lines, dimension marks, logos, shadows, room, floor or extra objects. Fine wear, real bevels, consistent forms.","input":"higgsfield/inputs/orbit-0147.jpg","status":"completed","use":"Exterior habitat ring","group":"Habitat wheel","reason":"The large open center and ridged inner rim match the film’s single wheel.","picked":true,"time":"2026-12-21T21:39:55Z","title":"Turnaround sheet","bytes":18584282,"inputs":["inputs/orbit-0147.jpg"]},{"name":"halo3","price":37,"cat":"3d","model":"tripo_p2_image_to_3d","file":"halo3.glb","id":"bf9a6283-2225-4656-a343-8b686af40cd1","prompt":"","input":"higgsfield/inputs/halo-front.jpg","status":"completed","use":"Exterior habitat ring","group":"Habitat wheel","reason":"The large open center and ridged inner rim match the film’s single wheel.","picked":true,"time":"2026-12-21T21:42:26Z","title":"3D model","bytes":21762192,"inputs":["inputs/halo-front.jpg"],"views":["Three-quarter","Front","Side","Rear"]},{"name":"prism","price":2,"cat":"image","model":"nano_banana_3","file":"prism.png","id":"97be07b0-8338-43ef-92ac-7785c582c331","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Isolate a close flat, full bleed material texture of the huge optical mirror dish. Only the mirror, filling every pixel edge to edge with a dense perfectly regular honeycomb of metal hexagons, each one the exact same size, separated by thin graphite joints with tiny bolts. A mosaic of 45% burnished GOLD, 35% cool SILVER, and 20% dark bluish titanium facets arranged in small clusters. Each cell a flat metallic reflective tone with subtle fine brushed metal grain and a little angled variation. About twenty hexagons across. No other spacecraft parts, edges, shadows, planet, text, black space, sun glints, stars or horizon. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-0147.jpg","status":"completed","use":"Reflector · hex mirror coating","group":"Collector mirror","reason":"The gold, silver and blue hexagons echo the opening reflection.","picked":true,"time":"2026-12-21T21:41:43Z","title":"Mirror coating","bytes":25318424,"inputs":["inputs/orbit-0147.jpg"]},{"name":"pelagic","price":2,"cat":"image","model":"nano_banana_3","file":"pelagic.png","id":"5dbb1fbb-93aa-460b-b0af-e37799a970e9","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. This request is ONLY for the EARTH surface texture under the ship, seen from straight overhead. An immersive true-color orbital photograph looking straight down from 800 km altitude at Earth's North Pacific Ocean, filling every pixel with cobalt depths, silvery blue haze and crisp braided banks of white cumulus. Ocean covers 67 percent. At lower right a vast pristine spiral of a single cyclonic storm, eye visible, diameter one third the picture width. Two tiny dotted strings of Pacific islands. Subtle deep natural daytime shadows from cloud tops, fine cirrus whorls across the open water. Flat texture filling all four edges, uniform scale, no horizon or curvature, no land masses, no black space, no spacecraft or objects, no titles or border.","input":"higgsfield/inputs/orbit-0147.jpg","status":"completed","use":"Planet · daylight ocean","group":"Daylight Earth","reason":"The cloud spiral gives the pilot a stable reference for roll.","picked":true,"time":"2026-12-21T21:41:43Z","title":"Ocean and clouds","bytes":39888978,"inputs":["inputs/orbit-0147.jpg"]},{"name":"sodium","price":2,"cat":"image","model":"nano_banana_3","file":"sodium.png","id":"2a51bc4f-52d9-47c5-b58a-07c9d715b1f4","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. ONLY Earth’s night surface seen vertically from directly overhead, NASA-like orbital photograph with true scale cities. A dark, dark midnight navy sea and near-black unlit landscape, warm orange tracery and clusters of thousands of tiny dots of city lights on both sides of an irregular coastline around two connected seas, all resembling the Mediterranean Sea at night. Towns separated by winding amber chains of pin lights winding up the valleys of a continent. Varied densities and satellite towns, vast negative dark space, some delicate clouds. Flat straight-down texture edge to edge touching every border. No aurora, no horizon or curvature, no black space or station or window or mirror, no white text or borders or grid.","input":"higgsfield/inputs/orbit-1643.jpg","status":"completed","use":"Planet · night lights","group":"Night Earth","reason":"The warm chains of towns trace a coastline with room for unlit sea.","picked":true,"time":"2026-12-21T21:41:43Z","title":"City lights","bytes":27359408,"inputs":["inputs/orbit-1643.jpg"]},{"name":"crown","price":2,"cat":"image","model":"nano_banana_3","file":"crown.png","id":"69e70b36-5487-4cfe-9c6b-cc92c2bd273e","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Isolate ONLY the luminous aurora from the reference on pitch BLACK. A perfect panoramic horizontal band of a single long, thin, rippling green-blue aurora borealis ribbon seen edge-on in Earth's atmosphere by an orbiting astronaut. Thin softly billowing folded curtain, bright vivid emerald-turquoise filaments at the lower edge and delicate wispy vertical magnetic strands fading upwards into black, very subtle violet tint to tallest upper fringes, spans left edge to right edge. Centered at mid-height, black margins above and below. Zero ground, planet, horizon, sky texture, grain, stars, border, text or other objects. Ready for additive compositing.","input":"higgsfield/inputs/orbit-1643.jpg","status":"completed","use":"Planet · auroral emission","group":"Aurora","reason":"The ribbon has distinct fine filaments and a clean black field for additive blending.","picked":true,"time":"2026-12-21T21:41:43Z","title":"Auroral emission","bytes":8174026,"inputs":["inputs/orbit-1643.jpg"]},{"name":"cameraShell","price":2,"cat":"image","model":"nano_banana_3","file":"cameraShell.png","id":"07e55800-89a2-4e0f-9b1e-fffc73407835","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Flat surface for one long extruded overhead windshield strut from this cockpit. Square area filled with four long parallel dark gunmetal support beam faces exactly vertical, thick black rubber gasket grooves, raised ridged silver trim, steel bolts, small cable channels, chipped black enamel over milled titanium. No writing, people or other objects. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-0407.jpg","status":"completed","use":"Tug · canopy ribs","group":"Canopy struts","reason":"Long parallel ridges fit the window frame.","picked":true,"time":"2026-12-21T21:41:43Z","title":"Window ribs","bytes":30471020,"inputs":["inputs/orbit-0407.jpg"]},{"name":"ident","price":2,"cat":"image","model":"nano_banana_3","file":"ident.png","id":"cfb2f722-a6f1-43b7-94f3-968a681e70b4","prompt":"LANTERN-4 orbital salvage. Photoreal industrial engineering, satin bone-white enamel over chipped gunmetal, oxidized petrol blue fittings, marigold safety paint, black gaskets, brushed steel fasteners, amber practicals and cool shadow. Extract and typeset only the exact title LANTERN in capitals on perfectly solid pitch black. Single clean beautifully spaced weightless ultra thin white geometric sans serif lettering, wide generous letter spacing, same simple geometry as the title in the reference. Modernist film titles. The single word reaches almost edge to edge horizontally and centered vertically with large pure black margins. Absolutely no other type, symbols, images, stars, shadows, flare, highlights or framing. Single orthographic albedo texture covering the entire image. Even diffuse studio light. No perspective, borders, margins or cast shadows.","input":"higgsfield/inputs/orbit-2157.jpg","status":"completed","use":"Title and credits · wordmark","group":"Wordmark","reason":"The spare, widely spaced capitals carry through from the film’s final frame.","picked":true,"time":"2026-12-21T21:44:26Z","title":"Title lettering","bytes":8095363,"inputs":["inputs/orbit-2157.jpg"]}];</script>
+  <script>'use strict';
+const $=selector=>document.querySelector(selector);
+const text=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const icons={
+  play:'M6 4 19 12 6 20Z',
+  search:'M20.5 20.5 16 16 M18 10.5A7.5 7.5 0 1 1 3 10.5A7.5 7.5 0 1 1 18 10.5Z',
+  expand:'M15 4 H20 V9 M4 15V20H9 M20 4 14 10 M4 20 10 14',
+  download:'M12 3V15M7 10 12 15 17 10 M4 16V20H20V16',
+  check:'M4 13 9.5 18 20 6',
+  prev:'M15 5 8 12 15 19',next:'M9 5 16 12 9 19',
+  close:'M5 5 19 19M19 5 5 19',down:'M5 9 12 16 19 9'
+};
+const icon=name=>`<svg aria-hidden="true" viewBox="0 0 24 24" fill="${name==='play'?'currentColor':'none'}" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="${icons[name]}"/></svg>`;
+const model={
+  nano_banana_3:'Nano Banana 3',seedance_2_6:'Seedance 2.6',mirelo_text_to_audio:'Mirelo',
+  tripo_p2_image_to_3d:'Tripo P2',meshy_rigging:'Meshy Rigging'
+};
+const cats={all:'All',image:'Images','3d':'Models',video:'Video',audio:'Audio'};
+const groups=[...new Set(jobs.map(j=>j.group))];
+const groupIndex=group=>String(groups.indexOf(group)+1).padStart(2,'0');
+const price=list=>list.reduce((s,j)=>s+j.price,0);
+const credits=value=>value+(value===1?' credit':' credits');
+const duration=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+const size=n=>n>=1048576?(n/1048576).toFixed(1)+' MB':Math.round(n/1024)+' KB';
+const count=(n,label)=>n+' '+label+(n===1?'':'s');
+const picked=j=>j.picked?`<span class="picked">${icon('check')}Selected</span>`:'<span>Alternate</span>';
+const poster=(j,index)=>`thumbs/${j.name}${index===undefined?'':'-'+index}.jpg`;
+const summary=list=>`${count(new Set(list.map(j=>j.group)).size,'asset')} · ${count(list.length,'job')} · ${credits(price(list))}`;
+const video=jobs.find(j=>j.cat==='video');
+const lookup=new Map(jobs.map(j=>[j.name,j]));
+const fields=new Map(jobs.map(j=>[j.name,
+  [j.group,j.title,j.use,j.reason,j.id,j.model,model[j.model],j.file,j.input,j.prompt,j.status,j.cat,j.time,
+  j.cat==='3d'?'model glb turntable':'',j.cat==='audio'?'sound effect foley':''].join(' ').toLowerCase()
+]));
+const inspector=$('#inspector'), gallery=$('#gallery'), find=$('#find'), jump=$('#jump');
+let type='all', visible=jobs, sequence=[], current=0;
+$('#totals').innerHTML=summary(jobs).split(' · ').map(s=>`<span>${s.replace(/^[\d.]+/,'<b>$&</b>')}</span>`).join('<i></i>');
+$('#categories').innerHTML=Object.entries(cats).map(([c,title])=>
+  `<button data-type="${c}">${title}<span>${c==='all'?jobs.length:jobs.filter(j=>j.cat===c).length}</span></button>`
+).join('');
+$('#preview').innerHTML=`${icon('play')}Play approach <span>${duration(video.seconds)}</span>`;
+$('.loupe').innerHTML=icon('search');
+$('.jump').insertAdjacentHTML('beforeend',icon('down'));
+$('#previous').innerHTML=icon('prev');
+$('#next').innerHTML=icon('next');
+$('#close').innerHTML=icon('close');
+
+function sound(j) {
+  const bars=j.bars.map((n,i)=>{
+    const y=Math.max(1,n*.49);
+    return `M${i*3+1.5},${50-y}v${2*y}`;
+  }).join('');
+  return `<div class="audio media">
+    <svg aria-hidden="true" class="wave" viewBox="0 0 384 100" preserveAspectRatio="none">
+      <path fill="none" stroke="currentColor" stroke-width="1.5" d="${bars}"/>
+    </svg>
+    <audio controls preload="metadata" aria-label="${text(j.title)}" src="${j.file}"></audio>
+  </div>`;
+}
+function clip(j) {
+  return `<video controls playsinline preload="metadata" poster="${poster(j)}" aria-label="${j.title}" src="${j.file}"></video>`;
+}
+function media(j) {
+  if(j.cat==='audio')return sound(j);
+  if(j.cat==='video')return `<div class="media">${clip(j)}</div>`;
+  if(j.cat==='3d'){
+    const rig=j.views.length===5;
+    const button=i=>`<button data-open="${j.name}" data-view="${i}" title="${j.views[i]}">
+      <img loading="lazy" alt="${text(j.group)} · ${j.views[i]}" src="${poster(j,i)}">
+    </button>`;
+    return `<div class="media turntable">${button(rig?4:0)}
+      <div class="rail">${(rig?[0,1,2,3]:[1,2,3]).map(button).join('')}</div></div>`;
+  }
+  const framing=j.title==='Turnaround sheet'?'sheet':
+    ['ident','badge','inventory','labels','plants','crown','visor'].includes(j.name)?'single full':'single';
+  return `<button data-open="${j.name}" class="media ${framing}">
+    <img loading="lazy" alt="${text(j.group)} · ${text(j.title)}" src="${poster(j)}">
+    <span class="expand">${icon('expand')}</span></button>`;
+}
+function download(j,full=false) {
+  return `<a class="download" href="${j.file}" download title="Download ${j.file} · ${size(j.bytes)}" aria-label="Download original ${j.file}">
+    ${icon('download')}${full?'Download '+j.file+' · '+size(j.bytes):j.file.split('.').pop().toUpperCase()}</a>`;
+}
+function card(j){
+  return `<article class="job" data-job="${j.id}">
+    ${media(j)}
+    <div class="copy">
+      <div class="title"><button data-open="${j.name}">${text(j.title)}</button>${picked(j)}</div>
+      <div class="model">${text(model[j.model])} <i></i> ${credits(j.price)}</div>
+      <p class="reason">${text(j.reason)}</p>
+      <div class="actions"><button data-open="${j.name}" aria-label="Job details for ${j.file}">Job details ${icon('next')}</button>${download(j)}</div>
+    </div>
+  </article>`;
+}
+// Build the full contact sheet once. Filtering preserves media playback state
+// and avoids repeatedly reloading the underlying thumbnail files from disk.
+gallery.innerHTML=groups.map(name=>{
+  const list=jobs.filter(j=>j.group===name), index=groupIndex(name);
+  return `<section id="asset-${index}" class="group" aria-label="${text(name)}">
+    <div class="grouphead"><span class="number">${index}</span><h2>${text(name)}</h2>
+      <span class="rule"></span><span class="amount"></span></div>
+    <div class="cards">${list.map(card).join('')}</div>
+  </section>`;
+}).join('');
+const cards=[...gallery.querySelectorAll('article')];
+function pause(except) {
+  document.querySelectorAll('audio,video').forEach(el=>{if(el!==except&&!el.paused)el.pause()});
+}
+document.addEventListener('play',ev=>pause(ev.target),true);
+function filter(restore=false) {
+  const scrolled=restore && $('#filters').getBoundingClientRect().top<=1;
+  const query=find.value.trim().toLowerCase().split(/\s+/);
+  visible=jobs.filter((j,i)=>{
+    const show=(type==='all'||j.cat===type)&&query.every(word=>fields.get(j.name).includes(word));
+    cards[i].hidden=!show;
+    if(!show)cards[i].querySelector('audio,video')?.pause();
+    return show;
+  });
+  let options='<option value="">Jump to asset</option>';
+  for(const name of groups) {
+    const list=visible.filter(j=>j.group===name), index=groupIndex(name), group=$('#asset-'+index);
+    group.hidden=!list.length;
+    if(!list.length)continue;
+    group.style.setProperty('--columns',Math.min(3,list.length));
+    group.dataset.count=Math.min(3,list.length);
+    group.querySelector('.amount').textContent=list.length>1?count(list.length,'job')+' · '+credits(price(list)):credits(price(list));
+    options+=`<option value="${index}">${index} · ${text(name)}</option>`;
+  }
+  gallery.classList.toggle('solo',visible.length===1);
+  jump.innerHTML=options;
+  jump.disabled=visible.length===0;
+  document.querySelectorAll('[data-type]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.type===type));
+  $('#summary').hidden=type==='all'&&!find.value.trim();
+  $('#matches').textContent=visible.length?summary(visible):'No matching jobs. Try a filename or a shorter search.';
+  if(scrolled)
+    window.scrollTo(0,$('#top').offsetHeight);
+}
+function reset() {type='all';find.value='';filter(true)}
+$('#reset').onclick=reset;
+find.oninput=()=>filter(true);
+$('#categories').onclick=ev=>{
+  const button=ev.target.closest('button');
+  if(button){type=button.dataset.type;filter(true)}
+};
+jump.onchange=()=>{
+  if(!jump.value)return;
+  const target=$('#asset-'+jump.value);
+  target.scrollIntoView({block:'start'});
+  jump.value='';
+};
+filter();
+
+function fieldsFor(j) {
+  const inputs=j.inputs.length?j.inputs.map(f=>
+    `<a href="${f}" ${f.endsWith('.glb')?'download':'target="_blank" rel="noopener"'}>${text(f)}</a>`
+  ).join(''):'Text only';
+  const prompt=j.prompt || (j.model==='meshy_rigging'
+    ? 'No text prompt. The input was a 3D model with the idle action requested.'
+    : 'No text prompt. Tripo P2 used the input image directly.');
+  return `<div class="kicker">${text(j.title)}${picked(j)}</div>
+    <h3 id="jobTitle">${text(j.group)}</h3>
+    <p class="reason">${text(j.reason)}</p>
+    ${download(j,true)}
+    <dl>
+      <dt>Use</dt><dd>${text(j.use)}</dd>
+      <dt>Model and price</dt><dd>${text(model[j.model])} · ${credits(j.price)}<code>${text(j.model)}</code></dd>
+      <dt>Job ID</dt><dd><code>${j.id}</code></dd>
+      <dt>Submitted</dt><dd>${text(j.time.replace('T',' ').replace('Z',' UTC'))} · ${text(j.status)}</dd>
+      <dt>Input</dt><dd>${inputs}</dd>
+      <dt>Prompt</dt><dd class="prompt">${text(prompt)}</dd>
+    </dl>`;
+}
+function inspect(index,view=0) {
+  pause();
+  current=index;
+  const j=sequence[index], stage=$('#stage');
+  $('#counter').textContent=`${index+1} / ${sequence.length}`;
+  $('#previous').disabled=index===0;
+  $('#next').disabled=index===sequence.length-1;
+  if(j.cat==='audio')stage.innerHTML=sound(j);
+  if(j.cat==='video')stage.innerHTML=clip(j);
+  if(j.cat==='image')stage.innerHTML=`<img class="large" src="${poster(j,'large')}" alt="${text(j.group)}">`;
+  if(j.cat==='3d') {
+    stage.innerHTML=`<img class="large" alt="">
+      <div role="group" aria-label="Turntable views" class="viewlist">
+        ${j.views.map((label,i)=>`<button data-angle="${i}"><img src="${poster(j,i)}" alt="">${label}</button>`).join('')}
+      </div>`;
+    const setAngle=n=>{
+      const img=stage.querySelector('.large');
+      img.src=poster(j,n);
+      img.alt=j.group+' · '+j.views[n];
+      stage.querySelectorAll('[data-angle]').forEach((button,i)=>{
+        button.setAttribute('aria-pressed',i===n);
+        button.onclick=()=>setAngle(i);
+      });
+    };
+    setAngle(view);
+  }
+  $('#details').innerHTML=fieldsFor(j);
+  if(!inspector.open)inspector.showModal();
+  $('.inspection').scrollTop=0;
+  $('#details').scrollTop=0;
+}
+gallery.onclick=ev=>{
+  const button=ev.target.closest('[data-open]');
+  if(!button)return;
+  sequence=visible;
+  inspect(sequence.indexOf(lookup.get(button.dataset.open)),Number(button.dataset.view||0));
+};
+$('#preview').onclick=()=>{
+  sequence=jobs;
+  inspect(sequence.indexOf(video));
+  $('#stage video').play().catch(()=>{});
+};
+$('#previous').onclick=()=>inspect(current-1);
+$('#next').onclick=()=>inspect(current+1);
+$('#close').onclick=()=>inspector.close();
+inspector.onclose=()=>{if(inspector.open)return;$('#stage').replaceChildren();$('#details').replaceChildren()};
+inspector.onclick=ev=>{
+  if(ev.target!==inspector)return;
+  const r=inspector.getBoundingClientRect();
+  if(ev.clientX<r.left||ev.clientX>r.right||ev.clientY<r.top||ev.clientY>r.bottom)inspector.close();
+};
+document.addEventListener('keydown',ev=>{
+  if(ev.metaKey||ev.ctrlKey||ev.altKey)return;
+  if(inspector.open) {
+    if(ev.target.matches('audio, video'))return;
+    if(ev.key==='ArrowRight'&&current+1<sequence.length)inspect(current+1);
+    if(ev.key==='ArrowLeft'&&current>0)inspect(current-1);
+  } else if(ev.key==='/'&&ev.target!==find) {
+    ev.preventDefault();find.focus();find.select();
+  } else if(ev.key==='Escape'&&ev.target===find) {
+    find.value='';find.blur();filter(true);
+  }
+});
+</script>
+</body>
+</html>

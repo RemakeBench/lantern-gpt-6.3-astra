@@ -1,0 +1,199 @@
+{
+  "name": "wheel3",
+  "source": "higgsfield/wheel3.glb",
+  "dest": "studio/payload/wheel3.glb",
+  "role": "Hatch crank",
+  "parts": "Hub, ring, radial spokes, grip bracket and offset handgrip.",
+  "sourceBytes": 18619044,
+  "packedBytes": 3480076,
+  "yawDegrees": -90,
+  "yaw": -1.5707963267948966,
+  "orientationEvidence": "The black grip projects toward positive X in the source. The spindle is below the box center.",
+  "anchors": {
+    "pivot": [
+      0,
+      -0.088,
+      -0.097
+    ],
+    "back": [
+      0,
+      -0.088,
+      -0.344
+    ],
+    "grip": [
+      0.02,
+      0.265,
+      0.31
+    ],
+    "outerRadius": 0.415
+  },
+  "caveat": "Use the spindle as the pivot. Centering on the full bounds produces an eccentric rotation.",
+  "triangles": 35194,
+  "vertices": 37138,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_41fe97be-d0c8-4b45-a65e-489e8ad021c2",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.343994,
+      -0.499756,
+      -0.415771
+    ],
+    "max": [
+      0.343994,
+      0.499756,
+      0.415771
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.687988,
+      0.999512,
+      0.831543
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.415771,
+      -0.499756,
+      -0.343994
+    ],
+    "max": [
+      0.415771,
+      0.499756,
+      0.343994
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.831543,
+      0.999512,
+      0.687988
+    ]
+  },
+  "uv": {
+    "min": [
+      0.001195,
+      0.003155
+    ],
+    "max": [
+      0.998805,
+      0.998805
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006674,
+  "textures": {
+    "color": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 3281277,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 1239181,
+      "bits": 8
+    },
+    "mr": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2612211,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 710954,
+      "bits": 7
+    },
+    "normal": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 11175195,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 627306,
+      "bits": 8
+    }
+  },
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": true,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 65,
+  "colorQuality": 92,
+  "repaired": [],
+  "roll": 0,
+  "rollDegrees": 0
+}

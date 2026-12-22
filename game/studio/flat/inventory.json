@@ -1,0 +1,15 @@
+{
+  "id": "inventory",
+  "source": "higgsfield/inventory.png",
+  "sourceBytes": 18288647,
+  "sourceSize": [
+    3504,
+    4672
+  ],
+  "path": "studio/payload/inventory.webp",
+  "width": 1152,
+  "height": 1536,
+  "quality": 93,
+  "alpha": false,
+  "bytes": 175184
+}

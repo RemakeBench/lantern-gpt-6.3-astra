@@ -1,0 +1,192 @@
+{
+  "name": "rib3",
+  "source": "higgsfield/rib3.glb",
+  "dest": "studio/payload/rib3.glb",
+  "role": "Transfer portal",
+  "parts": "Outer shell, recessed sill, vertical side panels, fittings and lamps.",
+  "sourceBytes": 12478364,
+  "packedBytes": 2266580,
+  "rollDegrees": 0,
+  "roll": 0,
+  "yawDegrees": -90,
+  "yaw": -1.5707963267948966,
+  "orientationEvidence": "A rotation from +X to +Z clears the axial centerline through the square opening.",
+  "anchors": {
+    "clearRadius": 0.32203,
+    "horizontal": [
+      -0.33058,
+      0.32203
+    ],
+    "vertical": [
+      -0.34399,
+      0.34146
+    ]
+  },
+  "caveat": "The opening is slightly off center. Allow clearance for the inner lip.",
+  "triangles": 18165,
+  "vertices": 22811,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_012eb13d-8bee-4fc3-90e9-df7ffb1f39fc",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.171143,
+      -0.488037,
+      -0.499756
+    ],
+    "max": [
+      0.171143,
+      0.488037,
+      0.499756
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.342285,
+      0.976074,
+      0.999512
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.499756,
+      -0.488037,
+      -0.171143
+    ],
+    "max": [
+      0.499756,
+      0.488037,
+      0.171143
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.999512,
+      0.976074,
+      0.342285
+    ]
+  },
+  "uv": {
+    "min": [
+      0.000936,
+      0.041542
+    ],
+    "max": [
+      0.999064,
+      0.999064
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006188,
+  "textures": {
+    "color": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2791970,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 861329,
+      "bits": 8
+    },
+    "mr": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2218801,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 518560,
+      "bits": 7
+    },
+    "normal": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 6535161,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 331228,
+      "bits": 8
+    }
+  },
+  "colorQuality": 92,
+  "repaired": [],
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": true,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 2
+}

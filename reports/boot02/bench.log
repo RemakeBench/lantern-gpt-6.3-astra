@@ -1,0 +1,39 @@
+Mon Dec 21 08:15:51 UTC 2026
+fd93c6ab2d6f2070d580372d089c3e89ced3d68afa9a92da40456f57627aaaec  code.tgz
+optix8.tar.gz: OK
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+-- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.43") 
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found CUDAToolkit: /usr/local/cuda/targets/x86_64-linux/include (found suitable version "12.8.93", minimum required is "12.2") 
+-- Configuring done (0.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/l4/tests
+[ 14%] Generating lantern_trace.ptx
+[ 14%] Built target film_ptx
+[ 28%] Generating lantern_post.o
+[ 42%] Building CXX object CMakeFiles/lantern.dir/src/main.cpp.o
+[ 57%] Building CXX object CMakeFiles/lantern.dir/src/kit.cpp.o
+[ 85%] Building CXX object CMakeFiles/lantern.dir/src/render_tests.cpp.o
+[ 85%] Building CXX object CMakeFiles/lantern.dir/src/render_gpu.cpp.o
+[100%] Linking CXX executable lantern
+[100%] Built target lantern
+Mon Dec 21 08:16:00 UTC 2026
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=21715 denoiser=HDR+albedo+normal width=3840 height=2160 startup=1.4972s
+INVENTORY frame=1 meshes=106 vertices=53836 triangles=52192 instances=485 expanded_triangles=150316 materials=19 lights=3 beams=0 planet=0
+FRAME frame=1 width=3840 height=2160 spp=16 bounces=4 clay=0 scene=0.0020 accel=0.0167 trace=0.1484 denoise=0.0228 post=0.8448 new_gas=102 moving=0 render=1.0347 total=1.0349
+COMPLETE frames=1 elapsed=2.9105
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=21715 denoiser=HDR+albedo+normal width=3840 height=2160 startup=0.3125s
+INVENTORY frame=1 meshes=0 vertices=0 triangles=0 instances=0 expanded_triangles=0 materials=0 lights=0 beams=0 planet=1
+FRAME frame=1 width=3840 height=2160 spp=16 bounces=4 clay=0 scene=0.0000 accel=0.0000 trace=0.0152 denoise=0.0215 post=0.0171 new_gas=0 moving=0 render=0.0538 total=0.0540
+COMPLETE frames=1 elapsed=0.6924
+Mon Dec 21 08:16:04 UTC 2026

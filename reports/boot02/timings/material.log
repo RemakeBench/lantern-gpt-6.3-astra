@@ -1,0 +1,15 @@
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=21715 denoiser=HDR+albedo+normal width=3840 height=2160 startup=0.3685s
+INVENTORY frame=1 meshes=106 vertices=53836 triangles=52192 instances=485 expanded_triangles=150316 materials=19 lights=3 beams=0 planet=0
+FRAME frame=1 width=3840 height=2160 spp=24 bounces=4 clay=0 scene=0.0020 accel=0.0166 trace=0.2155 denoise=0.0224 post=0.0207 new_gas=102 moving=0 render=0.2772 total=0.2774
+INVENTORY frame=2 meshes=106 vertices=53836 triangles=52192 instances=485 expanded_triangles=150316 materials=19 lights=3 beams=0 planet=0
+FRAME frame=2 width=3840 height=2160 spp=24 bounces=4 clay=0 scene=0.0019 accel=0.0006 trace=0.2069 denoise=0.0206 post=0.0173 new_gas=0 moving=0 render=0.2474 total=0.2505
+INVENTORY frame=3 meshes=106 vertices=53836 triangles=52192 instances=485 expanded_triangles=150316 materials=19 lights=3 beams=0 planet=0
+FRAME frame=3 width=3840 height=2160 spp=24 bounces=4 clay=0 scene=0.0019 accel=0.0006 trace=0.2073 denoise=0.0205 post=0.0157 new_gas=0 moving=0 render=0.2460 total=0.2492
+INVENTORY frame=4 meshes=106 vertices=53836 triangles=52192 instances=485 expanded_triangles=150316 materials=19 lights=3 beams=0 planet=0
+FRAME frame=4 width=3840 height=2160 spp=24 bounces=4 clay=0 scene=0.0019 accel=0.0007 trace=0.2074 denoise=0.0206 post=0.0159 new_gas=0 moving=0 render=0.2464 total=0.2465
+INVENTORY frame=5 meshes=106 vertices=53836 triangles=52192 instances=485 expanded_triangles=150316 materials=19 lights=3 beams=0 planet=0
+FRAME frame=5 width=3840 height=2160 spp=24 bounces=4 clay=0 scene=0.0019 accel=0.0006 trace=0.2074 denoise=0.0206 post=0.0035 new_gas=0 moving=0 render=0.2341 total=0.2342
+INVENTORY frame=6 meshes=106 vertices=53836 triangles=52192 instances=485 expanded_triangles=150316 materials=19 lights=3 beams=0 planet=0
+FRAME frame=6 width=3840 height=2160 spp=24 bounces=4 clay=0 scene=0.0019 accel=0.0007 trace=0.2076 denoise=0.0205 post=0.0035 new_gas=0 moving=0 render=0.2343 total=0.2344
+COMPLETE frames=6 elapsed=1.8678

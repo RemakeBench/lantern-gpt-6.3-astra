@@ -1,0 +1,15 @@
+{
+  "id": "gasket",
+  "source": "higgsfield/gasket.png",
+  "sourceBytes": 27865715,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/gasket.webp",
+  "width": 1024,
+  "height": 1024,
+  "quality": 89,
+  "alpha": false,
+  "bytes": 44684
+}

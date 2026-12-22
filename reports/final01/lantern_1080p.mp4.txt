@@ -1,0 +1,2 @@
+stream|codec_name=h264|profile=High|codec_type=video|width=1920|height=1080|pix_fmt=yuv420p|color_range=tv|color_space=bt709|color_transfer=bt709|color_primaries=bt709|avg_frame_rate=30/1|time_base=1/30|start_pts=0|duration_ts=2250|duration=75.000000|bit_rate=19917084|nb_read_packets=2250
+stream|codec_name=aac|profile=LC|codec_type=audio|sample_rate=48000|channels=2|avg_frame_rate=0/0|time_base=1/48000|start_pts=0|duration_ts=3600000|duration=75.000000|bit_rate=257040|nb_read_packets=3517

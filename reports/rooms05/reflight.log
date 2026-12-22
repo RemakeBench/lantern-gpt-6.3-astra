@@ -1,0 +1,133 @@
+Mon Dec 21 09:39:58 UTC 2026
+2dd72588a9b759f07a000650f3eb5b724e7dba95fa2022fb933cc2418fc0e0b9  code.tgz
+optix8.tar.gz: OK
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+-- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.43") 
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found CUDAToolkit: /usr/local/cuda/targets/x86_64-linux/include (found suitable version "12.8.93", minimum required is "12.2") 
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/l4/check
+[  4%] Generating lantern_trace.ptx
+[  4%] Built target film_ptx
+[  9%] Generating lantern_post.o
+[ 14%] Building CXX object CMakeFiles/lantern.dir/src/main.cpp.o
+[ 23%] Building CXX object CMakeFiles/lantern.dir/src/render_tests.cpp.o
+[ 23%] Building CXX object CMakeFiles/lantern.dir/src/scenes/choice_demo.cpp.o
+[ 28%] Building CXX object CMakeFiles/lantern.dir/src/kit.cpp.o
+[ 33%] Building CXX object CMakeFiles/lantern.dir/src/scenes/cockpit_demo.cpp.o
+[ 38%] Building CXX object CMakeFiles/lantern.dir/src/scenes/cupola_demo.cpp.o
+[ 42%] Building CXX object CMakeFiles/lantern.dir/src/scenes/dispatch.cpp.o
+[ 47%] Building CXX object CMakeFiles/lantern.dir/src/scenes/garden_demo.cpp.o
+[ 52%] Building CXX object CMakeFiles/lantern.dir/src/scenes/plants.cpp.o
+[ 57%] Building CXX object CMakeFiles/lantern.dir/src/scenes/plants_demo.cpp.o
+[ 61%] Building CXX object CMakeFiles/lantern.dir/src/scenes/recorder_demo.cpp.o
+[ 66%] Building CXX object CMakeFiles/lantern.dir/src/scenes/robot.cpp.o
+[ 71%] Building CXX object CMakeFiles/lantern.dir/src/scenes/robot_demo.cpp.o
+[ 76%] Building CXX object CMakeFiles/lantern.dir/src/scenes/station.cpp.o
+[ 80%] Building CXX object CMakeFiles/lantern.dir/src/scenes/station_demo.cpp.o
+[ 85%] Building CXX object CMakeFiles/lantern.dir/src/scenes/suit.cpp.o
+[ 90%] Building CXX object CMakeFiles/lantern.dir/src/scenes/suit_demo.cpp.o
+[ 95%] Building CXX object CMakeFiles/lantern.dir/src/render_gpu.cpp.o
+[100%] Linking CXX executable lantern
+[100%] Built target lantern
+Mon Dec 21 09:40:12 UTC 2026
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=23403 denoiser=HDR+albedo+normal width=1344 height=756 startup=1.6586s
+FRAME frame=147 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0323 accel=0.1106 trace=0.9262 denoise=0.0049 post=0.0006 new_gas=855 moving=0 render=1.0746 total=1.0747
+FRAME frame=301 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0812 accel=0.0599 trace=0.4824 denoise=0.0030 post=0.0005 new_gas=425 moving=13582 render=0.6269 total=0.6270
+FRAME frame=370 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0763 accel=0.0108 trace=0.5058 denoise=0.0031 post=0.0005 new_gas=7 moving=13582 render=0.5963 total=0.5964
+FRAME frame=407 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0688 accel=0.0112 trace=0.5229 denoise=0.0031 post=0.0020 new_gas=5 moving=13582 render=0.6079 total=0.6080
+FRAME frame=441 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0690 accel=0.0111 trace=0.5513 denoise=0.0030 post=0.0005 new_gas=5 moving=13582 render=0.6348 total=0.6349
+FRAME frame=493 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0687 accel=0.0111 trace=0.5776 denoise=0.0030 post=0.0005 new_gas=4 moving=13582 render=0.6609 total=0.6610
+FRAME frame=552 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0693 accel=0.0112 trace=0.5918 denoise=0.0030 post=0.0005 new_gas=10 moving=13582 render=0.6758 total=0.6759
+FRAME frame=572 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0684 accel=0.0111 trace=0.5946 denoise=0.0030 post=0.0004 new_gas=6 moving=13580 render=0.6776 total=0.6777
+FRAME frame=584 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0754 accel=0.0082 trace=0.5509 denoise=0.0031 post=0.0004 new_gas=5 moving=298 render=0.6381 total=0.6381
+FRAME frame=593 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0868 accel=0.0083 trace=0.5472 denoise=0.0030 post=0.0019 new_gas=6 moving=276 render=0.6472 total=0.6473
+FRAME frame=600 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0687 accel=0.0083 trace=0.5479 denoise=0.0030 post=0.0005 new_gas=4 moving=254 render=0.6285 total=0.6286
+FRAME frame=1020 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0299 accel=0.0390 trace=0.3032 denoise=0.0031 post=0.0005 new_gas=312 moving=0 render=0.3757 total=0.3758
+FRAME frame=1463 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.1376 accel=0.0962 trace=0.3627 denoise=0.0030 post=0.0005 new_gas=682 moving=414 render=0.6000 total=0.6001
+FRAME frame=1643 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.1500 accel=0.0178 trace=0.4284 denoise=0.0030 post=0.0019 new_gas=103 moving=221 render=0.6012 total=0.6013
+FRAME frame=1876 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.1801 accel=0.0343 trace=0.4508 denoise=0.0030 post=0.0020 new_gas=135 moving=754 render=0.6701 total=0.6702
+FRAME frame=1910 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.1805 accel=0.0169 trace=0.4581 denoise=0.0031 post=0.0005 new_gas=6 moving=754 render=0.6591 total=0.6592
+FRAME frame=1969 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.1784 accel=0.0168 trace=0.4419 denoise=0.0031 post=0.0016 new_gas=7 moving=754 render=0.6419 total=0.6420
+FRAME frame=2008 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.1712 accel=0.0169 trace=0.4535 denoise=0.0031 post=0.0005 new_gas=14 moving=732 render=0.6452 total=0.6453
+FRAME frame=2157 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0189 accel=0.0245 trace=0.1410 denoise=0.0030 post=0.0005 new_gas=133 moving=14356 render=0.1879 total=0.1880
+COMPLETE frames=19 elapsed=13.6097
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=23403 denoiser=HDR+albedo+normal width=1344 height=756 startup=0.3140s
+FRAME frame=147 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0358 accel=0.1049 trace=0.1822 denoise=0.0068 post=0.0019 new_gas=855 moving=0 render=0.3316 total=0.3317
+FRAME frame=301 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0937 accel=0.0600 trace=0.5471 denoise=0.0030 post=0.0018 new_gas=425 moving=13582 render=0.7056 total=0.7057
+FRAME frame=370 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0815 accel=0.0113 trace=0.5755 denoise=0.0030 post=0.0019 new_gas=7 moving=13582 render=0.6732 total=0.6733
+FRAME frame=407 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0693 accel=0.0115 trace=0.6012 denoise=0.0031 post=0.0022 new_gas=5 moving=13582 render=0.6871 total=0.6872
+FRAME frame=441 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0689 accel=0.0110 trace=0.6328 denoise=0.0030 post=0.0005 new_gas=5 moving=13582 render=0.7162 total=0.7163
+FRAME frame=493 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0797 accel=0.0106 trace=0.6616 denoise=0.0031 post=0.0005 new_gas=4 moving=13582 render=0.7555 total=0.7556
+FRAME frame=552 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0692 accel=0.0113 trace=0.6679 denoise=0.0031 post=0.0005 new_gas=10 moving=13582 render=0.7520 total=0.7520
+FRAME frame=572 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0710 accel=0.0118 trace=0.6728 denoise=0.0031 post=0.0005 new_gas=6 moving=13580 render=0.7592 total=0.7592
+FRAME frame=584 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0766 accel=0.0079 trace=0.5772 denoise=0.0030 post=0.0004 new_gas=5 moving=298 render=0.6652 total=0.6653
+FRAME frame=593 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0691 accel=0.0079 trace=0.5761 denoise=0.0031 post=0.0005 new_gas=6 moving=276 render=0.6567 total=0.6568
+FRAME frame=600 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0730 accel=0.0084 trace=0.5683 denoise=0.0031 post=0.0005 new_gas=4 moving=254 render=0.6532 total=0.6533
+FRAME frame=1020 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0298 accel=0.0394 trace=0.2664 denoise=0.0030 post=0.0005 new_gas=312 moving=0 render=0.3391 total=0.3428
+FRAME frame=1463 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.1448 accel=0.0971 trace=0.3584 denoise=0.0030 post=0.0005 new_gas=682 moving=414 render=0.6039 total=0.6040
+FRAME frame=1643 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.1092 accel=0.0178 trace=0.4488 denoise=0.0031 post=0.0008 new_gas=103 moving=221 render=0.5797 total=0.5798
+FRAME frame=1876 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.1686 accel=0.0333 trace=0.3783 denoise=0.0030 post=0.0007 new_gas=135 moving=754 render=0.5839 total=0.5840
+FRAME frame=1910 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.1613 accel=0.0154 trace=0.3788 denoise=0.0030 post=0.0004 new_gas=6 moving=754 render=0.5590 total=0.5591
+FRAME frame=1969 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.1612 accel=0.0154 trace=0.3466 denoise=0.0030 post=0.0006 new_gas=7 moving=754 render=0.5269 total=0.5269
+FRAME frame=2008 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.1554 accel=0.0159 trace=0.3750 denoise=0.0031 post=0.0008 new_gas=14 moving=732 render=0.5501 total=0.5502
+FRAME frame=2157 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0166 accel=0.0242 trace=0.1798 denoise=0.0030 post=0.0004 new_gas=133 moving=14356 render=0.2252 total=0.2253
+COMPLETE frames=19 elapsed=11.7220
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=23403 denoiser=HDR+albedo+normal width=1344 height=756 startup=0.3198s
+FRAME frame=801 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0996 accel=0.1660 trace=0.5731 denoise=0.0061 post=0.0018 new_gas=1282 moving=0 render=0.8466 total=0.8467
+FRAME frame=802 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0793 accel=0.0074 trace=0.3870 denoise=0.0030 post=0.0018 new_gas=0 moving=0 render=0.4785 total=0.4786
+FRAME frame=803 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0628 accel=0.0064 trace=0.4388 denoise=0.0030 post=0.0021 new_gas=0 moving=0 render=0.5131 total=0.5131
+FRAME frame=804 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0695 accel=0.0072 trace=0.4697 denoise=0.0030 post=0.0005 new_gas=0 moving=0 render=0.5500 total=0.5501
+FRAME frame=805 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0630 accel=0.0070 trace=0.2689 denoise=0.0030 post=0.0005 new_gas=0 moving=0 render=0.3424 total=0.3425
+FRAME frame=806 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0611 accel=0.0065 trace=0.4265 denoise=0.0030 post=0.0005 new_gas=0 moving=0 render=0.4977 total=0.4978
+FRAME frame=807 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0611 accel=0.0064 trace=0.4145 denoise=0.0031 post=0.0004 new_gas=0 moving=0 render=0.4855 total=0.4856
+FRAME frame=808 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0615 accel=0.0073 trace=0.4350 denoise=0.0030 post=0.0006 new_gas=0 moving=0 render=0.5075 total=0.5076
+FRAME frame=809 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0614 accel=0.0064 trace=0.4041 denoise=0.0030 post=0.0005 new_gas=0 moving=0 render=0.4754 total=0.4755
+FRAME frame=810 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0612 accel=0.0064 trace=0.5384 denoise=0.0030 post=0.0005 new_gas=0 moving=0 render=0.6095 total=0.6096
+FRAME frame=811 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0612 accel=0.0067 trace=0.4284 denoise=0.0031 post=0.0005 new_gas=0 moving=0 render=0.4999 total=0.5000
+FRAME frame=812 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0607 accel=0.0065 trace=0.3702 denoise=0.0031 post=0.0004 new_gas=0 moving=0 render=0.4409 total=0.4410
+FRAME frame=813 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0687 accel=0.0072 trace=0.4927 denoise=0.0031 post=0.0005 new_gas=0 moving=0 render=0.5722 total=0.5726
+FRAME frame=814 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0690 accel=0.0072 trace=0.4502 denoise=0.0031 post=0.0005 new_gas=0 moving=0 render=0.5299 total=0.5300
+FRAME frame=815 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0671 accel=0.0073 trace=0.4709 denoise=0.0030 post=0.0004 new_gas=0 moving=0 render=0.5488 total=0.5489
+FRAME frame=816 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0686 accel=0.0073 trace=0.5428 denoise=0.0031 post=0.0011 new_gas=2 moving=0 render=0.6229 total=0.6229
+FRAME frame=817 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0609 accel=0.0069 trace=0.4315 denoise=0.0030 post=0.0005 new_gas=0 moving=0 render=0.5028 total=0.5029
+COMPLETE frames=17 elapsed=9.3935
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=23403 denoiser=HDR+albedo+normal width=1344 height=756 startup=0.3444s
+FRAME frame=801 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0984 accel=0.1584 trace=0.3018 denoise=0.0061 post=0.0018 new_gas=1282 moving=0 render=0.5665 total=0.5666
+FRAME frame=802 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0786 accel=0.0076 trace=0.3722 denoise=0.0030 post=0.0019 new_gas=0 moving=0 render=0.4633 total=0.4634
+FRAME frame=803 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0643 accel=0.0066 trace=0.3926 denoise=0.0030 post=0.0020 new_gas=0 moving=0 render=0.4686 total=0.4687
+FRAME frame=804 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0652 accel=0.0085 trace=0.4063 denoise=0.0030 post=0.0004 new_gas=0 moving=0 render=0.4835 total=0.4836
+FRAME frame=805 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0693 accel=0.0076 trace=0.2806 denoise=0.0031 post=0.0005 new_gas=0 moving=0 render=0.3611 total=0.3612
+FRAME frame=806 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0691 accel=0.0069 trace=0.4325 denoise=0.0030 post=0.0005 new_gas=0 moving=0 render=0.5120 total=0.5121
+FRAME frame=807 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0621 accel=0.0068 trace=0.4195 denoise=0.0030 post=0.0005 new_gas=0 moving=0 render=0.4920 total=0.4921
+FRAME frame=808 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0625 accel=0.0072 trace=0.4176 denoise=0.0030 post=0.0004 new_gas=0 moving=0 render=0.4908 total=0.4908
+FRAME frame=809 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0613 accel=0.0065 trace=0.4159 denoise=0.0031 post=0.0004 new_gas=0 moving=0 render=0.4872 total=0.4873
+FRAME frame=810 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0609 accel=0.0073 trace=0.3387 denoise=0.0031 post=0.0005 new_gas=0 moving=0 render=0.4105 total=0.4106
+FRAME frame=811 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0642 accel=0.0069 trace=0.3727 denoise=0.0030 post=0.0005 new_gas=0 moving=0 render=0.4474 total=0.4474
+FRAME frame=812 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0610 accel=0.0068 trace=0.3639 denoise=0.0031 post=0.0005 new_gas=0 moving=0 render=0.4353 total=0.4354
+FRAME frame=813 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0626 accel=0.0070 trace=0.4046 denoise=0.0030 post=0.0004 new_gas=0 moving=0 render=0.4777 total=0.4781
+FRAME frame=814 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0622 accel=0.0068 trace=0.3707 denoise=0.0030 post=0.0005 new_gas=0 moving=0 render=0.4433 total=0.4434
+FRAME frame=815 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0630 accel=0.0067 trace=0.4614 denoise=0.0031 post=0.0005 new_gas=0 moving=0 render=0.5347 total=0.5347
+FRAME frame=816 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0620 accel=0.0070 trace=0.4931 denoise=0.0030 post=0.0011 new_gas=2 moving=0 render=0.5662 total=0.5663
+FRAME frame=817 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0612 accel=0.0069 trace=0.4416 denoise=0.0031 post=0.0006 new_gas=0 moving=0 render=0.5134 total=0.5134
+COMPLETE frames=17 elapsed=8.5518
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=21651 denoiser=HDR+albedo+normal width=3840 height=2160 startup=0.2872s
+FRAME frame=407 width=3840 height=2160 spp=224 bounces=4 clay=0 scene=0.0970 accel=0.1595 trace=10.4111 denoise=0.0228 post=0.0130 new_gas=1282 moving=13582 render=10.7034 total=10.7035
+FRAME frame=1876 width=3840 height=2160 spp=224 bounces=4 clay=0 scene=0.1812 accel=0.1019 trace=6.6150 denoise=0.0213 post=0.0149 new_gas=720 moving=754 render=6.9344 total=6.9362
+FRAME frame=2008 width=3840 height=2160 spp=224 bounces=4 clay=0 scene=0.1836 accel=0.0163 trace=6.5231 denoise=0.0214 post=0.0148 new_gas=14 moving=732 render=6.7592 total=6.7613
+COMPLETE frames=3 elapsed=25.0165
+Mon Dec 21 09:41:24 UTC 2026

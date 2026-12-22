@@ -1,0 +1,266 @@
+Mon Dec 21 10:10:01 UTC 2026
+bd34f1462dc90eb2a77f827653172e496201d23247a3dbaf780f9e8616d47dad  code.tgz
+optix8.tar.gz: OK
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+-- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.43") 
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found CUDAToolkit: /usr/local/cuda/targets/x86_64-linux/include (found suitable version "12.8.93", minimum required is "12.2") 
+-- Configuring done (0.8s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/l4/check
+[  5%] Generating lantern_trace.ptx
+[  5%] Built target film_ptx
+[ 10%] Generating lantern_post.o
+[ 15%] Building CXX object CMakeFiles/lantern.dir/src/kit.cpp.o
+[ 25%] Building CXX object CMakeFiles/lantern.dir/src/render_tests.cpp.o
+[ 25%] Building CXX object CMakeFiles/lantern.dir/src/main.cpp.o
+[ 30%] Building CXX object CMakeFiles/lantern.dir/src/scenes/choice_demo.cpp.o
+[ 35%] Building CXX object CMakeFiles/lantern.dir/src/scenes/cupola_demo.cpp.o
+[ 40%] Building CXX object CMakeFiles/lantern.dir/src/scenes/dispatch.cpp.o
+[ 45%] Building CXX object CMakeFiles/lantern.dir/src/scenes/garden_demo.cpp.o
+[ 50%] Building CXX object CMakeFiles/lantern.dir/src/scenes/passage_demo.cpp.o
+[ 55%] Building CXX object CMakeFiles/lantern.dir/src/scenes/plants.cpp.o
+[ 60%] Building CXX object CMakeFiles/lantern.dir/src/scenes/plants_demo.cpp.o
+[ 65%] Building CXX object CMakeFiles/lantern.dir/src/scenes/robot.cpp.o
+[ 70%] Building CXX object CMakeFiles/lantern.dir/src/scenes/robot_demo.cpp.o
+[ 75%] Building CXX object CMakeFiles/lantern.dir/src/scenes/station.cpp.o
+[ 80%] Building CXX object CMakeFiles/lantern.dir/src/scenes/station_demo.cpp.o
+[ 85%] Building CXX object CMakeFiles/lantern.dir/src/scenes/suit.cpp.o
+[ 90%] Building CXX object CMakeFiles/lantern.dir/src/scenes/suit_demo.cpp.o
+[ 95%] Building CXX object CMakeFiles/lantern.dir/src/render_gpu.cpp.o
+[100%] Linking CXX executable lantern
+[100%] Built target lantern
+Mon Dec 21 10:10:18 UTC 2026
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=23403 denoiser=HDR+albedo+normal width=1344 height=756 startup=1.8937s
+FRAME frame=1 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0348 accel=0.1144 trace=1.2236 denoise=0.0051 post=0.0008 new_gas=855 moving=0 render=1.3788 total=1.3789
+FRAME frame=147 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0180 accel=0.0071 trace=0.1536 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1826 total=0.1827
+FRAME frame=295 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0175 accel=0.0071 trace=0.1393 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1677 total=0.1678
+FRAME frame=601 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0574 accel=0.0666 trace=0.5232 denoise=0.0031 post=0.0008 new_gas=500 moving=1220 render=0.6511 total=0.6512
+FRAME frame=612 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0567 accel=0.0073 trace=0.5390 denoise=0.0031 post=0.0008 new_gas=4 moving=1220 render=0.6068 total=0.6069
+FRAME frame=638 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0568 accel=0.0068 trace=0.5773 denoise=0.0031 post=0.0008 new_gas=4 moving=1220 render=0.6448 total=0.6449
+FRAME frame=673 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0577 accel=0.0067 trace=0.5830 denoise=0.0031 post=0.0008 new_gas=4 moving=995 render=0.6514 total=0.6515
+FRAME frame=690 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0568 accel=0.0067 trace=0.5868 denoise=0.0031 post=0.0008 new_gas=4 moving=995 render=0.6542 total=0.6543
+FRAME frame=735 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0586 accel=0.0067 trace=0.5913 denoise=0.0031 post=0.0008 new_gas=4 moving=995 render=0.6605 total=0.6606
+FRAME frame=747 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0583 accel=0.0076 trace=0.5827 denoise=0.0032 post=0.0008 new_gas=8 moving=989 render=0.6526 total=0.6527
+FRAME frame=784 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0587 accel=0.0066 trace=0.5794 denoise=0.0031 post=0.0008 new_gas=4 moving=989 render=0.6487 total=0.6488
+FRAME frame=813 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0569 accel=0.0066 trace=0.5779 denoise=0.0031 post=0.0008 new_gas=4 moving=989 render=0.6453 total=0.6454
+FRAME frame=832 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0573 accel=0.0067 trace=0.5667 denoise=0.0031 post=0.0008 new_gas=4 moving=995 render=0.6346 total=0.6348
+FRAME frame=858 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0568 accel=0.0070 trace=0.5873 denoise=0.0032 post=0.0008 new_gas=4 moving=995 render=0.6551 total=0.6552
+FRAME frame=900 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0588 accel=0.0067 trace=0.5831 denoise=0.0031 post=0.0008 new_gas=4 moving=995 render=0.6526 total=0.6527
+FRAME frame=1643 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.1634 accel=0.0912 trace=0.4427 denoise=0.0031 post=0.0024 new_gas=575 moving=221 render=0.7026 total=0.7027
+FRAME frame=1861 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.2276 accel=0.0456 trace=0.4112 denoise=0.0031 post=0.0023 new_gas=144 moving=754 render=0.6899 total=0.6900
+FRAME frame=1876 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.2216 accel=0.0263 trace=0.4600 denoise=0.0031 post=0.0025 new_gas=6 moving=754 render=0.7134 total=0.7136
+FRAME frame=1910 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.2191 accel=0.0258 trace=0.4684 denoise=0.0031 post=0.0008 new_gas=6 moving=754 render=0.7172 total=0.7173
+FRAME frame=1956 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.2245 accel=0.0262 trace=0.4617 denoise=0.0031 post=0.0009 new_gas=7 moving=754 render=0.7164 total=0.7166
+FRAME frame=1969 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.2198 accel=0.0261 trace=0.4517 denoise=0.0031 post=0.0008 new_gas=7 moving=754 render=0.7015 total=0.7017
+FRAME frame=1974 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.2230 accel=0.0268 trace=0.4511 denoise=0.0031 post=0.0011 new_gas=13 moving=728 render=0.7051 total=0.7052
+FRAME frame=1994 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.2233 accel=0.0271 trace=0.4584 denoise=0.0031 post=0.0008 new_gas=8 moving=732 render=0.7127 total=0.7128
+FRAME frame=2008 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.2189 accel=0.0260 trace=0.4605 denoise=0.0031 post=0.0008 new_gas=6 moving=732 render=0.7092 total=0.7096
+FRAME frame=2040 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.2151 accel=0.0257 trace=0.4511 denoise=0.0031 post=0.0008 new_gas=6 moving=732 render=0.6958 total=0.6959
+FRAME frame=2157 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0278 accel=0.0288 trace=0.1426 denoise=0.0031 post=0.0008 new_gas=135 moving=14356 render=0.2031 total=0.2032
+COMPLETE frames=26 elapsed=18.8126
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=23403 denoiser=HDR+albedo+normal width=1344 height=756 startup=0.3552s
+FRAME frame=1 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0387 accel=0.1096 trace=0.1960 denoise=0.0067 post=0.0025 new_gas=855 moving=0 render=0.3534 total=0.3536
+FRAME frame=147 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0297 accel=0.0071 trace=0.1813 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.2219 total=0.2221
+FRAME frame=295 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0181 accel=0.0072 trace=0.1671 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1962 total=0.1963
+FRAME frame=601 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0573 accel=0.0666 trace=0.5147 denoise=0.0031 post=0.0008 new_gas=500 moving=1220 render=0.6425 total=0.6426
+FRAME frame=612 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0565 accel=0.0072 trace=0.5432 denoise=0.0031 post=0.0008 new_gas=4 moving=1220 render=0.6108 total=0.6109
+FRAME frame=638 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0585 accel=0.0067 trace=0.5706 denoise=0.0031 post=0.0008 new_gas=4 moving=1220 render=0.6396 total=0.6397
+FRAME frame=673 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0567 accel=0.0066 trace=0.5785 denoise=0.0031 post=0.0008 new_gas=4 moving=995 render=0.6457 total=0.6458
+FRAME frame=690 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0565 accel=0.0066 trace=0.5966 denoise=0.0031 post=0.0008 new_gas=4 moving=995 render=0.6635 total=0.6636
+FRAME frame=735 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0570 accel=0.0066 trace=0.5790 denoise=0.0031 post=0.0011 new_gas=4 moving=995 render=0.6468 total=0.6469
+FRAME frame=747 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0573 accel=0.0075 trace=0.5718 denoise=0.0031 post=0.0008 new_gas=8 moving=989 render=0.6405 total=0.6406
+FRAME frame=784 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0572 accel=0.0066 trace=0.5685 denoise=0.0031 post=0.0010 new_gas=4 moving=989 render=0.6365 total=0.6366
+FRAME frame=813 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0571 accel=0.0067 trace=0.5614 denoise=0.0031 post=0.0010 new_gas=4 moving=989 render=0.6294 total=0.6295
+FRAME frame=832 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0574 accel=0.0066 trace=0.5399 denoise=0.0032 post=0.0009 new_gas=4 moving=995 render=0.6080 total=0.6081
+FRAME frame=858 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0565 accel=0.0071 trace=0.5564 denoise=0.0032 post=0.0008 new_gas=4 moving=995 render=0.6239 total=0.6240
+FRAME frame=900 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0568 accel=0.0066 trace=0.5461 denoise=0.0032 post=0.0008 new_gas=4 moving=995 render=0.6134 total=0.6135
+FRAME frame=1643 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.1587 accel=0.0915 trace=0.4547 denoise=0.0031 post=0.0024 new_gas=575 moving=221 render=0.7105 total=0.7106
+FRAME frame=1861 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.2280 accel=0.0459 trace=0.3702 denoise=0.0031 post=0.0023 new_gas=144 moving=754 render=0.6495 total=0.6496
+FRAME frame=1876 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.2209 accel=0.0263 trace=0.3841 denoise=0.0031 post=0.0023 new_gas=6 moving=754 render=0.6366 total=0.6367
+FRAME frame=1910 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.2163 accel=0.0260 trace=0.3845 denoise=0.0031 post=0.0010 new_gas=6 moving=754 render=0.6309 total=0.6310
+FRAME frame=1956 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.2157 accel=0.0265 trace=0.3588 denoise=0.0031 post=0.0008 new_gas=7 moving=754 render=0.6049 total=0.6050
+FRAME frame=1969 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.2169 accel=0.0262 trace=0.3512 denoise=0.0031 post=0.0018 new_gas=7 moving=754 render=0.5992 total=0.5994
+FRAME frame=1974 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.2168 accel=0.0262 trace=0.3515 denoise=0.0032 post=0.0008 new_gas=13 moving=728 render=0.5985 total=0.5986
+FRAME frame=1994 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.2232 accel=0.0266 trace=0.3743 denoise=0.0031 post=0.0009 new_gas=8 moving=732 render=0.6282 total=0.6283
+FRAME frame=2008 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.2182 accel=0.0259 trace=0.3797 denoise=0.0031 post=0.0008 new_gas=6 moving=732 render=0.6279 total=0.6280
+FRAME frame=2040 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.2170 accel=0.0257 trace=0.3773 denoise=0.0031 post=0.0008 new_gas=6 moving=732 render=0.6240 total=0.6241
+FRAME frame=2157 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0194 accel=0.0294 trace=0.1825 denoise=0.0031 post=0.0008 new_gas=135 moving=14356 render=0.2363 total=0.2364
+COMPLETE frames=26 elapsed=15.4418
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=23403 denoiser=HDR+albedo+normal width=1344 height=756 startup=0.3526s
+FRAME frame=901 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0747 accel=0.0773 trace=0.4999 denoise=0.0106 post=0.0025 new_gas=536 moving=0 render=0.6649 total=0.6651
+FRAME frame=902 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0619 accel=0.0063 trace=0.5057 denoise=0.0031 post=0.0008 new_gas=4 moving=0 render=0.5777 total=0.5779
+FRAME frame=903 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0565 accel=0.0063 trace=0.4992 denoise=0.0031 post=0.0008 new_gas=4 moving=0 render=0.5659 total=0.5660
+FRAME frame=904 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0568 accel=0.0063 trace=0.5788 denoise=0.0031 post=0.0010 new_gas=4 moving=0 render=0.6460 total=0.6464
+FRAME frame=905 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0582 accel=0.0074 trace=0.5682 denoise=0.0031 post=0.0010 new_gas=8 moving=0 render=0.6380 total=0.6381
+FRAME frame=906 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0559 accel=0.0068 trace=0.5855 denoise=0.0031 post=0.0011 new_gas=4 moving=0 render=0.6524 total=0.6525
+FRAME frame=907 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0045 accel=0.0008 trace=0.0894 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.0985 total=0.0986
+FRAME frame=908 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0043 accel=0.0008 trace=0.0791 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.0880 total=0.0881
+FRAME frame=909 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0043 accel=0.0008 trace=0.2574 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2667 total=0.2668
+FRAME frame=910 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0404 accel=0.0015 trace=0.0666 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1124 total=0.1125
+FRAME frame=911 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0405 accel=0.0015 trace=0.0526 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.0985 total=0.0987
+FRAME frame=912 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0400 accel=0.0015 trace=0.1417 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1874 total=0.1875
+FRAME frame=913 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0011 accel=0.0006 trace=0.0613 denoise=0.0031 post=0.0011 new_gas=1 moving=0 render=0.0672 total=0.0672
+FRAME frame=914 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0010 accel=0.0004 trace=0.0271 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.0324 total=0.0568
+FRAME frame=915 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0009 accel=0.0004 trace=0.1470 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.1524 total=0.1525
+FRAME frame=916 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0001 accel=0.0001 trace=0.0236 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.0281 total=0.0554
+FRAME frame=917 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0002 accel=0.0002 trace=0.0227 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.0273 total=0.0557
+FRAME frame=918 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0001 accel=0.0001 trace=0.0483 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.0527 total=0.0542
+FRAME frame=919 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0010 accel=0.0003 trace=0.0509 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.0564 total=0.0565
+FRAME frame=920 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0010 accel=0.0003 trace=0.0436 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.0491 total=0.0555
+FRAME frame=921 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0010 accel=0.0003 trace=0.1285 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1339 total=0.1340
+FRAME frame=922 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0002 accel=0.0002 trace=0.0228 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.0274 total=0.0560
+FRAME frame=923 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0003 accel=0.0002 trace=0.0234 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.0281 total=0.0428
+FRAME frame=924 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0002 accel=0.0002 trace=0.0590 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.0635 total=0.0636
+FRAME frame=925 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0008 accel=0.0003 trace=0.0668 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.0721 total=0.0721
+FRAME frame=926 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0008 accel=0.0003 trace=0.0637 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.0689 total=0.0689
+FRAME frame=927 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0008 accel=0.0003 trace=0.1300 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1351 total=0.1352
+FRAME frame=928 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0054 accel=0.0011 trace=0.2439 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.2545 total=0.2546
+FRAME frame=929 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0053 accel=0.0011 trace=0.2100 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.2205 total=0.2206
+FRAME frame=930 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0053 accel=0.0011 trace=0.2327 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.2432 total=0.2434
+FRAME frame=931 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0006 accel=0.0003 trace=0.1051 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1102 total=0.1103
+FRAME frame=932 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0006 accel=0.0003 trace=0.0909 denoise=0.0031 post=0.0013 new_gas=0 moving=0 render=0.0961 total=0.0962
+FRAME frame=933 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0006 accel=0.0003 trace=0.2943 denoise=0.0031 post=0.0009 new_gas=0 moving=0 render=0.2992 total=0.2992
+FRAME frame=934 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0006 accel=0.0003 trace=0.1663 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1713 total=0.1714
+FRAME frame=935 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0005 accel=0.0002 trace=0.1610 denoise=0.0031 post=0.0009 new_gas=0 moving=0 render=0.1656 total=0.1657
+FRAME frame=936 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0005 accel=0.0002 trace=0.2849 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2899 total=0.2900
+FRAME frame=937 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0008 accel=0.0004 trace=0.1339 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1392 total=0.1393
+FRAME frame=938 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0007 accel=0.0003 trace=0.1163 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1214 total=0.1215
+FRAME frame=939 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0007 accel=0.0003 trace=0.2416 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2469 total=0.2469
+FRAME frame=940 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0007 accel=0.0003 trace=0.1961 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2013 total=0.2014
+FRAME frame=941 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0006 accel=0.0003 trace=0.1713 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1760 total=0.1761
+FRAME frame=942 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0006 accel=0.0003 trace=0.3024 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.3073 total=0.3074
+FRAME frame=943 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0008 accel=0.0004 trace=0.0648 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.0699 total=0.0700
+FRAME frame=944 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0007 accel=0.0003 trace=0.0596 denoise=0.0031 post=0.0007 new_gas=0 moving=0 render=0.0645 total=0.0646
+FRAME frame=945 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0007 accel=0.0003 trace=0.1215 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1267 total=0.1268
+FRAME frame=946 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0007 accel=0.0003 trace=0.3257 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.3310 total=0.3311
+FRAME frame=947 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0007 accel=0.0003 trace=0.2355 denoise=0.0031 post=0.0009 new_gas=0 moving=0 render=0.2405 total=0.2406
+FRAME frame=948 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0007 accel=0.0003 trace=0.1348 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.1402 total=0.1403
+FRAME frame=949 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0009 accel=0.0003 trace=0.1238 denoise=0.0031 post=0.0009 new_gas=0 moving=0 render=0.1290 total=0.1291
+FRAME frame=950 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0008 accel=0.0003 trace=0.1952 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.2004 total=0.2005
+FRAME frame=951 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0009 accel=0.0003 trace=0.1818 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1872 total=0.1873
+FRAME frame=952 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0002 accel=0.0002 trace=0.2540 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.2587 total=0.2588
+FRAME frame=953 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0002 accel=0.0002 trace=0.0653 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.0698 total=0.0698
+FRAME frame=954 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0002 accel=0.0002 trace=0.0589 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.0635 total=0.0636
+FRAME frame=955 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0011 accel=0.0004 trace=0.1138 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.1194 total=0.1195
+FRAME frame=956 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0011 accel=0.0004 trace=0.0683 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.0740 total=0.0741
+FRAME frame=957 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0010 accel=0.0004 trace=0.0830 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.0882 total=0.0883
+FRAME frame=958 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0089 accel=0.0015 trace=0.2550 denoise=0.0031 post=0.0009 new_gas=0 moving=0 render=0.2693 total=0.2694
+FRAME frame=959 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0086 accel=0.0015 trace=0.2217 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.2357 total=0.2358
+FRAME frame=960 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0082 accel=0.0015 trace=0.2375 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.2510 total=0.2511
+FRAME frame=961 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0011 accel=0.0003 trace=0.0656 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.0709 total=0.0710
+FRAME frame=962 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0044 accel=0.0008 trace=0.2200 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2294 total=0.2294
+FRAME frame=963 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0011 accel=0.0003 trace=0.0607 denoise=0.0031 post=0.0009 new_gas=0 moving=0 render=0.0661 total=0.0661
+FRAME frame=964 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0010 accel=0.0003 trace=0.1991 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.2043 total=0.2044
+FRAME frame=965 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0010 accel=0.0003 trace=0.1900 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1951 total=0.1952
+FRAME frame=966 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0003 accel=0.0002 trace=0.1959 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.2002 total=0.2003
+FRAME frame=1301 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0027 accel=0.0174 trace=0.2273 denoise=0.0031 post=0.0008 new_gas=133 moving=0 render=0.2513 total=0.2514
+FRAME frame=1302 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0023 accel=0.0009 trace=0.1495 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1569 total=0.1570
+FRAME frame=1303 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0022 accel=0.0009 trace=0.2250 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2323 total=0.2324
+FRAME frame=1304 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0023 accel=0.0009 trace=0.1451 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1526 total=0.1527
+FRAME frame=1305 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0023 accel=0.0009 trace=0.2161 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.2237 total=0.2238
+FRAME frame=1306 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0774 accel=0.0059 trace=0.2108 denoise=0.0031 post=0.0011 new_gas=10 moving=0 render=0.2982 total=0.2983
+FRAME frame=1307 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0777 accel=0.0048 trace=0.3057 denoise=0.0031 post=0.0008 new_gas=5 moving=0 render=0.3920 total=0.3922
+FRAME frame=1308 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0770 accel=0.0038 trace=0.2941 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.3791 total=0.3793
+FRAME frame=1309 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0770 accel=0.0048 trace=0.3180 denoise=0.0031 post=0.0008 new_gas=5 moving=1 render=0.4037 total=0.4039
+FRAME frame=1310 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0022 accel=0.0019 trace=0.2342 denoise=0.0031 post=0.0008 new_gas=8 moving=0 render=0.2422 total=0.2423
+FRAME frame=1311 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0771 accel=0.0038 trace=0.1525 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.2372 total=0.2374
+FRAME frame=1312 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0022 accel=0.0009 trace=0.3522 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.3593 total=0.3594
+FRAME frame=1313 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0023 accel=0.0009 trace=0.2271 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.2343 total=0.2344
+FRAME frame=1314 width=1344 height=756 spp=96 bounces=4 clay=1 scene=0.0022 accel=0.0009 trace=0.4090 denoise=0.0032 post=0.0008 new_gas=0 moving=0 render=0.4161 total=0.4162
+COMPLETE frames=80 elapsed=17.0526
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=23403 denoiser=HDR+albedo+normal width=1344 height=756 startup=0.3519s
+FRAME frame=901 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0751 accel=0.0740 trace=0.4824 denoise=0.0109 post=0.0024 new_gas=536 moving=0 render=0.6448 total=0.6449
+FRAME frame=902 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0628 accel=0.0063 trace=0.4880 denoise=0.0031 post=0.0008 new_gas=4 moving=0 render=0.5610 total=0.5612
+FRAME frame=903 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0567 accel=0.0063 trace=0.4870 denoise=0.0031 post=0.0008 new_gas=4 moving=0 render=0.5540 total=0.5541
+FRAME frame=904 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0566 accel=0.0063 trace=0.5422 denoise=0.0031 post=0.0008 new_gas=4 moving=0 render=0.6089 total=0.6091
+FRAME frame=905 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0571 accel=0.0074 trace=0.5314 denoise=0.0031 post=0.0008 new_gas=8 moving=0 render=0.5998 total=0.6001
+FRAME frame=906 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0570 accel=0.0069 trace=0.5404 denoise=0.0031 post=0.0008 new_gas=4 moving=0 render=0.6082 total=0.6083
+FRAME frame=907 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0045 accel=0.0008 trace=0.0968 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1060 total=0.1061
+FRAME frame=908 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0044 accel=0.0008 trace=0.0861 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.0951 total=0.0952
+FRAME frame=909 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0044 accel=0.0008 trace=0.2770 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.2861 total=0.2862
+FRAME frame=910 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0400 accel=0.0015 trace=0.0744 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1198 total=0.1199
+FRAME frame=911 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0412 accel=0.0015 trace=0.0595 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1062 total=0.1063
+FRAME frame=912 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0399 accel=0.0015 trace=0.1549 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2005 total=0.2007
+FRAME frame=913 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0011 accel=0.0006 trace=0.0626 denoise=0.0031 post=0.0011 new_gas=1 moving=0 render=0.0684 total=0.0685
+FRAME frame=914 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0010 accel=0.0004 trace=0.0286 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.0339 total=0.0438
+FRAME frame=915 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0010 accel=0.0004 trace=0.1503 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.1559 total=0.1559
+FRAME frame=916 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0001 accel=0.0001 trace=0.0252 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.0297 total=0.0584
+FRAME frame=917 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0001 accel=0.0001 trace=0.0242 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.0286 total=0.0573
+FRAME frame=918 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0002 accel=0.0002 trace=0.0505 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.0549 total=0.0600
+FRAME frame=919 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0010 accel=0.0003 trace=0.0573 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.0628 total=0.0629
+FRAME frame=920 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0010 accel=0.0003 trace=0.0495 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.0550 total=0.0551
+FRAME frame=921 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0010 accel=0.0003 trace=0.1435 denoise=0.0031 post=0.0009 new_gas=0 moving=0 render=0.1487 total=0.1488
+FRAME frame=922 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0002 accel=0.0002 trace=0.0254 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.0299 total=0.0628
+FRAME frame=923 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0003 accel=0.0002 trace=0.0262 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.0309 total=0.0427
+FRAME frame=924 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0003 accel=0.0002 trace=0.0672 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.0719 total=0.0720
+FRAME frame=925 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0008 accel=0.0003 trace=0.0685 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.0739 total=0.0739
+FRAME frame=926 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0008 accel=0.0003 trace=0.0678 denoise=0.0031 post=0.0009 new_gas=0 moving=0 render=0.0728 total=0.0729
+FRAME frame=927 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0008 accel=0.0003 trace=0.1333 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1383 total=0.1384
+FRAME frame=928 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0054 accel=0.0012 trace=0.2413 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.2518 total=0.2519
+FRAME frame=929 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0065 accel=0.0012 trace=0.2140 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.2258 total=0.2259
+FRAME frame=930 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0054 accel=0.0012 trace=0.2369 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.2474 total=0.2475
+FRAME frame=931 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0006 accel=0.0003 trace=0.1021 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1069 total=0.1070
+FRAME frame=932 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0006 accel=0.0003 trace=0.0929 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.0978 total=0.0979
+FRAME frame=933 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0005 accel=0.0003 trace=0.2877 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2927 total=0.2928
+FRAME frame=934 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0005 accel=0.0002 trace=0.1676 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1725 total=0.1726
+FRAME frame=935 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0005 accel=0.0002 trace=0.1645 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.1695 total=0.1695
+FRAME frame=936 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0005 accel=0.0002 trace=0.2803 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2852 total=0.2852
+FRAME frame=937 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0008 accel=0.0003 trace=0.1307 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1360 total=0.1360
+FRAME frame=938 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0007 accel=0.0003 trace=0.1187 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1240 total=0.1240
+FRAME frame=939 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0007 accel=0.0003 trace=0.2337 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2390 total=0.2391
+FRAME frame=940 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0006 accel=0.0003 trace=0.1784 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1836 total=0.1836
+FRAME frame=941 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0006 accel=0.0003 trace=0.1623 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1674 total=0.1675
+FRAME frame=942 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0006 accel=0.0003 trace=0.2912 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2962 total=0.2963
+FRAME frame=943 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0007 accel=0.0003 trace=0.0627 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.0679 total=0.0680
+FRAME frame=944 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0007 accel=0.0003 trace=0.0598 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.0650 total=0.0650
+FRAME frame=945 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0007 accel=0.0003 trace=0.1181 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1233 total=0.1234
+FRAME frame=946 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0006 accel=0.0003 trace=0.3230 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.3281 total=0.3281
+FRAME frame=947 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0006 accel=0.0003 trace=0.2271 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2322 total=0.2323
+FRAME frame=948 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0006 accel=0.0003 trace=0.1359 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1409 total=0.1410
+FRAME frame=949 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0008 accel=0.0003 trace=0.1241 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1294 total=0.1295
+FRAME frame=950 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0008 accel=0.0003 trace=0.2016 denoise=0.0031 post=0.0009 new_gas=0 moving=0 render=0.2067 total=0.2068
+FRAME frame=951 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0008 accel=0.0003 trace=0.1872 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1921 total=0.1922
+FRAME frame=952 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0002 accel=0.0002 trace=0.2726 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2772 total=0.2773
+FRAME frame=953 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0002 accel=0.0002 trace=0.0745 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.0787 total=0.0788
+FRAME frame=954 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0002 accel=0.0002 trace=0.0668 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.0713 total=0.0714
+FRAME frame=955 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0012 accel=0.0004 trace=0.1188 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1246 total=0.1247
+FRAME frame=956 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0010 accel=0.0004 trace=0.0782 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.0835 total=0.0836
+FRAME frame=957 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0010 accel=0.0004 trace=0.0885 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.0941 total=0.0942
+FRAME frame=958 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0089 accel=0.0014 trace=0.2567 denoise=0.0031 post=0.0009 new_gas=0 moving=0 render=0.2710 total=0.2711
+FRAME frame=959 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0083 accel=0.0015 trace=0.2334 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2475 total=0.2476
+FRAME frame=960 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0082 accel=0.0015 trace=0.2524 denoise=0.0031 post=0.0009 new_gas=0 moving=0 render=0.2660 total=0.2661
+FRAME frame=961 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0011 accel=0.0003 trace=0.0632 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.0685 total=0.0686
+FRAME frame=962 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0044 accel=0.0008 trace=0.2321 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2415 total=0.2416
+FRAME frame=963 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0011 accel=0.0003 trace=0.0651 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.0707 total=0.0708
+FRAME frame=964 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0010 accel=0.0003 trace=0.2180 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2234 total=0.2235
+FRAME frame=965 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0010 accel=0.0003 trace=0.2151 denoise=0.0031 post=0.0009 new_gas=0 moving=0 render=0.2204 total=0.2205
+FRAME frame=966 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0003 accel=0.0002 trace=0.2174 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.2219 total=0.2220
+FRAME frame=1301 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0027 accel=0.0174 trace=0.1273 denoise=0.0031 post=0.0009 new_gas=133 moving=0 render=0.1514 total=0.1515
+FRAME frame=1302 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0023 accel=0.0009 trace=0.0961 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.1034 total=0.1035
+FRAME frame=1303 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0024 accel=0.0009 trace=0.1498 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.1571 total=0.1572
+FRAME frame=1304 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0022 accel=0.0009 trace=0.1408 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.1481 total=0.1482
+FRAME frame=1305 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0022 accel=0.0009 trace=0.2237 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.2310 total=0.2311
+FRAME frame=1306 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0779 accel=0.0059 trace=0.1577 denoise=0.0031 post=0.0008 new_gas=10 moving=0 render=0.2454 total=0.2455
+FRAME frame=1307 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0778 accel=0.0048 trace=0.2274 denoise=0.0031 post=0.0008 new_gas=5 moving=0 render=0.3140 total=0.3141
+FRAME frame=1308 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0773 accel=0.0038 trace=0.2468 denoise=0.0031 post=0.0012 new_gas=0 moving=0 render=0.3322 total=0.3323
+FRAME frame=1309 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0770 accel=0.0048 trace=0.2898 denoise=0.0031 post=0.0010 new_gas=5 moving=1 render=0.3757 total=0.3758
+FRAME frame=1310 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0022 accel=0.0018 trace=0.1095 denoise=0.0031 post=0.0008 new_gas=8 moving=0 render=0.1175 total=0.1176
+FRAME frame=1311 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0778 accel=0.0038 trace=0.1595 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.2453 total=0.2455
+FRAME frame=1312 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0024 accel=0.0009 trace=0.1331 denoise=0.0031 post=0.0011 new_gas=0 moving=0 render=0.1405 total=0.1406
+FRAME frame=1313 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0021 accel=0.0009 trace=0.1307 denoise=0.0031 post=0.0008 new_gas=0 moving=0 render=0.1376 total=0.1377
+FRAME frame=1314 width=1344 height=756 spp=96 bounces=4 clay=0 scene=0.0024 accel=0.0009 trace=0.1130 denoise=0.0031 post=0.0010 new_gas=0 moving=0 render=0.1204 total=0.1205
+COMPLETE frames=80 elapsed=15.9423
+Mon Dec 21 10:11:30 UTC 2026

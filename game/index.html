@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>LANTERN — Orbital recovery</title>
+<style>
+#world {display:block;width:100vw;height:100dvh;outline:none}
+#splash {display:grid;position:fixed;inset:0;place-content:center;justify-items:center;z-index:10;background:radial-gradient(ellipse at 50% 41%,#11212d,#03090e 68%);color:#e3ebea;font:500 11px/1.3 ui-monospace,monospace;letter-spacing:.13em}
+#splash img {width:clamp(98px,16vh,166px);height:auto;filter:drop-shadow(0 10px 32px #000b);margin-bottom:42px}
+#link {width:min(325px,78vw)}
+#link p {display:flex;justify-content:space-between;margin:0 0 12px;gap:1em}
+#chargePercent {color:#ffbf73}
+#track {background:#bdcdd834;height:2px}
+#transfer {display:block;height:100%;background:#ffbf73;transform:scaleX(.02);transform-origin:left;transition:transform .18s ease-out}
+</style>
+</head><body style="margin:0;background:#02070a;color:white;overflow:hidden">
+<canvas id="world" tabindex="-1"></canvas>
+<section id="panel"></section>
+<div id="splash" role="status">
+  <img src="./cargo/badge.webp" width="512" height="512" alt="LANTERN-4 · Tug 9">
+  <div id="link">
+    <p><span id="task">LINKING TO TUG 9</span><span id="chargePercent">0%</span></p>
+    <div id="track"><i id="transfer"></i></div>
+  </div>
+</div>
+<script type="module" src="/src/launch.ts"></script>
+</body></html>

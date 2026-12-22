@@ -1,0 +1,210 @@
+{
+  "name": "towboat3",
+  "source": "higgsfield/towboat3.glb",
+  "dest": "studio/payload/towboat3.glb",
+  "role": "Tug 9",
+  "parts": "Pressure pod, forward collar, canopy, reinforcing hoop and four aft engine bells.",
+  "sourceBytes": 20619860,
+  "packedBytes": 3690100,
+  "yawDegrees": -50,
+  "yaw": -0.8726646259971648,
+  "orientationEvidence": "The small forward collar sits below the cockpit. The four aft bells form two rows.",
+  "anchors": {
+    "nose": [
+      -0.035,
+      -0.158,
+      0.61
+    ],
+    "jets": [
+      [
+        -0.219,
+        -0.176,
+        -0.394
+      ],
+      [
+        -0.194,
+        0.275,
+        -0.41
+      ],
+      [
+        0.208,
+        -0.16,
+        -0.421
+      ],
+      [
+        0.209,
+        0.241,
+        -0.408
+      ]
+    ]
+  },
+  "caveat": "The tow axis is slightly inclined. The forward collar is below the box center.",
+  "triangles": 34855,
+  "vertices": 43650,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_85cf1292-cc3b-4861-b8fc-007d0d661ab6",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.499756,
+      -0.39624,
+      -0.499756
+    ],
+    "max": [
+      0.499756,
+      0.392334,
+      0.499756
+    ],
+    "center": [
+      0,
+      -0.001953,
+      0
+    ],
+    "size": [
+      0.999512,
+      0.788574,
+      0.999512
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.386839,
+      -0.39624,
+      -0.421607
+    ],
+    "max": [
+      0.359238,
+      0.392334,
+      0.619215
+    ],
+    "center": [
+      -0.0138,
+      -0.001953,
+      0.098804
+    ],
+    "size": [
+      0.746077,
+      0.788574,
+      1.040822
+    ]
+  },
+  "uv": {
+    "min": [
+      0.001629,
+      0.001629
+    ],
+    "max": [
+      0.998057,
+      0.998371
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006407,
+  "textures": {
+    "color": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 3662070,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 1201779,
+      "bits": 8
+    },
+    "mr": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2385536,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 746662,
+      "bits": 7
+    },
+    "normal": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 12789490,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 628424,
+      "bits": 8
+    }
+  },
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": true,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 2,
+  "colorQuality": 92,
+  "repaired": [],
+  "roll": 0,
+  "rollDegrees": 0
+}

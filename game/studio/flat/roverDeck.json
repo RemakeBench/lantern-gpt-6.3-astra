@@ -1,0 +1,15 @@
+{
+  "id": "roverDeck",
+  "source": "higgsfield/roverDeck.png",
+  "sourceBytes": 28490793,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/roverDeck.webp",
+  "width": 2048,
+  "height": 2048,
+  "quality": 86,
+  "alpha": false,
+  "bytes": 394682
+}

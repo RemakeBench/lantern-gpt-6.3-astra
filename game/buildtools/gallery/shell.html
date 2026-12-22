@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="icon" href="data:,">
+  <title>LANTERN · Higgsfield asset selections</title>
+  <style>/* STYLES */</style>
+</head>
+<body>
+  <a class="skip" href="#filters">Skip to filters</a>
+  <header id="top">
+    <div class="inside">
+      <div class="brand"><span class="wordmark" role="img" aria-label="LANTERN"></span><i></i>Higgsfield</div>
+      <h1>Asset selections</h1>
+      <p id="totals"></p>
+      <button class="screen" id="preview"></button>
+    </div>
+  </header>
+  <nav id="filters" aria-label="Filter gallery">
+    <div class="inside">
+      <div id="categories" role="group" aria-label="Media type"></div>
+      <div class="filters">
+        <label class="jump"><select id="jump" aria-label="Jump to asset"></select></label>
+        <label class="search"><span class="loupe"></span><input id="find" type="search" placeholder="Search jobs" aria-label="Search job IDs, prompts, assets and files" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+      </div>
+    </div>
+  </nav>
+  <main class="inside" id="main">
+    <div id="summary" hidden><p role="status" id="matches"></p><button id="reset">Clear filters</button></div>
+    <noscript>This local gallery needs JavaScript to show the job records.</noscript>
+    <div id="gallery"></div>
+  </main>
+  <footer class="inside"><span>LANTERN &nbsp; / &nbsp; Higgsfield</span><a href="#top">Back to top ↑</a></footer>
+  <dialog id="inspector" aria-labelledby="jobTitle">
+    <div class="bar">
+      <button id="previous" title="Previous job (←)" aria-label="Previous job"></button>
+      <span id="counter"></span>
+      <button id="next" title="Next job (→)" aria-label="Next job"></button>
+      <button id="close" autofocus aria-label="Close" title="Close (Esc)"></button>
+    </div>
+    <div class="inspection">
+      <div id="stage"></div>
+      <div id="details"></div>
+    </div>
+  </dialog>
+  <script>const jobs=/* DATA */;</script>
+  <script>/* LOGIC */</script>
+</body>
+</html>

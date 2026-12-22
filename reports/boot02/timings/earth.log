@@ -1,0 +1,15 @@
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=21715 denoiser=HDR+albedo+normal width=3840 height=2160 startup=0.3951s
+INVENTORY frame=1 meshes=0 vertices=0 triangles=0 instances=0 expanded_triangles=0 materials=0 lights=0 beams=0 planet=1
+FRAME frame=1 width=3840 height=2160 spp=24 bounces=4 clay=0 scene=0.0000 accel=0.0000 trace=0.0172 denoise=0.0215 post=0.0174 new_gas=0 moving=0 render=0.0562 total=0.0564
+INVENTORY frame=2 meshes=0 vertices=0 triangles=0 instances=0 expanded_triangles=0 materials=0 lights=0 beams=0 planet=1
+FRAME frame=2 width=3840 height=2160 spp=24 bounces=4 clay=0 scene=0.0000 accel=0.0000 trace=0.0175 denoise=0.0205 post=0.0172 new_gas=0 moving=0 render=0.0552 total=0.0582
+INVENTORY frame=3 meshes=0 vertices=0 triangles=0 instances=0 expanded_triangles=0 materials=0 lights=0 beams=0 planet=1
+FRAME frame=3 width=3840 height=2160 spp=24 bounces=4 clay=0 scene=0.0000 accel=0.0000 trace=0.0172 denoise=0.0204 post=0.0158 new_gas=0 moving=0 render=0.0534 total=0.0565
+INVENTORY frame=4 meshes=0 vertices=0 triangles=0 instances=0 expanded_triangles=0 materials=0 lights=0 beams=0 planet=1
+FRAME frame=4 width=3840 height=2160 spp=24 bounces=4 clay=0 scene=0.0000 accel=0.0000 trace=0.0172 denoise=0.0204 post=0.0159 new_gas=0 moving=0 render=0.0536 total=0.0537
+INVENTORY frame=5 meshes=0 vertices=0 triangles=0 instances=0 expanded_triangles=0 materials=0 lights=0 beams=0 planet=1
+FRAME frame=5 width=3840 height=2160 spp=24 bounces=4 clay=0 scene=0.0000 accel=0.0000 trace=0.0172 denoise=0.0205 post=0.0035 new_gas=0 moving=0 render=0.0413 total=0.0414
+INVENTORY frame=6 meshes=0 vertices=0 triangles=0 instances=0 expanded_triangles=0 materials=0 lights=0 beams=0 planet=1
+FRAME frame=6 width=3840 height=2160 spp=24 bounces=4 clay=0 scene=0.0000 accel=0.0000 trace=0.0176 denoise=0.0205 post=0.0035 new_gas=0 moving=0 render=0.0416 total=0.0417
+COMPLETE frames=6 elapsed=0.7092

@@ -1,0 +1,15 @@
+{
+  "id": "bus",
+  "source": "higgsfield/bus.png",
+  "sourceBytes": 37445837,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/bus.webp",
+  "width": 2048,
+  "height": 2048,
+  "quality": 87,
+  "alpha": false,
+  "bytes": 878970
+}

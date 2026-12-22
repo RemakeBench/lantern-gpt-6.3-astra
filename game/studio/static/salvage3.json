@@ -1,0 +1,216 @@
+{
+  "name": "salvage3",
+  "source": "higgsfield/salvage3.glb",
+  "dest": "studio/payload/salvage3.glb",
+  "role": "Flight recorder",
+  "parts": "Orange case, end fittings, side hinge, projecting grip and five instrument lenses.",
+  "sourceBytes": 12966444,
+  "packedBytes": 2172980,
+  "yawDegrees": -90,
+  "yaw": -1.5707963267948966,
+  "orientationEvidence": "The handle is to the right. Five raised circular lens sockets form a row near the lower edge.",
+  "anchors": {
+    "grip": [
+      0.45,
+      0,
+      0.423
+    ],
+    "lenses": [
+      [
+        -0.321,
+        -0.129,
+        0.172
+      ],
+      [
+        -0.231,
+        -0.129,
+        0.172
+      ],
+      [
+        -0.143,
+        -0.129,
+        0.172
+      ],
+      [
+        -0.056,
+        -0.129,
+        0.172
+      ],
+      [
+        0.033,
+        -0.129,
+        0.172
+      ]
+    ],
+    "lensRadius": 0.024
+  },
+  "caveat": "Grip extends well beyond the lens plane. Align the grip and lenses independently. Latch levers are not separate nodes.",
+  "triangles": 34573,
+  "vertices": 22251,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_6795bffc-d063-43d9-9c3b-7ede80a2852c",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.473389,
+      -0.250732,
+      -0.499756
+    ],
+    "max": [
+      0.473389,
+      0.250244,
+      0.499756
+    ],
+    "center": [
+      0,
+      -0.000244,
+      0
+    ],
+    "size": [
+      0.946777,
+      0.500977,
+      0.999512
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.499756,
+      -0.250732,
+      -0.473389
+    ],
+    "max": [
+      0.499756,
+      0.250244,
+      0.473389
+    ],
+    "center": [
+      0,
+      -0.000244,
+      0
+    ],
+    "size": [
+      0.999512,
+      0.500977,
+      0.946777
+    ]
+  },
+  "uv": {
+    "min": [
+      0,
+      0
+    ],
+    "max": [
+      1,
+      1
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006458,
+  "textures": {
+    "color": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2513560,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 893099,
+      "bits": 8
+    },
+    "mr": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 1333747,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 362488,
+      "bits": 7
+    },
+    "normal": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 7900852,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 361436,
+      "bits": 8
+    }
+  },
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": false,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 24,
+  "colorQuality": 92,
+  "repaired": [],
+  "roll": 0,
+  "rollDegrees": 0
+}

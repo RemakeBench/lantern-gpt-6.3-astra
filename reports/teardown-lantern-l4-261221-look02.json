@@ -1,0 +1,27 @@
+{
+  "name": "lantern-l4-261221-look02",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "cloud": "SECURE",
+  "pod": "a008lzidhsfh13",
+  "watch": 92744,
+  "rate": 0.89,
+  "cap": 0.8953333333333333,
+  "start": 1797849229.44139,
+  "stop": 1797850308,
+  "finish": 1797849469.389075,
+  "proof": [
+    {
+      "utc": "2026-12-21T10:37:48Z",
+      "request": [
+        "rest DELETE -> 204"
+      ]
+    },
+    {
+      "utc": "2026-12-21T10:37:49Z",
+      "reGET": 404,
+      "relistTag": [],
+      "lanternNames": []
+    }
+  ],
+  "ceiling": 0.05992458165914924
+}

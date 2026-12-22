@@ -1,0 +1,15 @@
+{
+  "id": "badge",
+  "source": "higgsfield/badge.png",
+  "sourceBytes": 29314595,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/badge.webp",
+  "width": 1024,
+  "height": 1024,
+  "quality": 94,
+  "alpha": true,
+  "bytes": 489388
+}

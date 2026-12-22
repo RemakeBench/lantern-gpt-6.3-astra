@@ -1,0 +1,199 @@
+{
+  "name": "berth3",
+  "source": "higgsfield/berth3.glb",
+  "dest": "studio/payload/berth3.glb",
+  "role": "Dock A collar",
+  "parts": "Pressure tunnel, stepped collar, lamp housings and outer clamps.",
+  "sourceBytes": 21651176,
+  "packedBytes": 3901620,
+  "yawDegrees": -90,
+  "yaw": -1.5707963267948966,
+  "orientationEvidence": "The gold sign and the deep inner rim face positive X in the source.",
+  "anchors": {
+    "sign": [
+      0.008,
+      0.347,
+      0.24
+    ],
+    "innerBack": [
+      0,
+      0,
+      -0.129
+    ],
+    "innerRadius": 0.206,
+    "frontLip": [
+      0,
+      0,
+      0.329
+    ]
+  },
+  "caveat": "The tunnel has a closed back. Keep the contact plane in front of the lip.",
+  "triangles": 43495,
+  "vertices": 58732,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_fb300d78-53da-4296-b552-376f2a7f07d3",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.330322,
+      -0.49585,
+      -0.499756
+    ],
+    "max": [
+      0.330322,
+      0.49585,
+      0.499756
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.660645,
+      0.991699,
+      0.999512
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.499756,
+      -0.49585,
+      -0.330322
+    ],
+    "max": [
+      0.499756,
+      0.49585,
+      0.330322
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.999512,
+      0.991699,
+      0.660645
+    ]
+  },
+  "uv": {
+    "min": [
+      0.001668,
+      0.001668
+    ],
+    "max": [
+      0.994363,
+      0.998332
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006427,
+  "textures": {
+    "color": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 4041101,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 1120084,
+      "bits": 8
+    },
+    "mr": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2956441,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 734582,
+      "bits": 7
+    },
+    "normal": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 12276075,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 588018,
+      "bits": 8
+    }
+  },
+  "colorQuality": 89,
+  "repaired": [],
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": true,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 4,
+  "roll": 0,
+  "rollDegrees": 0
+}

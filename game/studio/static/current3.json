@@ -1,0 +1,188 @@
+{
+  "name": "current3",
+  "source": "higgsfield/current3.glb",
+  "dest": "studio/payload/current3.glb",
+  "role": "Avionics cabinet",
+  "parts": "Upright case, front card banks, connector blocks and vented sides.",
+  "sourceBytes": 14171596,
+  "packedBytes": 2597836,
+  "yawDegrees": -90,
+  "yaw": -1.5707963267948966,
+  "orientationEvidence": "The recessed sockets and gold tabs cluster on the positive X side.",
+  "anchors": {
+    "tabs": [
+      -0.019,
+      0.118,
+      0.169
+    ]
+  },
+  "caveat": "Deep case. Allow the back to sit in the wall cavity so the rail remains accessible.",
+  "triangles": 33515,
+  "vertices": 24577,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_9b46309f-b26d-48b5-bfde-3882107a353a",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.205811,
+      -0.499756,
+      -0.218994
+    ],
+    "max": [
+      0.205811,
+      0.499756,
+      0.218994
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.411621,
+      0.999512,
+      0.437988
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.218994,
+      -0.499756,
+      -0.205811
+    ],
+    "max": [
+      0.218994,
+      0.499756,
+      0.205811
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.437988,
+      0.999512,
+      0.411621
+    ]
+  },
+  "uv": {
+    "min": [
+      0,
+      0
+    ],
+    "max": [
+      1,
+      1
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006674,
+  "textures": {
+    "color": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 3086526,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 949018,
+      "bits": 8
+    },
+    "mr": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2364619,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 695390,
+      "bits": 7
+    },
+    "normal": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 7431122,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 342988,
+      "bits": 8
+    }
+  },
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": false,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 76,
+  "colorQuality": 92,
+  "repaired": [],
+  "roll": 0,
+  "rollDegrees": 0
+}

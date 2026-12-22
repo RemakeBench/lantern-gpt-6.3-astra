@@ -1,0 +1,33 @@
+    nan    :  0.000 fd=   0 aq=    0KB vq=    0KB sq=    0B 
+    nan    :  0.000 fd=   0 aq=    0KB vq=    0KB sq=    0B 
+    nan    :  0.000 fd=   0 aq=    0KB vq=    0KB sq=    0B 
+[2K
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'lantern_4k.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf60.16.100
+  Duration: 00:01:15.00, start: 0.000000, bitrate: 109210 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 3840x2160 [SAR 1:1 DAR 16:9], 108946 kb/s, 30 fps, 30 tbr, 30 tbn (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc60.31.102 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 257 kb/s (default)
+    Metadata:
+   4.90 A-V:  0.017 fd=   0 aq=   23KB vq=15693KB sq=    0B 
+   9.90 A-V:  0.017 fd=   0 aq=   32KB vq=12978KB sq=    0B 
+  14.90 A-V:  0.017 fd=   0 aq=   32KB vq=13571KB sq=    0B 
+  19.90 A-V:  0.017 fd=   0 aq=   32KB vq=11442KB sq=    0B 
+  24.90 A-V:  0.017 fd=   0 aq=   32KB vq= 8954KB sq=    0B 
+  29.90 A-V:  0.017 fd=   0 aq=   32KB vq=11478KB sq=    0B 
+  34.90 A-V:  0.017 fd=   0 aq=   33KB vq=10912KB sq=    0B 
+  39.90 A-V:  0.017 fd=   0 aq=   32KB vq= 7712KB sq=    0B 
+  44.90 A-V:  0.017 fd=   0 aq=   19KB vq=16052KB sq=    0B 
+  49.90 A-V:  0.017 fd=   0 aq=   31KB vq=15501KB sq=    0B 
+  54.90 A-V:  0.017 fd=   0 aq=   32KB vq=13865KB sq=    0B 
+  59.90 A-V:  0.017 fd=   0 aq=   33KB vq=15170KB sq=    0B 
+  64.90 A-V:  0.017 fd=   0 aq=   32KB vq= 9414KB sq=    0B 
+  69.90 A-V:  0.017 fd=   0 aq=   32KB vq=12597KB sq=    0B 
+  74.90 A-V:  0.016 fd=   0 aq=    0KB vq=    0KB sq=    0B 
+  74.96 A-V:  0.017 fd=   0 aq=    0KB vq=    0KB sq=    0B 

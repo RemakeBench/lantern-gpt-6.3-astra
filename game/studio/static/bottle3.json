@@ -1,0 +1,188 @@
+{
+  "name": "bottle3",
+  "source": "higgsfield/bottle3.glb",
+  "dest": "studio/payload/bottle3.glb",
+  "role": "Water pouch",
+  "parts": "Crimped pouch, folded foil body, neck and cap.",
+  "sourceBytes": 10577932,
+  "packedBytes": 1551348,
+  "rollDegrees": 0,
+  "roll": 0,
+  "yawDegrees": -90,
+  "yaw": -1.5707963267948966,
+  "orientationEvidence": "The blue water label faces positive X in the source.",
+  "anchors": {
+    "cap": [
+      0,
+      0.43,
+      0
+    ]
+  },
+  "caveat": "The pouch has depth. Center it on the loose-item collider.",
+  "triangles": 15080,
+  "vertices": 9739,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_3dab59c8-731d-42df-964d-32fdb76ab14b",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.12085,
+      -0.499756,
+      -0.317627
+    ],
+    "max": [
+      0.12085,
+      0.499756,
+      0.317627
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.241699,
+      0.999512,
+      0.635254
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.317627,
+      -0.499756,
+      -0.12085
+    ],
+    "max": [
+      0.317627,
+      0.499756,
+      0.12085
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.635254,
+      0.999512,
+      0.241699
+    ]
+  },
+  "uv": {
+    "min": [
+      0,
+      0
+    ],
+    "max": [
+      1,
+      1
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.005934,
+  "textures": {
+    "color": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 1776073,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 528815,
+      "bits": 8
+    },
+    "mr": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 1322199,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 410200,
+      "bits": 7
+    },
+    "normal": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 6945727,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 366340,
+      "bits": 8
+    }
+  },
+  "colorQuality": 92,
+  "repaired": [],
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": false,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 3
+}

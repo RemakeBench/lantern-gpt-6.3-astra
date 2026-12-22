@@ -1,0 +1,182 @@
+{
+  "name": "greens3",
+  "source": "higgsfield/greens3.glb",
+  "dest": "studio/payload/greens3.glb",
+  "role": "Hydroponic rack",
+  "parts": "Vertical supports, three growing trays, upper frame and canopy clusters.",
+  "sourceBytes": 17801952,
+  "packedBytes": 3929392,
+  "yawDegrees": -90,
+  "yaw": -1.5707963267948966,
+  "orientationEvidence": "The wide aisle face is parallel to the YZ plane. Both long sides have detail.",
+  "anchors": {},
+  "caveat": "Trays, supports and plants share a mesh. Avoid applying a global sway to the frame.",
+  "triangles": 42042,
+  "vertices": 60240,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_1d7845f4-4790-454a-a6bc-b3431724fad8",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.17749,
+      -0.499756,
+      -0.393799
+    ],
+    "max": [
+      0.17749,
+      0.499756,
+      0.393799
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.35498,
+      0.999512,
+      0.787598
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.393799,
+      -0.499756,
+      -0.17749
+    ],
+    "max": [
+      0.393799,
+      0.499756,
+      0.17749
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.787598,
+      0.999512,
+      0.35498
+    ]
+  },
+  "uv": {
+    "min": [
+      0.001571,
+      0.004431
+    ],
+    "max": [
+      0.998429,
+      0.998429
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006344,
+  "textures": {
+    "color": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 3715885,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 1329795,
+      "bits": 8
+    },
+    "mr": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2914119,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 783498,
+      "bits": 7
+    },
+    "normal": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 8748811,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 334930,
+      "bits": 8
+    }
+  },
+  "colorQuality": 91,
+  "repaired": [],
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": true,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 7,
+  "roll": 0,
+  "rollDegrees": 0
+}

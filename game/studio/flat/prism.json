@@ -1,0 +1,15 @@
+{
+  "id": "prism",
+  "source": "higgsfield/prism.png",
+  "sourceBytes": 25318424,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/prism.webp",
+  "width": 2048,
+  "height": 2048,
+  "quality": 88,
+  "alpha": false,
+  "bytes": 461504
+}

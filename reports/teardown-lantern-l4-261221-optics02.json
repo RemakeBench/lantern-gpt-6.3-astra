@@ -1,0 +1,29 @@
+{
+  "name": "lantern-l4-261221-optics02",
+  "gpu": "NVIDIA GeForce RTX 5080",
+  "cloud": "COMMUNITY",
+  "pod": "u2twlo2uwzwl5j",
+  "watch": 37702,
+  "rate": 0.39,
+  "cap": 0.39533333333333337,
+  "start": 1797841994.3765209,
+  "stop": 1797842712,
+  "finish": 1797842062.211725,
+  "proof": [
+    {
+      "utc": "2026-12-21T08:34:20Z",
+      "request": [
+        "rest DELETE -> 204"
+      ]
+    },
+    {
+      "utc": "2026-12-21T08:34:22Z",
+      "reGET": 404,
+      "relistTag": [],
+      "lanternNames": [
+        "lantern-l4-261221-optics01"
+      ]
+    }
+  ],
+  "ceiling": 0.00755912519366653
+}

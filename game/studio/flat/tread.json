@@ -1,0 +1,15 @@
+{
+  "id": "tread",
+  "source": "higgsfield/tread.png",
+  "sourceBytes": 29573865,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/tread.webp",
+  "width": 1024,
+  "height": 1024,
+  "quality": 86,
+  "alpha": false,
+  "bytes": 70878
+}

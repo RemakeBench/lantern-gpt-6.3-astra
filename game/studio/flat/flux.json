@@ -1,0 +1,15 @@
+{
+  "id": "flux",
+  "source": "higgsfield/flux.png",
+  "sourceBytes": 31089109,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/flux.webp",
+  "width": 2048,
+  "height": 2048,
+  "quality": 88,
+  "alpha": false,
+  "bytes": 870310
+}

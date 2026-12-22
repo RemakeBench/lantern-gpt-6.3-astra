@@ -1,0 +1,15 @@
+{
+  "id": "pelagic",
+  "source": "higgsfield/pelagic.png",
+  "sourceBytes": 39888978,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/pelagic.webp",
+  "width": 4096,
+  "height": 4096,
+  "quality": 89,
+  "alpha": false,
+  "bytes": 4228062
+}

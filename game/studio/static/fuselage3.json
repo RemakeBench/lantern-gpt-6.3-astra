@@ -1,0 +1,188 @@
+{
+  "name": "fuselage3",
+  "source": "higgsfield/fuselage3.glb",
+  "dest": "studio/payload/fuselage3.glb",
+  "role": "Vertical station spine",
+  "parts": "End collars, central frame, longitudinal rails, module banks and tanks.",
+  "sourceBytes": 26008440,
+  "packedBytes": 4151444,
+  "rollDegrees": 39.1,
+  "roll": 0.6824237375297828,
+  "yawDegrees": 0,
+  "yaw": 0,
+  "orientationEvidence": "The high end cap is toward positive X and Y. Rotate about Z to bring the long axis upright.",
+  "anchors": {
+    "axis": [
+      0,
+      1,
+      0
+    ]
+  },
+  "caveat": "The source mesh runs diagonally in XY. Apply the roll before aligning to the station axis.",
+  "triangles": 50579,
+  "vertices": 67858,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_4db1fb07-fea0-4ac6-b0dc-1249d2ba764c",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.423584,
+      -0.499756,
+      -0.125244
+    ],
+    "max": [
+      0.423584,
+      0.499756,
+      0.125244
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.847168,
+      0.999512,
+      0.250488
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.113413,
+      -0.604626,
+      -0.125244
+    ],
+    "max": [
+      0.13039,
+      0.616729,
+      0.125244
+    ],
+    "center": [
+      0.008489,
+      0.006051,
+      0
+    ],
+    "size": [
+      0.243803,
+      1.221355,
+      0.250488
+    ]
+  },
+  "uv": {
+    "min": [
+      0.001791,
+      0.001791
+    ],
+    "max": [
+      0.998082,
+      0.998209
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006427,
+  "textures": {
+    "color": {
+      "bits": 8,
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 4103636,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 985173
+    },
+    "mr": {
+      "bits": 6,
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 3350786,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 621178
+    },
+    "normal": {
+      "bits": 7,
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 15501948,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 869766
+    }
+  },
+  "colorQuality": 86,
+  "repaired": [],
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": true,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 12
+}

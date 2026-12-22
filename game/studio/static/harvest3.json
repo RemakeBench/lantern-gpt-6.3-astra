@@ -1,0 +1,185 @@
+{
+  "name": "harvest3",
+  "source": "higgsfield/harvest3.glb",
+  "dest": "studio/payload/harvest3.glb",
+  "role": "Tomato plant",
+  "parts": "Planter, lower fittings, stalk, branches, leaves and fruit.",
+  "sourceBytes": 14622948,
+  "packedBytes": 2643920,
+  "yawDegrees": -66,
+  "yaw": -1.1519173063162575,
+  "orientationEvidence": "The planter has nearly radial symmetry. The azimuth is an estimate from its base normals.",
+  "anchors": {},
+  "caveat": "One rigid mesh. Use the upper vertices for sway and keep the pot stationary.",
+  "triangles": 31147,
+  "vertices": 24902,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_ba1a7e3c-14fd-48b6-a0fc-fa99d479546f",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.340088,
+      -0.499756,
+      -0.334717
+    ],
+    "max": [
+      0.340088,
+      0.499756,
+      0.334717
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.680176,
+      0.999512,
+      0.669434
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.32653,
+      -0.499756,
+      -0.311809
+    ],
+    "max": [
+      0.340435,
+      0.499756,
+      0.352892
+    ],
+    "center": [
+      0.006953,
+      0,
+      0.020541
+    ],
+    "size": [
+      0.666965,
+      0.999512,
+      0.664701
+    ]
+  },
+  "uv": {
+    "min": [
+      0,
+      0
+    ],
+    "max": [
+      1,
+      1
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006458,
+  "textures": {
+    "color": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2636391,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 931216,
+      "bits": 8
+    },
+    "mr": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2885774,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 713478,
+      "bits": 7
+    },
+    "normal": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 7828155,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 380992,
+      "bits": 8
+    }
+  },
+  "colorQuality": 92,
+  "repaired": [
+    5062,
+    11731
+  ],
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": false,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 2,
+  "roll": 0,
+  "rollDegrees": 0
+}

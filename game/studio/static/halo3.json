@@ -1,0 +1,192 @@
+{
+  "name": "halo3",
+  "source": "higgsfield/halo3.glb",
+  "dest": "studio/payload/halo3.glb",
+  "role": "Habitat ring",
+  "parts": "Outer panel belt, inner service deck, segmented rims and access bays.",
+  "sourceBytes": 21762192,
+  "packedBytes": 3933624,
+  "rollDegrees": 0,
+  "roll": 0,
+  "yawDegrees": 0,
+  "yaw": 0,
+  "orientationEvidence": "The aperture already points along +Z. No triangle intersects the axial centerline.",
+  "anchors": {
+    "clearRadius": 0.36714,
+    "horizontal": [
+      -0.39552,
+      0.39553
+    ],
+    "vertical": [
+      -0.39482,
+      0.39482
+    ]
+  },
+  "caveat": "Inner fittings reduce the guaranteed centered circular clearance to radius 0.367 in model units.",
+  "triangles": 44234,
+  "vertices": 67794,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_8d8fcebd-e0b8-4d3b-94b7-6ef48c8f41f4",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.499756,
+      -0.499756,
+      -0.101807
+    ],
+    "max": [
+      0.499756,
+      0.499756,
+      0.101807
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.999512,
+      0.999512,
+      0.203613
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.499756,
+      -0.499756,
+      -0.101807
+    ],
+    "max": [
+      0.499756,
+      0.499756,
+      0.101807
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.999512,
+      0.999512,
+      0.203613
+    ]
+  },
+  "uv": {
+    "min": [
+      0.00129,
+      0.00129
+    ],
+    "max": [
+      0.995894,
+      0.99871
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006427,
+  "textures": {
+    "color": {
+      "bits": 8,
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 4217760,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 1059440
+    },
+    "mr": {
+      "bits": 6,
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 3208055,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 603328
+    },
+    "normal": {
+      "bits": 7,
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 11362748,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 616152
+    }
+  },
+  "colorQuality": 88,
+  "repaired": [],
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": true,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 52
+}

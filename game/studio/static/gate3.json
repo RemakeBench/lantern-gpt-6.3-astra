@@ -1,0 +1,193 @@
+{
+  "name": "gate3",
+  "source": "higgsfield/gate3.glb",
+  "dest": "studio/payload/gate3.glb",
+  "role": "Hatch 05",
+  "parts": "Rounded pressure slab, projecting grab rail, center spindle socket and hinge pockets.",
+  "sourceBytes": 22402916,
+  "packedBytes": 3821864,
+  "yawDegrees": -90,
+  "yaw": -1.5707963267948966,
+  "orientationEvidence": "The protruding yellow handle is to the left of the front spindle.",
+  "anchors": {
+    "socket": [
+      0,
+      0,
+      0.132
+    ],
+    "rail": [
+      -0.315,
+      0,
+      0.17
+    ]
+  },
+  "caveat": "The crank is a separate asset. Mount its hub on the socket.",
+  "triangles": 35186,
+  "vertices": 42376,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_999e08b3-4d4c-4e47-a9f5-fe89ff2f465e",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.18335,
+      -0.499756,
+      -0.470459
+    ],
+    "max": [
+      0.18335,
+      0.499756,
+      0.470459
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.366699,
+      0.999512,
+      0.940918
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.470459,
+      -0.499756,
+      -0.18335
+    ],
+    "max": [
+      0.470459,
+      0.499756,
+      0.18335
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.940918,
+      0.999512,
+      0.366699
+    ]
+  },
+  "uv": {
+    "min": [
+      0.001356,
+      0.00459
+    ],
+    "max": [
+      0.998644,
+      0.998644
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006313,
+  "textures": {
+    "color": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 3494915,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 1179692,
+      "bits": 8
+    },
+    "mr": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 3161000,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 765762,
+      "bits": 7
+    },
+    "normal": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 14008110,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 846866,
+      "bits": 8
+    }
+  },
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": true,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 6,
+  "colorQuality": 92,
+  "repaired": [],
+  "roll": 0,
+  "rollDegrees": 0
+}

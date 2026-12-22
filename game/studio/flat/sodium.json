@@ -1,0 +1,15 @@
+{
+  "id": "sodium",
+  "source": "higgsfield/sodium.png",
+  "sourceBytes": 27359408,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/sodium.webp",
+  "width": 4096,
+  "height": 4096,
+  "quality": 91,
+  "alpha": false,
+  "bytes": 2719676
+}

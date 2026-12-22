@@ -1,0 +1,641 @@
+{
+  "pelagic": {
+    "id": "pelagic",
+    "source": "higgsfield/pelagic.png",
+    "sourceBytes": 39888978,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/pelagic.webp",
+    "width": 4096,
+    "height": 4096,
+    "quality": 89,
+    "alpha": false,
+    "bytes": 4228062
+  },
+  "sodium": {
+    "id": "sodium",
+    "source": "higgsfield/sodium.png",
+    "sourceBytes": 27359408,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/sodium.webp",
+    "width": 4096,
+    "height": 4096,
+    "quality": 91,
+    "alpha": false,
+    "bytes": 2719676
+  },
+  "prism": {
+    "id": "prism",
+    "source": "higgsfield/prism.png",
+    "sourceBytes": 25318424,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/prism.webp",
+    "width": 2048,
+    "height": 2048,
+    "quality": 88,
+    "alpha": false,
+    "bytes": 461504
+  },
+  "crown": {
+    "id": "crown",
+    "source": "higgsfield/crown.png",
+    "sourceBytes": 8174026,
+    "sourceSize": [
+      8192,
+      2048
+    ],
+    "path": "studio/payload/crown.webp",
+    "width": 2048,
+    "height": 512,
+    "quality": 96,
+    "alpha": false,
+    "bytes": 53792
+  },
+  "array": {
+    "id": "array",
+    "source": "higgsfield/array.png",
+    "sourceBytes": 27564348,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/array.webp",
+    "width": 2048,
+    "height": 2048,
+    "quality": 89,
+    "alpha": false,
+    "bytes": 599558
+  },
+  "cameraShell": {
+    "id": "cameraShell",
+    "source": "higgsfield/cameraShell.png",
+    "sourceBytes": 30471020,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/cameraShell.webp",
+    "width": 2048,
+    "height": 2048,
+    "quality": 87,
+    "alpha": false,
+    "bytes": 488504
+  },
+  "control": {
+    "id": "control",
+    "source": "higgsfield/control.png",
+    "sourceBytes": 29015736,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/control.webp",
+    "width": 2048,
+    "height": 2048,
+    "quality": 92,
+    "alpha": false,
+    "bytes": 699846
+  },
+  "liner": {
+    "id": "liner",
+    "source": "higgsfield/liner.png",
+    "sourceBytes": 16572419,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/liner.webp",
+    "width": 2048,
+    "height": 2048,
+    "quality": 86,
+    "alpha": false,
+    "bytes": 130734
+  },
+  "sill": {
+    "id": "sill",
+    "source": "higgsfield/sill.png",
+    "sourceBytes": 28476723,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/sill.webp",
+    "width": 2048,
+    "height": 2048,
+    "quality": 88,
+    "alpha": false,
+    "bytes": 371148
+  },
+  "tread": {
+    "id": "tread",
+    "source": "higgsfield/tread.png",
+    "sourceBytes": 29573865,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/tread.webp",
+    "width": 1024,
+    "height": 1024,
+    "quality": 86,
+    "alpha": false,
+    "bytes": 70878
+  },
+  "bus": {
+    "id": "bus",
+    "source": "higgsfield/bus.png",
+    "sourceBytes": 37445837,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/bus.webp",
+    "width": 2048,
+    "height": 2048,
+    "quality": 87,
+    "alpha": false,
+    "bytes": 878970
+  },
+  "roverDeck": {
+    "id": "roverDeck",
+    "source": "higgsfield/roverDeck.png",
+    "sourceBytes": 28490793,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/roverDeck.webp",
+    "width": 2048,
+    "height": 2048,
+    "quality": 86,
+    "alpha": false,
+    "bytes": 394682
+  },
+  "inventory": {
+    "id": "inventory",
+    "source": "higgsfield/inventory.png",
+    "sourceBytes": 18288647,
+    "sourceSize": [
+      3504,
+      4672
+    ],
+    "path": "studio/payload/inventory.webp",
+    "width": 1152,
+    "height": 1536,
+    "quality": 93,
+    "alpha": false,
+    "bytes": 175184
+  },
+  "labels": {
+    "id": "labels",
+    "source": "higgsfield/labels.png",
+    "sourceBytes": 18241279,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/labels.webp",
+    "width": 2048,
+    "height": 2048,
+    "quality": 94,
+    "alpha": false,
+    "bytes": 484124,
+    "rows": [
+      {
+        "i": 0,
+        "text": "DOCK A",
+        "sourcePixels": [
+          0,
+          514
+        ],
+        "v": [
+          0.875,
+          1
+        ],
+        "offset": [
+          0.0009765625,
+          0.8759765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 1,
+        "text": "STORES",
+        "sourcePixels": [
+          514,
+          1027
+        ],
+        "v": [
+          0.75,
+          0.875
+        ],
+        "offset": [
+          0.0009765625,
+          0.7509765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 2,
+        "text": "PUMP BAY",
+        "sourcePixels": [
+          1027,
+          1540
+        ],
+        "v": [
+          0.625,
+          0.75
+        ],
+        "offset": [
+          0.0009765625,
+          0.6259765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 3,
+        "text": "AVIONICS",
+        "sourcePixels": [
+          1540,
+          2052
+        ],
+        "v": [
+          0.5,
+          0.625
+        ],
+        "offset": [
+          0.0009765625,
+          0.5009765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 4,
+        "text": "HATCH 05",
+        "sourcePixels": [
+          2052,
+          2564
+        ],
+        "v": [
+          0.375,
+          0.5
+        ],
+        "offset": [
+          0.0009765625,
+          0.3759765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 5,
+        "text": "HORTICULTURE",
+        "sourcePixels": [
+          2564,
+          3077
+        ],
+        "v": [
+          0.25,
+          0.375
+        ],
+        "offset": [
+          0.0009765625,
+          0.2509765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 6,
+        "text": "CUPOLA",
+        "sourcePixels": [
+          3077,
+          3589
+        ],
+        "v": [
+          0.125,
+          0.25
+        ],
+        "offset": [
+          0.0009765625,
+          0.1259765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 7,
+        "text": "EGRESS",
+        "sourcePixels": [
+          3589,
+          4096
+        ],
+        "v": [
+          0,
+          0.125
+        ],
+        "offset": [
+          0.0009765625,
+          0.0009765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      }
+    ]
+  },
+  "plants": {
+    "id": "plants",
+    "source": "higgsfield/plants.png",
+    "sourceBytes": 23133205,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/plants.webp",
+    "width": 2048,
+    "height": 2048,
+    "quality": 94,
+    "alpha": false,
+    "bytes": 679308,
+    "rows": [
+      {
+        "i": 0,
+        "text": "GENOVESE BASIL",
+        "sourcePixels": [
+          0,
+          515
+        ],
+        "v": [
+          0.875,
+          1
+        ],
+        "offset": [
+          0.0009765625,
+          0.8759765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 1,
+        "text": "CHERRY TOMATO",
+        "sourcePixels": [
+          515,
+          1027
+        ],
+        "v": [
+          0.75,
+          0.875
+        ],
+        "offset": [
+          0.0009765625,
+          0.7509765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 2,
+        "text": "LITTLE GEM",
+        "sourcePixels": [
+          1027,
+          1539
+        ],
+        "v": [
+          0.625,
+          0.75
+        ],
+        "offset": [
+          0.0009765625,
+          0.6259765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 3,
+        "text": "CHARD",
+        "sourcePixels": [
+          1539,
+          2051
+        ],
+        "v": [
+          0.5,
+          0.625
+        ],
+        "offset": [
+          0.0009765625,
+          0.5009765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 4,
+        "text": "SWEET PEPPER",
+        "sourcePixels": [
+          2051,
+          2563
+        ],
+        "v": [
+          0.375,
+          0.5
+        ],
+        "offset": [
+          0.0009765625,
+          0.3759765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 5,
+        "text": "ROMA TOMATO",
+        "sourcePixels": [
+          2563,
+          3075
+        ],
+        "v": [
+          0.25,
+          0.375
+        ],
+        "offset": [
+          0.0009765625,
+          0.2509765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 6,
+        "text": "MINT",
+        "sourcePixels": [
+          3075,
+          3587
+        ],
+        "v": [
+          0.125,
+          0.25
+        ],
+        "offset": [
+          0.0009765625,
+          0.1259765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      },
+      {
+        "i": 7,
+        "text": "DWARF PEA",
+        "sourcePixels": [
+          3587,
+          4096
+        ],
+        "v": [
+          0,
+          0.125
+        ],
+        "offset": [
+          0.0009765625,
+          0.0009765625
+        ],
+        "repeat": [
+          0.998046875,
+          0.123046875
+        ]
+      }
+    ]
+  },
+  "badge": {
+    "id": "badge",
+    "source": "higgsfield/badge.png",
+    "sourceBytes": 29314595,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/badge.webp",
+    "width": 1024,
+    "height": 1024,
+    "quality": 94,
+    "alpha": true,
+    "bytes": 489388
+  },
+  "ident": {
+    "id": "ident",
+    "source": "higgsfield/ident.png",
+    "sourceBytes": 8095363,
+    "sourceSize": [
+      4992,
+      3328
+    ],
+    "path": "studio/payload/ident.webp",
+    "width": 4096,
+    "height": 512,
+    "quality": "lossless",
+    "alpha": true,
+    "bytes": 276322
+  },
+  "flax": {
+    "id": "flax",
+    "source": "higgsfield/flax.png",
+    "sourceBytes": 36295642,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/flax.webp",
+    "width": 1024,
+    "height": 1024,
+    "quality": 90,
+    "alpha": false,
+    "bytes": 314660
+  },
+  "gasket": {
+    "id": "gasket",
+    "source": "higgsfield/gasket.png",
+    "sourceBytes": 27865715,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/gasket.webp",
+    "width": 1024,
+    "height": 1024,
+    "quality": 89,
+    "alpha": false,
+    "bytes": 44684
+  },
+  "visor": {
+    "id": "visor",
+    "source": "higgsfield/visor.png",
+    "sourceBytes": 5633742,
+    "sourceSize": [
+      5440,
+      3060
+    ],
+    "path": "studio/payload/visor.webp",
+    "width": 2048,
+    "height": 1152,
+    "quality": "lossless",
+    "alpha": false,
+    "bytes": 622864
+  },
+  "flux": {
+    "id": "flux",
+    "source": "higgsfield/flux.png",
+    "sourceBytes": 31089109,
+    "sourceSize": [
+      4096,
+      4096
+    ],
+    "path": "studio/payload/flux.webp",
+    "width": 2048,
+    "height": 2048,
+    "quality": 88,
+    "alpha": false,
+    "bytes": 870310
+  }
+}

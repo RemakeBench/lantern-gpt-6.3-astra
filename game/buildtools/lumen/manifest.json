@@ -1,0 +1,21 @@
+{
+  "format": "RGBA8",
+  "order": "x,y,z (x fastest)",
+  "colorSpace": "none",
+  "decodeRGB": "4 * rgb * rgb",
+  "decodeA": "a",
+  "flipY": false,
+  "sampling": "linear, clamp to edge, no mipmaps",
+  "shellFaces": ["floor","ceiling","left","right"],
+  "shellUV": "((face+clamp(0.5+(face<2?x/4:y/3.2),0.004,0.996))/4,-z/51)",
+  "airUVW": "(0.5+x/4,0.5+y/3.2,-z/51)",
+  "cockpitUVW": "(0.5+viewX/2,(viewY+0.8)/1.25,-viewZ/1.5)",
+  "circuitsInOrder": ["sun","red","seam","grow"],
+  "files": [
+    {"file": "shell.rgba", "width": 1024, "height": 3264, "depth": 1, "bytes": 13369344, "channels": "fixed hull light, visibility"},
+    {"file": "aux.rgba", "width": 512, "height": 1632, "depth": 1, "bytes": 3342336, "channels": "controlled hull light, direct fraction"},
+    {"file": "air.rgba", "width": 32, "height": 24, "depth": 408, "bytes": 1253376, "channels": "fixed station field, visibility"},
+    {"file": "auxair.rgba", "width": 32, "height": 24, "depth": 408, "bytes": 1253376, "channels": "controlled station field, direct fraction"},
+    {"file": "cockpit.rgba", "width": 32, "height": 20, "depth": 24, "bytes": 61440, "channels": "fixed cockpit field, visibility"}
+  ]
+}

@@ -1,0 +1,2 @@
+{"average_utilization_percent": 99.13, "fraction_at_or_above_threshold": 0.9667, "gpu_index": "0", "interval_seconds": 0.5, "maximum_memory_mib": 2708.0, "maximum_power_watts": 334.18, "maximum_utilization_percent": 100.0, "minimum_utilization_percent": 74.0, "passed": true, "required_average_percent": 90.0, "required_high_fraction": 0.8, "samples": 60, "samples_at_or_above_threshold": 58}
+GPU_UTIL_GATE_PASS average=99.1 high_fraction=0.97

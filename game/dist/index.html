@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>LANTERN — Orbital recovery</title>
+<style>#world{outline:none;width:100vw;height:100dvh;display:block}#splash{z-index:10;color:#e3ebea;letter-spacing:.13em;background:radial-gradient(at 50% 41%,#11212d,#03090e 68%);place-content:center;justify-items:center;font:500 11px/1.3 ui-monospace,monospace;display:grid;position:fixed;inset:0}#splash img{filter:drop-shadow(0 10px 32px #000b);width:clamp(98px,16vh,166px);height:auto;margin-bottom:42px}#link{width:min(325px,78vw)}#link p{justify-content:space-between;gap:1em;margin:0 0 12px;display:flex}#chargePercent{color:#ffbf73}#track{background:#bdcdd834;height:2px}#transfer{transform-origin:0;background:#ffbf73;height:100%;transition:transform .18s ease-out;display:block;transform:scaleX(.02)}</style>
+  <script type="module" crossorigin src="./assets/index-BVs6IfID.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BkdK6z5b.css">
+</head><body style="margin:0;background:#02070a;color:white;overflow:hidden">
+<canvas id="world" tabindex="-1"></canvas>
+<section id="panel"></section>
+<div id="splash" role="status">
+  <img src="./cargo/badge.webp" width="512" height="512" alt="LANTERN-4 · Tug 9">
+  <div id="link">
+    <p><span id="task">LINKING TO TUG 9</span><span id="chargePercent">0%</span></p>
+    <div id="track"><i id="transfer"></i></div>
+  </div>
+</div>
+</body></html>

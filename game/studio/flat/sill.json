@@ -1,0 +1,15 @@
+{
+  "id": "sill",
+  "source": "higgsfield/sill.png",
+  "sourceBytes": 28476723,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/sill.webp",
+  "width": 2048,
+  "height": 2048,
+  "quality": 88,
+  "alpha": false,
+  "bytes": 371148
+}

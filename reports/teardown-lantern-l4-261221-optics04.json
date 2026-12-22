@@ -1,0 +1,29 @@
+{
+  "name": "lantern-l4-261221-optics04",
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "cloud": "COMMUNITY",
+  "pod": "xlem32wmdum9b2",
+  "watch": 53522,
+  "rate": 0.69,
+  "cap": 0.6953333333333332,
+  "start": 1797844141.638509,
+  "stop": 1797844740,
+  "finish": 1797844209.4668941,
+  "proof": [
+    {
+      "utc": "2026-12-21T09:10:08Z",
+      "request": [
+        "rest DELETE -> 204"
+      ]
+    },
+    {
+      "utc": "2026-12-21T09:10:09Z",
+      "reGET": 404,
+      "relistTag": [],
+      "lanternNames": [
+        "lantern-l4-261221-optics03"
+      ]
+    }
+  ],
+  "ceiling": 0.013294075124926035
+}

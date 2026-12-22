@@ -1,0 +1,71 @@
+Mon Dec 21 08:33:38 UTC 2026
+105377a63d1e9e9372f5aa5c928c3bd67d15e800092971be3419da610fed6285  code.tgz
+optix8.tar.gz: OK
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+-- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.43") 
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found CUDAToolkit: /usr/local/cuda/targets/x86_64-linux/include (found suitable version "12.8.93", minimum required is "12.2") 
+-- Configuring done (0.7s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/l4/check
+[  7%] Generating lantern_trace.ptx
+[  7%] Built target film_ptx
+[ 14%] Generating lantern_post.o
+[ 21%] Building CXX object CMakeFiles/lantern.dir/src/main.cpp.o
+[ 35%] Building CXX object CMakeFiles/lantern.dir/src/kit.cpp.o
+[ 35%] Building CXX object CMakeFiles/lantern.dir/src/render_tests.cpp.o
+[ 42%] Building CXX object CMakeFiles/lantern.dir/src/scenes/dispatch.cpp.o
+[ 50%] Building CXX object CMakeFiles/lantern.dir/src/scenes/plants.cpp.o
+[ 57%] Building CXX object CMakeFiles/lantern.dir/src/scenes/plants_demo.cpp.o
+[ 64%] Building CXX object CMakeFiles/lantern.dir/src/scenes/station.cpp.o
+[ 71%] Building CXX object CMakeFiles/lantern.dir/src/scenes/station_demo.cpp.o
+[ 78%] Building CXX object CMakeFiles/lantern.dir/src/scenes/suit.cpp.o
+[ 85%] Building CXX object CMakeFiles/lantern.dir/src/scenes/suit_demo.cpp.o
+[ 92%] Building CXX object CMakeFiles/lantern.dir/src/render_gpu.cpp.o
+[100%] Linking CXX executable lantern
+[100%] Built target lantern
+Mon Dec 21 08:33:52 UTC 2026
+CUDA device=0 name="NVIDIA GeForce RTX 5080" compute=12.0 vram_mib=15840 sm=84 runtime=12080 driver_api=13000
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 5080" sm=12.0 memory_mib=15840 free_mib=13598 denoiser=HDR+albedo+normal width=3840 height=2160 startup=2.0399s
+INVENTORY frame=1 meshes=565 vertices=342858 triangles=392016 instances=11717 expanded_triangles=5498928 materials=34 lights=3 beams=0 planet=1
+FRAME frame=1 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0475 accel=0.0822 trace=1.8178 denoise=0.0270 post=0.0247 new_gas=553 moving=0 render=1.9991 total=1.9993
+INVENTORY frame=126 meshes=565 vertices=342858 triangles=392016 instances=11717 expanded_triangles=5498928 materials=34 lights=3 beams=0 planet=1
+FRAME frame=126 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0200 accel=0.0090 trace=0.5837 denoise=0.0261 post=0.0212 new_gas=0 moving=0 render=0.6599 total=0.6630
+INVENTORY frame=2181 meshes=665 vertices=389854 triangles=450364 instances=12437 expanded_triangles=5757416 materials=36 lights=8 beams=4 planet=1
+FRAME frame=2181 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0238 accel=0.0212 trace=0.8498 denoise=0.0261 post=0.0117 new_gas=97 moving=12437 render=0.9406 total=0.9434
+INVENTORY frame=401 meshes=191 vertices=74102 triangles=83572 instances=2043 expanded_triangles=582684 materials=26 lights=3 beams=0 planet=0
+FRAME frame=401 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0044 accel=0.0014 trace=0.9303 denoise=0.0261 post=0.0408 new_gas=0 moving=0 render=1.0030 total=1.0032
+INVENTORY frame=411 meshes=112 vertices=55220 triangles=68344 instances=3518 expanded_triangles=1940544 materials=32 lights=1 beams=0 planet=0
+FRAME frame=411 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0078 accel=0.0034 trace=0.6401 denoise=0.0262 post=0.0123 new_gas=0 moving=0 render=0.6898 total=0.6900
+INVENTORY frame=422 meshes=565 vertices=342858 triangles=392016 instances=11717 expanded_triangles=5498928 materials=34 lights=3 beams=0 planet=0
+FRAME frame=422 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0203 accel=0.0072 trace=0.4618 denoise=0.0261 post=0.0144 new_gas=0 moving=0 render=0.5297 total=0.5299
+INVENTORY frame=433 meshes=565 vertices=342858 triangles=392016 instances=11717 expanded_triangles=5498928 materials=34 lights=3 beams=0 planet=0
+FRAME frame=433 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0165 accel=0.0076 trace=0.8967 denoise=0.0261 post=0.0224 new_gas=0 moving=0 render=0.9694 total=0.9696
+INVENTORY frame=442 meshes=142 vertices=61454 triangles=73432 instances=720 expanded_triangles=258488 materials=27 lights=3 beams=4 planet=0
+FRAME frame=442 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0053 accel=0.0015 trace=0.9458 denoise=0.0261 post=0.0216 new_gas=0 moving=0 render=1.0002 total=1.0004
+INVENTORY frame=501 meshes=47 vertices=81546 triangles=126696 instances=90 expanded_triangles=137116 materials=23 lights=2 beams=0 planet=0
+FRAME frame=501 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0252 accel=0.0083 trace=0.3310 denoise=0.0261 post=0.0073 new_gas=44 moving=0 render=0.3978 total=0.3979
+INVENTORY frame=502 meshes=47 vertices=81546 triangles=126696 instances=90 expanded_triangles=137116 materials=23 lights=2 beams=0 planet=0
+FRAME frame=502 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0241 accel=0.0033 trace=0.3211 denoise=0.0260 post=0.0127 new_gas=9 moving=0 render=0.3873 total=0.3874
+INVENTORY frame=503 meshes=49 vertices=80762 triangles=126600 instances=92 expanded_triangles=137020 materials=25 lights=2 beams=0 planet=0
+FRAME frame=503 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0251 accel=0.0038 trace=0.7539 denoise=0.0262 post=0.0168 new_gas=11 moving=0 render=0.8258 total=0.8259
+INVENTORY frame=506 meshes=47 vertices=81546 triangles=126696 instances=90 expanded_triangles=137116 materials=23 lights=2 beams=0 planet=0
+FRAME frame=506 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0237 accel=0.0009 trace=0.4081 denoise=0.0261 post=0.0072 new_gas=0 moving=0 render=0.4660 total=0.4661
+INVENTORY frame=510 meshes=47 vertices=81546 triangles=126696 instances=90 expanded_triangles=137116 materials=23 lights=2 beams=0 planet=0
+FRAME frame=510 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0235 accel=0.0013 trace=0.5475 denoise=0.0261 post=0.0110 new_gas=0 moving=0 render=0.6095 total=0.6096
+INVENTORY frame=602 meshes=151 vertices=339037 triangles=616046 instances=1332 expanded_triangles=2316708 materials=81 lights=3 beams=0 planet=0
+FRAME frame=602 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0335 accel=0.0286 trace=0.6085 denoise=0.0261 post=0.0142 new_gas=136 moving=0 render=0.7109 total=0.7111
+INVENTORY frame=613 meshes=147 vertices=335181 triangles=614766 instances=7 expanded_triangles=71740 materials=80 lights=1 beams=0 planet=0
+FRAME frame=613 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0318 accel=0.0083 trace=0.1336 denoise=0.0260 post=0.0134 new_gas=4 moving=0 render=0.2131 total=0.2133
+INVENTORY frame=619 meshes=160 vertices=348349 triangles=620462 instances=15984 expanded_triangles=26458706 materials=81 lights=36 beams=0 planet=0
+FRAME frame=619 width=3840 height=2160 spp=64 bounces=4 clay=0 scene=0.0279 accel=0.0066 trace=0.9667 denoise=0.0275 post=0.0167 new_gas=9 moving=0 render=1.0455 total=1.0456
+COMPLETE frames=16 elapsed=14.5103
+Mon Dec 21 08:34:07 UTC 2026

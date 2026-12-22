@@ -1,0 +1,50 @@
+import { chromium } from 'playwright';
+import { pathToFileURL } from 'node:url';
+import { mkdirSync } from 'node:fs';
+import { strict as assert } from 'node:assert';
+import jobs from '../../records/selected.json' with {type:'json'};
+const dir='buildtools/gallery/checks/';
+mkdirSync(dir,{recursive:true});
+const browser=await chromium.launch({channel:'chrome',headless:true});
+const errors=[];
+const screen=async(page,name)=>{
+  await page.evaluate(()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))));
+  await page.screenshot({path:dir+name+'.jpg',quality:94});
+};
+const page=await browser.newPage({viewport:{width:1280,height:720},deviceScaleFactor:1,offline:true,acceptDownloads:false});
+page.setDefaultTimeout(4000);
+page.on('pageerror',e=>errors.push(e.message));
+page.on('requestfailed',r=>{if(!r.url().includes('mp3')&&!r.url().includes('mp4'))errors.push(r.url())});
+page.on('console',m=>{if(m.type()==='error')errors.push(m.text())});
+page.on('request',r=>{if(!r.url().startsWith('file:')&&!r.url().startsWith('data:'))errors.push('Remote URL')});
+try{
+  await page.goto(pathToFileURL('higgsfield/index.html').href);
+  await page.waitForFunction(()=>document.querySelector('article img')?.naturalWidth>0);
+  await screen(page,'desktop');
+  await page.locator('[data-open=keeperBones]').first().click();
+  await page.waitForFunction(()=>document.querySelector('#stage .large')?.naturalWidth>0);
+  await screen(page,'model');
+  await page.keyboard.press('Escape');
+  await page.locator('[data-type=image]').click();
+  await screen(page,'images');
+  await page.locator('[data-type=audio]').click();
+  await screen(page,'audio');
+  console.log(await page.locator('#gallery audio').evaluateAll(list=>list.map(a=>[a.readyState,a.duration,a.getBoundingClientRect().width,a.error?.message])));
+  await page.locator('[data-type=video]').click();
+  await screen(page,'videofilter');
+  await page.locator('[data-type=all]').click();
+  await page.locator('#jump').selectOption('35');
+  await page.waitForFunction(()=>document.querySelector('#asset-35 img').naturalWidth>0);
+  await screen(page,'mixed');
+  await page.evaluate(()=>scrollTo(0,0));
+  await page.locator('[data-type=all]').click();
+  await page.setViewportSize({width:390,height:720});
+  await screen(page,'phone');
+  await page.locator('[data-open=keeperBones]').first().click();
+  await page.waitForFunction(()=>document.querySelector('#stage .large')?.naturalWidth>0);
+  await screen(page,'phoneModal');
+  assert.equal(errors.length,0);
+}finally{
+  console.log(errors.slice(0,5));
+  await browser.close();
+}

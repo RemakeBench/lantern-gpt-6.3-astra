@@ -1,0 +1,278 @@
+[
+  [
+    "lantern-l4-261221-boot01",
+    "e2wqzz1opxtwrn",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.006723688915371895,
+      "timeBilledMs": 71192,
+      "gpuAmount": 0.006723688915371895,
+      "diskAmount": 0
+    },
+    0.00711731012944822
+  ],
+  [
+    "lantern-l4-261221-boot02",
+    "qqfm1xzk7tw0d1",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.022916294808965176,
+      "timeBilledMs": 91197,
+      "gpuAmount": 0.02254592441022396,
+      "diskAmount": 0.00037037039874121547
+    },
+    0.02350206453323364
+  ],
+  [
+    "lantern-l4-261221-final01",
+    "95kaeyvthweu7b",
+    "NVIDIA GeForce RTX 5080",
+    {
+      "totalAmount": 1.7511493488564156,
+      "timeBilledMs": 15983259,
+      "gpuAmount": 1.7315197177231312,
+      "diskAmount": 0.01962963113328442
+    },
+    1.7555539832376552
+  ],
+  [
+    "lantern-l4-261221-look01",
+    "k9ops46et688vq",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.06400784122524783,
+      "timeBilledMs": 257410,
+      "gpuAmount": 0.06363747082650661,
+      "diskAmount": 0.00037037039874121547
+    },
+    0.0648369945522591
+  ],
+  [
+    "lantern-l4-261221-look02",
+    "a008lzidhsfh13",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.05913435126421973,
+      "timeBilledMs": 237697,
+      "gpuAmount": 0.058763980865478516,
+      "diskAmount": 0.00037037039874121547
+    },
+    0.05992458165914924
+  ],
+  [
+    "lantern-l4-261221-optics01",
+    "8fb96uvq7iav8t",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.02114763669669628,
+      "timeBilledMs": 85541,
+      "gpuAmount": 0.02114763669669628,
+      "diskAmount": 0
+    },
+    0.022039571041310276
+  ],
+  [
+    "lantern-l4-261221-optics02",
+    "u2twlo2uwzwl5j",
+    "NVIDIA GeForce RTX 5080",
+    {
+      "totalAmount": 0.007121183443814516,
+      "timeBilledMs": 65734,
+      "gpuAmount": 0.007121183443814516,
+      "diskAmount": 0
+    },
+    0.00755912519366653
+  ],
+  [
+    "lantern-l4-261221-optics03",
+    "qsrd6t852wvcp8",
+    "NVIDIA GeForce RTX 5080",
+    {
+      "totalAmount": 0.04897150053875521,
+      "timeBilledMs": 445207,
+      "gpuAmount": 0.04823075974127278,
+      "diskAmount": 0.0007407407974824309
+    },
+    0.04920643345629728
+  ],
+  [
+    "lantern-l4-261221-optics04",
+    "xlem32wmdum9b2",
+    "NVIDIA GeForce RTX 5090",
+    {
+      "totalAmount": 0.012598441913723946,
+      "timeBilledMs": 65731,
+      "gpuAmount": 0.012598441913723946,
+      "diskAmount": 0
+    },
+    0.013294075124926035
+  ],
+  [
+    "lantern-l4-261221-optics05",
+    "piwnf9h1ox0a68",
+    "NVIDIA GeForce RTX 5090",
+    {
+      "totalAmount": 0.024065353150945157,
+      "timeBilledMs": 123626,
+      "gpuAmount": 0.02369498275220394,
+      "diskAmount": 0.00037037039874121547
+    },
+    0.024449409163572168
+  ],
+  [
+    "lantern-l4-261221-profile01",
+    "y5mlg5oe36498e",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.056443831126671284,
+      "timeBilledMs": 226814,
+      "gpuAmount": 0.05607346072793007,
+      "diskAmount": 0.00037037039874121547
+    },
+    0.05718186182821239
+  ],
+  [
+    "lantern-l4-261221-profile02",
+    "zgxjt7adxasl5o",
+    "NVIDIA GeForce RTX 5080",
+    {
+      "totalAmount": 0.022619220602791756,
+      "timeBilledMs": 205374,
+      "gpuAmount": 0.02224885020405054,
+      "diskAmount": 0.00037037039874121547
+    },
+    0.02287863534057582
+  ],
+  [
+    "lantern-l4-261221-reel01",
+    "9rh4a17rgkk40z",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.07573062757728621,
+      "timeBilledMs": 304828,
+      "gpuAmount": 0.075360257178545,
+      "diskAmount": 0.00037037039874121547
+    },
+    0.07660532855863925
+  ],
+  [
+    "lantern-l4-261221-rooms01",
+    "1bzvohwxisipeg",
+    "NVIDIA GeForce RTX 5080",
+    {
+      "totalAmount": 0.013826258480548859,
+      "timeBilledMs": 127627,
+      "gpuAmount": 0.013826258480548859,
+      "diskAmount": 0
+    },
+    0.014354355983027707
+  ],
+  [
+    "lantern-l4-261221-rooms02",
+    "maw6qodlxzo1tl",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.006332742690574378,
+      "timeBilledMs": 63131,
+      "gpuAmount": 0.005962372291833162,
+      "diskAmount": 0.00037037039874121547
+    },
+    0.006337207752157141
+  ],
+  [
+    "lantern-l4-261221-rooms03",
+    "ceo5k71z8vndkn",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.016190089285373688,
+      "timeBilledMs": 65488,
+      "gpuAmount": 0.016190089285373688,
+      "diskAmount": 0
+    },
+    0.017104254695353684
+  ],
+  [
+    "lantern-l4-261221-rooms04",
+    "eyob1pn9hy5nf3",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.03915187175152823,
+      "timeBilledMs": 156869,
+      "gpuAmount": 0.03878150135278702,
+      "diskAmount": 0.00037037039874121547
+    },
+    0.039847277292366375
+  ],
+  [
+    "lantern-l4-261221-rooms05",
+    "lnw5dtitwwarfk",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.03196660632966086,
+      "timeBilledMs": 127805,
+      "gpuAmount": 0.03159623593091965,
+      "diskAmount": 0.00037037039874121547
+    },
+    0.03254825984998986
+  ],
+  [
+    "lantern-l4-261221-rooms06",
+    "hnu35yrlhume7h",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.031643208116292953,
+      "timeBilledMs": 127995,
+      "gpuAmount": 0.031643208116292953,
+      "diskAmount": 0
+    },
+    0.032612115560505125
+  ],
+  [
+    "lantern-l4-261221-rooms07",
+    "g1d1c31o8seer3",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.03170649707317352,
+      "timeBilledMs": 128251,
+      "gpuAmount": 0.03170649707317352,
+      "diskAmount": 0
+    },
+    0.03269148679062173
+  ],
+  [
+    "lantern-l4-261221-rooms08",
+    "4uy9lodxa3rnv9",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.03463339217705652,
+      "timeBilledMs": 138592,
+      "gpuAmount": 0.034263021778315306,
+      "diskAmount": 0.00037037039874121547
+    },
+    0.03521026694752551
+  ],
+  [
+    "lantern-l4-261221-rooms09",
+    "ya1jnj7gow3rnu",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.031307511671911925,
+      "timeBilledMs": 125139,
+      "gpuAmount": 0.03093714127317071,
+      "diskAmount": 0.00037037039874121547
+    },
+    0.031972946939998206
+  ],
+  [
+    "lantern-l4-261221-test01",
+    "7ckgef0j78lqvg",
+    "NVIDIA GeForce RTX 4090",
+    {
+      "totalAmount": 0.01876194216310978,
+      "timeBilledMs": 75891,
+      "gpuAmount": 0.01876194216310978,
+      "diskAmount": 0
+    },
+    0.01965587322084992
+  ]
+]

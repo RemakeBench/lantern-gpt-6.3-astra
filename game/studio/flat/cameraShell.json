@@ -1,0 +1,15 @@
+{
+  "id": "cameraShell",
+  "source": "higgsfield/cameraShell.png",
+  "sourceBytes": 30471020,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/cameraShell.webp",
+  "width": 2048,
+  "height": 2048,
+  "quality": 87,
+  "alpha": false,
+  "bytes": 488504
+}

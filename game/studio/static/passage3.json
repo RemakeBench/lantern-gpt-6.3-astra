@@ -1,0 +1,182 @@
+{
+  "name": "passage3",
+  "source": "higgsfield/passage3.glb",
+  "dest": "studio/payload/passage3.glb",
+  "role": "Transfer lockers",
+  "parts": "Raised cabinet frame, small doors, vent grilles, handles and a stowed pouch.",
+  "sourceBytes": 14747516,
+  "packedBytes": 3118604,
+  "yawDegrees": -90,
+  "yaw": -1.5707963267948966,
+  "orientationEvidence": "The yellow latch marks and dark handle insets face positive X in the source.",
+  "anchors": {},
+  "caveat": "One rigid mesh. Door lettering is in the supplied texture.",
+  "triangles": 33303,
+  "vertices": 44090,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_c61d6055-8dc3-41e1-afc7-3658ffc12029",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.14624,
+      -0.499756,
+      -0.282959
+    ],
+    "max": [
+      0.14624,
+      0.499756,
+      0.282959
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.29248,
+      0.999512,
+      0.565918
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.282959,
+      -0.499756,
+      -0.14624
+    ],
+    "max": [
+      0.282959,
+      0.499756,
+      0.14624
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.565918,
+      0.999512,
+      0.29248
+    ]
+  },
+  "uv": {
+    "min": [
+      0.00118,
+      0.00118
+    ],
+    "max": [
+      0.996068,
+      0.99882
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006188,
+  "textures": {
+    "color": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2887786,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 912632,
+      "bits": 8
+    },
+    "mr": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 3072862,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 810720,
+      "bits": 7
+    },
+    "normal": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 6997571,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 345172,
+      "bits": 8
+    }
+  },
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": true,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 81,
+  "colorQuality": 92,
+  "repaired": [],
+  "roll": 0,
+  "rollDegrees": 0
+}

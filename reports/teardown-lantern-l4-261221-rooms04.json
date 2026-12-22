@@ -1,0 +1,27 @@
+{
+  "name": "lantern-l4-261221-rooms04",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "cloud": "SECURE",
+  "pod": "eyob1pn9hy5nf3",
+  "watch": 59802,
+  "rate": 0.89,
+  "cap": 0.8953333333333333,
+  "start": 1797844804.345674,
+  "stop": 1797845700,
+  "finish": 1797844963.565553,
+  "proof": [
+    {
+      "utc": "2026-12-21T09:22:42Z",
+      "request": [
+        "rest DELETE -> 204"
+      ]
+    },
+    {
+      "utc": "2026-12-21T09:22:43Z",
+      "reGET": 404,
+      "relistTag": [],
+      "lanternNames": []
+    }
+  ],
+  "ceiling": 0.039847277292366375
+}

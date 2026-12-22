@@ -1,0 +1,15 @@
+{
+  "id": "flax",
+  "source": "higgsfield/flax.png",
+  "sourceBytes": 36295642,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/flax.webp",
+  "width": 1024,
+  "height": 1024,
+  "quality": 90,
+  "alpha": false,
+  "bytes": 314660
+}

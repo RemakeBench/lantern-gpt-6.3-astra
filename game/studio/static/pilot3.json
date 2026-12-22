@@ -1,0 +1,197 @@
+{
+  "name": "pilot3",
+  "source": "higgsfield/pilot3.glb",
+  "dest": "studio/payload/pilot3.glb",
+  "role": "Operations tablet",
+  "parts": "Raised bezel, recessed display, corner guards, side controls and orange thumb key.",
+  "sourceBytes": 14265504,
+  "packedBytes": 2796848,
+  "yawDegrees": -90,
+  "yaw": -1.5707963267948966,
+  "orientationEvidence": "Two wide triangles form the dark recessed LCD. The orange key projects to its right.",
+  "anchors": {
+    "screen": [
+      -0.0187,
+      -0.0186,
+      0.047
+    ],
+    "screenSize": [
+      0.604,
+      0.401
+    ],
+    "key": [
+      0.392,
+      0.052,
+      0.111
+    ]
+  },
+  "caveat": "The LCD surface is at Z = 0.04565. Place display content slightly ahead of the screen within the bezel.",
+  "triangles": 32781,
+  "vertices": 40529,
+  "meshCount": 1,
+  "transforms": [
+    {
+      "node": "tripo_node_ca5c7fef-ae94-4df1-9eb1-2d254212fe0e",
+      "world": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    }
+  ],
+  "attributes": {
+    "POSITION": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "NORMAL": {
+      "type": "Float32Array",
+      "normalized": false
+    },
+    "TANGENT": {
+      "type": "Int8Array",
+      "normalized": true
+    },
+    "TEXCOORD_0": {
+      "type": "Float32Array",
+      "normalized": false
+    }
+  },
+  "bounds": {
+    "min": [
+      -0.111084,
+      -0.320068,
+      -0.499756
+    ],
+    "max": [
+      0.111084,
+      0.320068,
+      0.499756
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.222168,
+      0.640137,
+      0.999512
+    ]
+  },
+  "facingBounds": {
+    "min": [
+      -0.499756,
+      -0.320068,
+      -0.111084
+    ],
+    "max": [
+      0.499756,
+      0.320068,
+      0.111084
+    ],
+    "center": [
+      0,
+      0,
+      0
+    ],
+    "size": [
+      0.999512,
+      0.640137,
+      0.222168
+    ]
+  },
+  "uv": {
+    "min": [
+      0.001061,
+      0.001051
+    ],
+    "max": [
+      0.987572,
+      0.998949
+    ]
+  },
+  "maxNormalError": 0,
+  "maxTangentError": 0.006313,
+  "textures": {
+    "color": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2762941,
+      "format": "jpeg",
+      "size": [
+        2048,
+        2048
+      ],
+      "bytes": 879835,
+      "bits": 8
+    },
+    "mr": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 2320789,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 564910,
+      "bits": 7
+    },
+    "normal": {
+      "source": [
+        4096,
+        4096
+      ],
+      "sourceBytes": 7523805,
+      "format": "webp",
+      "size": [
+        1024,
+        1024
+      ],
+      "bytes": 413478,
+      "bits": 8
+    }
+  },
+  "material": {
+    "baseColor": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "metallic": 1,
+    "roughness": 1,
+    "normalScale": 1,
+    "doubleSided": true,
+    "alphaMode": "OPAQUE",
+    "occlusion": false
+  },
+  "requiredExtensions": [
+    "EXT_meshopt_compression",
+    "EXT_texture_webp",
+    "KHR_mesh_quantization"
+  ],
+  "sourceDegenerates": 61,
+  "colorQuality": 92,
+  "repaired": [],
+  "roll": 0,
+  "rollDegrees": 0
+}

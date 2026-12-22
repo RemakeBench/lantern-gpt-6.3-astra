@@ -1,0 +1,15 @@
+{
+  "id": "ident",
+  "source": "higgsfield/ident.png",
+  "sourceBytes": 8095363,
+  "sourceSize": [
+    4992,
+    3328
+  ],
+  "path": "studio/payload/ident.webp",
+  "width": 4096,
+  "height": 512,
+  "quality": "lossless",
+  "alpha": true,
+  "bytes": 276322
+}

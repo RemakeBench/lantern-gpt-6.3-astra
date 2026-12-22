@@ -1,0 +1,15 @@
+{
+  "id": "liner",
+  "source": "higgsfield/liner.png",
+  "sourceBytes": 16572419,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/liner.webp",
+  "width": 2048,
+  "height": 2048,
+  "quality": 86,
+  "alpha": false,
+  "bytes": 130734
+}

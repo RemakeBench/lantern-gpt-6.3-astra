@@ -1,0 +1,15 @@
+{
+  "id": "control",
+  "source": "higgsfield/control.png",
+  "sourceBytes": 29015736,
+  "sourceSize": [
+    4096,
+    4096
+  ],
+  "path": "studio/payload/control.webp",
+  "width": 2048,
+  "height": 2048,
+  "quality": 92,
+  "alpha": false,
+  "bytes": 699846
+}

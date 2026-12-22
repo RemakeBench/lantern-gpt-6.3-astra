@@ -1,0 +1,15 @@
+{
+  "id": "visor",
+  "source": "higgsfield/visor.png",
+  "sourceBytes": 5633742,
+  "sourceSize": [
+    5440,
+    3060
+  ],
+  "path": "studio/payload/visor.webp",
+  "width": 2048,
+  "height": 1152,
+  "quality": "lossless",
+  "alpha": false,
+  "bytes": 622864
+}

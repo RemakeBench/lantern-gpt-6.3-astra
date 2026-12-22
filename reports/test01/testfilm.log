@@ -1,0 +1,85 @@
+Mon Dec 21 09:30:23 UTC 2026
+1728399e3ceb84273d9191e350d7ffb100ac40dbf5d3e85901c39d8fa1087efe  code.tgz
+optix8.tar.gz: OK
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+-- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.43") 
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE  
+-- Found CUDAToolkit: /usr/local/cuda/targets/x86_64-linux/include (found suitable version "12.8.93", minimum required is "12.2") 
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /root/l4/build
+[  4%] Generating lantern_trace.ptx
+[ 13%] Building CXX object CMakeFiles/lantern_film.dir/src/film.cpp.o
+[ 13%] Building CXX object CMakeFiles/lantern_audio.dir/src/audio.cpp.o
+[ 13%] Built target film_ptx
+[ 18%] Generating lantern_post.o
+[ 22%] Linking CXX executable lantern_audio
+[ 22%] Built target lantern_audio
+[ 27%] Linking CXX executable lantern_film
+[ 27%] Built target lantern_film
+[ 31%] Building CXX object CMakeFiles/lantern.dir/src/kit.cpp.o
+[ 36%] Building CXX object CMakeFiles/lantern.dir/src/scenes/choice.cpp.o
+[ 40%] Building CXX object CMakeFiles/lantern.dir/src/render_tests.cpp.o
+[ 45%] Building CXX object CMakeFiles/lantern.dir/src/main.cpp.o
+[ 50%] Building CXX object CMakeFiles/lantern.dir/src/scenes/cockpit.cpp.o
+[ 54%] Building CXX object CMakeFiles/lantern.dir/src/scenes/cupola.cpp.o
+[ 59%] Building CXX object CMakeFiles/lantern.dir/src/scenes/dispatch.cpp.o
+[ 63%] Building CXX object CMakeFiles/lantern.dir/src/scenes/garden.cpp.o
+[ 68%] Building CXX object CMakeFiles/lantern.dir/src/scenes/passage.cpp.o
+[ 72%] Building CXX object CMakeFiles/lantern.dir/src/scenes/plants.cpp.o
+[ 77%] Building CXX object CMakeFiles/lantern.dir/src/scenes/recorder.cpp.o
+[ 81%] Building CXX object CMakeFiles/lantern.dir/src/scenes/robot.cpp.o
+[ 86%] Building CXX object CMakeFiles/lantern.dir/src/scenes/station.cpp.o
+[ 90%] Building CXX object CMakeFiles/lantern.dir/src/scenes/suit.cpp.o
+[ 95%] Building CXX object CMakeFiles/lantern.dir/src/render_gpu.cpp.o
+[100%] Linking CXX executable lantern
+[100%] Built target lantern
+Mon Dec 21 09:30:36 UTC 2026
+FILM task=segment dry=0 out="/root/l4/testfilm" settings="source/src/film.settings" spp=2,3,2,2,2,2,2,2 batch=16 bounces=4 sky_spp=3 volume_steps=8 raw_mix=.01 animatic_spp=8 threads=8
+RUN "ffmpeg" "-hide_banner" "-loglevel" "warning" "-nostdin" "-nostats" "-xerror" "-y" "-filter_complex_threads" "8" "-f" "rawvideo" "-pix_fmt" "rgb24" "-video_size" "3840x2160" "-framerate" "30" "-i" "pipe:0" "-filter_complex" "[0:v]split=2[x][y];[x]scale=3840:2160:flags=lanczos+accurate_rnd:in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p,setsar=1[main];[y]scale=1920:1080:flags=lanczos+accurate_rnd:in_range=full:out_range=tv:out_color_matrix=bt709,format=yuv420p,setsar=1[hd]" "-map" "[main]" "-c:v" "libx264" "-preset" "fast" "-threads:v" "8" "-profile:v" "high" "-pix_fmt" "yuv420p" "-color_range" "tv" "-colorspace" "bt709" "-color_primaries" "bt709" "-color_trc" "bt709" "-g" "75" "-bf" "0" "-flags" "+cgop" "-x264-params" "open-gop=0" "-crf" "12" "-video_track_timescale" "30" "-movflags" "+faststart" "/root/l4/testfilm/.work-WN6jfG/0300-0302_4k.mp4" "-map" "[hd]" "-c:v" "libx264" "-preset" "fast" "-threads:v" "8" "-profile:v" "high" "-pix_fmt" "yuv420p" "-color_range" "tv" "-colorspace" "bt709" "-color_primaries" "bt709" "-color_trc" "bt709" "-g" "75" "-bf" "0" "-flags" "+cgop" "-x264-params" "open-gop=0" "-crf" "15" "-video_track_timescale" "30" "-movflags" "+faststart" "/root/l4/testfilm/.work-WN6jfG/0300-0302_1080p.mp4"
+RUN "/root/l4/build/lantern" "--out" "/root/l4/testfilm/.work-WN6jfG/stills" "--width" "3840" "--height" "2160" "--spp" "2" "--batch" "16" "--bounces" "4" "--sky-spp" "3" "--volume-steps" "8" "--raw-mix" ".01" "--first" "300" "--last" "300" "--pipe" "--every" "30"
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=21715 denoiser=HDR+albedo+normal width=3840 height=2160 startup=1.2331s
+FRAME frame=300 width=3840 height=2160 spp=2 bounces=4 clay=0 scene=0.0259 accel=0.1121 trace=0.6616 denoise=0.0265 post=0.0116 new_gas=855 moving=0 render=0.8377 total=0.8378
+COMPLETE frames=1 elapsed=2.0996
+RENDER first=300 last=300 count=1 spp=2 clay=0 elapsed=2.24449
+RUN "/root/l4/build/lantern" "--out" "/root/l4/testfilm/.work-WN6jfG/stills" "--width" "3840" "--height" "2160" "--spp" "3" "--batch" "16" "--bounces" "4" "--sky-spp" "3" "--volume-steps" "8" "--raw-mix" ".01" "--first" "301" "--last" "302" "--pipe" "--every" "30"
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=21715 denoiser=HDR+albedo+normal width=3840 height=2160 startup=0.2913s
+FRAME frame=301 width=3840 height=2160 spp=3 bounces=4 clay=0 scene=0.0834 accel=0.1548 trace=0.0760 denoise=0.0222 post=0.0118 new_gas=1256 moving=13582 render=0.3482 total=0.3484
+FRAME frame=302 width=3840 height=2160 spp=3 bounces=4 clay=0 scene=0.0730 accel=0.0090 trace=0.0732 denoise=0.0208 post=0.0141 new_gas=5 moving=13582 render=0.1901 total=0.3251
+COMPLETE frames=2 elapsed=1.0013
+RENDER first=301 last=302 count=2 spp=3 clay=0 elapsed=1.14086
+SEGMENT span=0300-0302 frames=3 elapsed=4.33936
+FILM_COMPLETE task=segment dry=0 elapsed=4.33977
+FILM task=segment dry=0 out="/root/l4/testfilm" settings="source/src/film.settings" spp=2,3,2,2,2,2,2,2 batch=16 bounces=4 sky_spp=3 volume_steps=8 raw_mix=.01 animatic_spp=8 threads=8
+REUSE span=0300-0302 elapsed=0.257788
+FILM_COMPLETE task=segment dry=0 elapsed=0.258162
+FILM task=audio dry=0 out="/root/l4/testfilm" settings="source/src/film.settings" spp=192,224,240,224,320,240,224,224 batch=16 bounces=4 sky_spp=3 volume_steps=8 raw_mix=.01 animatic_spp=8 threads=8
+RUN "/root/l4/build/lantern_audio" "/root/l4/testfilm/.work-SW9zjv/mix.wav"
+AUDIO input=-25.86 LUFS  gain=5.36 dB  deepest trim=-4.94 dB  ceiling trim=0.00 dB
+AUDIO pairs=3600000  stereo 48000 Hz PCM16  integrated=-20.55 LUFS  sample peak=-2.55 dBFS  4x peak=-2.52 dBTP  RMS=-24.14 dBFS  DC=-165.33,-180.85 dBFS
+AUDIO shot 1  RMS=-31.72 dBFS  peak=-15.51 dBFS  stereo correlation=0.85
+AUDIO shot 2  RMS=-23.79 dBFS  peak=-2.85 dBFS  stereo correlation=0.63
+AUDIO shot 3  RMS=-23.40 dBFS  peak=-2.84 dBFS  stereo correlation=0.63
+AUDIO shot 4  RMS=-23.85 dBFS  peak=-2.82 dBFS  stereo correlation=0.69
+AUDIO shot 5  RMS=-22.08 dBFS  peak=-2.77 dBFS  stereo correlation=0.55
+AUDIO shot 6  RMS=-23.36 dBFS  peak=-5.25 dBFS  stereo correlation=0.68
+AUDIO shot 7  RMS=-24.99 dBFS  peak=-2.55 dBFS  stereo correlation=0.76
+AUDIO shot 8  RMS=-26.89 dBFS  peak=-11.25 dBFS  stereo correlation=0.96
+AUDIO elapsed=2.82547
+FILM_COMPLETE task=audio dry=0 elapsed=2.82583
+CUDA device=0 name="NVIDIA GeForce RTX 4090" compute=8.9 vram_mib=24082 sm=128 runtime=12080 driver_api=13020
+DEVICE backend=OptiX sdk=80000 device=0 name="NVIDIA GeForce RTX 4090" sm=8.9 memory_mib=24082 free_mib=21715 denoiser=HDR+albedo+normal width=3840 height=2160 startup=0.3455s
+FRAME frame=1876 width=3840 height=2160 spp=224 bounces=4 clay=0 scene=0.1848 accel=0.1657 trace=4.0923 denoise=0.0228 post=0.0150 new_gas=1174 moving=754 render=4.4807 total=4.4808
+FRAME frame=2008 width=3840 height=2160 spp=224 bounces=4 clay=0 scene=0.1983 accel=0.0161 trace=4.0610 denoise=0.0210 post=0.0164 new_gas=14 moving=732 render=4.3128 total=4.3154
+COMPLETE frames=2 elapsed=9.4716
+Mon Dec 21 09:30:53 UTC 2026

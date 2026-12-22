@@ -1,0 +1,3113 @@
+{
+  "berth3": {
+    "name": "berth3",
+    "source": "higgsfield/berth3.glb",
+    "dest": "studio/payload/berth3.glb",
+    "role": "Dock A collar",
+    "parts": "Pressure tunnel, stepped collar, lamp housings and outer clamps.",
+    "sourceBytes": 21651176,
+    "packedBytes": 3901620,
+    "yawDegrees": -90,
+    "yaw": -1.5707963267948966,
+    "orientationEvidence": "The gold sign and the deep inner rim face positive X in the source.",
+    "anchors": {
+      "sign": [
+        0.008,
+        0.347,
+        0.24
+      ],
+      "innerBack": [
+        0,
+        0,
+        -0.129
+      ],
+      "innerRadius": 0.206,
+      "frontLip": [
+        0,
+        0,
+        0.329
+      ]
+    },
+    "caveat": "The tunnel has a closed back. Keep the contact plane in front of the lip.",
+    "triangles": 43495,
+    "vertices": 58732,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_fb300d78-53da-4296-b552-376f2a7f07d3",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.330322,
+        -0.49585,
+        -0.499756
+      ],
+      "max": [
+        0.330322,
+        0.49585,
+        0.499756
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.660645,
+        0.991699,
+        0.999512
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.499756,
+        -0.49585,
+        -0.330322
+      ],
+      "max": [
+        0.499756,
+        0.49585,
+        0.330322
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.999512,
+        0.991699,
+        0.660645
+      ]
+    },
+    "uv": {
+      "min": [
+        0.001668,
+        0.001668
+      ],
+      "max": [
+        0.994363,
+        0.998332
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006427,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 4041101,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 1120084,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2956441,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 734582,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 12276075,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 588018,
+        "bits": 8
+      }
+    },
+    "colorQuality": 89,
+    "repaired": [],
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 4,
+    "roll": 0,
+    "rollDegrees": 0
+  },
+  "bottle3": {
+    "name": "bottle3",
+    "source": "higgsfield/bottle3.glb",
+    "dest": "studio/payload/bottle3.glb",
+    "role": "Water pouch",
+    "parts": "Crimped pouch, folded foil body, neck and cap.",
+    "sourceBytes": 10577932,
+    "packedBytes": 1551348,
+    "rollDegrees": 0,
+    "roll": 0,
+    "yawDegrees": -90,
+    "yaw": -1.5707963267948966,
+    "orientationEvidence": "The blue water label faces positive X in the source.",
+    "anchors": {
+      "cap": [
+        0,
+        0.43,
+        0
+      ]
+    },
+    "caveat": "The pouch has depth. Center it on the loose-item collider.",
+    "triangles": 15080,
+    "vertices": 9739,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_3dab59c8-731d-42df-964d-32fdb76ab14b",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.12085,
+        -0.499756,
+        -0.317627
+      ],
+      "max": [
+        0.12085,
+        0.499756,
+        0.317627
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.241699,
+        0.999512,
+        0.635254
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.317627,
+        -0.499756,
+        -0.12085
+      ],
+      "max": [
+        0.317627,
+        0.499756,
+        0.12085
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.635254,
+        0.999512,
+        0.241699
+      ]
+    },
+    "uv": {
+      "min": [
+        0,
+        0
+      ],
+      "max": [
+        1,
+        1
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.005934,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 1776073,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 528815,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 1322199,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 410200,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 6945727,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 366340,
+        "bits": 8
+      }
+    },
+    "colorQuality": 92,
+    "repaired": [],
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": false,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 3
+  },
+  "console3": {
+    "name": "console3",
+    "source": "higgsfield/console3.glb",
+    "dest": "studio/payload/console3.glb",
+    "role": "Docking console",
+    "parts": "Recessed tube, bezel, grab loops, vent panels, switches and knobs.",
+    "sourceBytes": 12515196,
+    "packedBytes": 2162468,
+    "rollDegrees": 0,
+    "roll": 0,
+    "yawDegrees": -90,
+    "yaw": -1.5707963267948966,
+    "orientationEvidence": "The curved dark CRT and yellow switch face positive X in the source.",
+    "anchors": {
+      "screen": [
+        -0.006,
+        0.036,
+        0.387
+      ],
+      "screenSize": [
+        0.687,
+        0.365
+      ],
+      "key": [
+        -0.012,
+        -0.307,
+        0.405
+      ]
+    },
+    "caveat": "The forward surface of the convex glass reaches about Z = 0.383. A flat overlay needs clearance over the center.",
+    "triangles": 31010,
+    "vertices": 21310,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_853a870f-40e7-4ff0-bff9-95e8865f25c4",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.499756,
+        -0.386963,
+        -0.446533
+      ],
+      "max": [
+        0.499756,
+        0.386963,
+        0.446533
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.999512,
+        0.773926,
+        0.893066
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.446533,
+        -0.386963,
+        -0.499756
+      ],
+      "max": [
+        0.446533,
+        0.386963,
+        0.499756
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.893066,
+        0.773926,
+        0.999512
+      ]
+    },
+    "uv": {
+      "min": [
+        0,
+        0
+      ],
+      "max": [
+        1,
+        1
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006212,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2180256,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 831245,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 1939381,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 520496,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 7253902,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 276544,
+        "bits": 8
+      }
+    },
+    "colorQuality": 94,
+    "repaired": [],
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": false,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 6
+  },
+  "current3": {
+    "name": "current3",
+    "source": "higgsfield/current3.glb",
+    "dest": "studio/payload/current3.glb",
+    "role": "Avionics cabinet",
+    "parts": "Upright case, front card banks, connector blocks and vented sides.",
+    "sourceBytes": 14171596,
+    "packedBytes": 2597836,
+    "yawDegrees": -90,
+    "yaw": -1.5707963267948966,
+    "orientationEvidence": "The recessed sockets and gold tabs cluster on the positive X side.",
+    "anchors": {
+      "tabs": [
+        -0.019,
+        0.118,
+        0.169
+      ]
+    },
+    "caveat": "Deep case. Allow the back to sit in the wall cavity so the rail remains accessible.",
+    "triangles": 33515,
+    "vertices": 24577,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_9b46309f-b26d-48b5-bfde-3882107a353a",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.205811,
+        -0.499756,
+        -0.218994
+      ],
+      "max": [
+        0.205811,
+        0.499756,
+        0.218994
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.411621,
+        0.999512,
+        0.437988
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.218994,
+        -0.499756,
+        -0.205811
+      ],
+      "max": [
+        0.218994,
+        0.499756,
+        0.205811
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.437988,
+        0.999512,
+        0.411621
+      ]
+    },
+    "uv": {
+      "min": [
+        0,
+        0
+      ],
+      "max": [
+        1,
+        1
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006674,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 3086526,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 949018,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2364619,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 695390,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 7431122,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 342988,
+        "bits": 8
+      }
+    },
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": false,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 76,
+    "colorQuality": 92,
+    "repaired": [],
+    "roll": 0,
+    "rollDegrees": 0
+  },
+  "fuselage3": {
+    "name": "fuselage3",
+    "source": "higgsfield/fuselage3.glb",
+    "dest": "studio/payload/fuselage3.glb",
+    "role": "Vertical station spine",
+    "parts": "End collars, central frame, longitudinal rails, module banks and tanks.",
+    "sourceBytes": 26008440,
+    "packedBytes": 4151444,
+    "rollDegrees": 39.1,
+    "roll": 0.6824237375297828,
+    "yawDegrees": 0,
+    "yaw": 0,
+    "orientationEvidence": "The high end cap is toward positive X and Y. Rotate about Z to bring the long axis upright.",
+    "anchors": {
+      "axis": [
+        0,
+        1,
+        0
+      ]
+    },
+    "caveat": "The source mesh runs diagonally in XY. Apply the roll before aligning to the station axis.",
+    "triangles": 50579,
+    "vertices": 67858,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_4db1fb07-fea0-4ac6-b0dc-1249d2ba764c",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.423584,
+        -0.499756,
+        -0.125244
+      ],
+      "max": [
+        0.423584,
+        0.499756,
+        0.125244
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.847168,
+        0.999512,
+        0.250488
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.113413,
+        -0.604626,
+        -0.125244
+      ],
+      "max": [
+        0.13039,
+        0.616729,
+        0.125244
+      ],
+      "center": [
+        0.008489,
+        0.006051,
+        0
+      ],
+      "size": [
+        0.243803,
+        1.221355,
+        0.250488
+      ]
+    },
+    "uv": {
+      "min": [
+        0.001791,
+        0.001791
+      ],
+      "max": [
+        0.998082,
+        0.998209
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006427,
+    "textures": {
+      "color": {
+        "bits": 8,
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 4103636,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 985173
+      },
+      "mr": {
+        "bits": 6,
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 3350786,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 621178
+      },
+      "normal": {
+        "bits": 7,
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 15501948,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 869766
+      }
+    },
+    "colorQuality": 86,
+    "repaired": [],
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 12
+  },
+  "gate3": {
+    "name": "gate3",
+    "source": "higgsfield/gate3.glb",
+    "dest": "studio/payload/gate3.glb",
+    "role": "Hatch 05",
+    "parts": "Rounded pressure slab, projecting grab rail, center spindle socket and hinge pockets.",
+    "sourceBytes": 22402916,
+    "packedBytes": 3821864,
+    "yawDegrees": -90,
+    "yaw": -1.5707963267948966,
+    "orientationEvidence": "The protruding yellow handle is to the left of the front spindle.",
+    "anchors": {
+      "socket": [
+        0,
+        0,
+        0.132
+      ],
+      "rail": [
+        -0.315,
+        0,
+        0.17
+      ]
+    },
+    "caveat": "The crank is a separate asset. Mount its hub on the socket.",
+    "triangles": 35186,
+    "vertices": 42376,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_999e08b3-4d4c-4e47-a9f5-fe89ff2f465e",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.18335,
+        -0.499756,
+        -0.470459
+      ],
+      "max": [
+        0.18335,
+        0.499756,
+        0.470459
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.366699,
+        0.999512,
+        0.940918
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.470459,
+        -0.499756,
+        -0.18335
+      ],
+      "max": [
+        0.470459,
+        0.499756,
+        0.18335
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.940918,
+        0.999512,
+        0.366699
+      ]
+    },
+    "uv": {
+      "min": [
+        0.001356,
+        0.00459
+      ],
+      "max": [
+        0.998644,
+        0.998644
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006313,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 3494915,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 1179692,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 3161000,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 765762,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 14008110,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 846866,
+        "bits": 8
+      }
+    },
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 6,
+    "colorQuality": 92,
+    "repaired": [],
+    "roll": 0,
+    "rollDegrees": 0
+  },
+  "greens3": {
+    "name": "greens3",
+    "source": "higgsfield/greens3.glb",
+    "dest": "studio/payload/greens3.glb",
+    "role": "Hydroponic rack",
+    "parts": "Vertical supports, three growing trays, upper frame and canopy clusters.",
+    "sourceBytes": 17801952,
+    "packedBytes": 3929392,
+    "yawDegrees": -90,
+    "yaw": -1.5707963267948966,
+    "orientationEvidence": "The wide aisle face is parallel to the YZ plane. Both long sides have detail.",
+    "anchors": {},
+    "caveat": "Trays, supports and plants share a mesh. Avoid applying a global sway to the frame.",
+    "triangles": 42042,
+    "vertices": 60240,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_1d7845f4-4790-454a-a6bc-b3431724fad8",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.17749,
+        -0.499756,
+        -0.393799
+      ],
+      "max": [
+        0.17749,
+        0.499756,
+        0.393799
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.35498,
+        0.999512,
+        0.787598
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.393799,
+        -0.499756,
+        -0.17749
+      ],
+      "max": [
+        0.393799,
+        0.499756,
+        0.17749
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.787598,
+        0.999512,
+        0.35498
+      ]
+    },
+    "uv": {
+      "min": [
+        0.001571,
+        0.004431
+      ],
+      "max": [
+        0.998429,
+        0.998429
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006344,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 3715885,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 1329795,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2914119,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 783498,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 8748811,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 334930,
+        "bits": 8
+      }
+    },
+    "colorQuality": 91,
+    "repaired": [],
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 7,
+    "roll": 0,
+    "rollDegrees": 0
+  },
+  "halo3": {
+    "name": "halo3",
+    "source": "higgsfield/halo3.glb",
+    "dest": "studio/payload/halo3.glb",
+    "role": "Habitat ring",
+    "parts": "Outer panel belt, inner service deck, segmented rims and access bays.",
+    "sourceBytes": 21762192,
+    "packedBytes": 3933624,
+    "rollDegrees": 0,
+    "roll": 0,
+    "yawDegrees": 0,
+    "yaw": 0,
+    "orientationEvidence": "The aperture already points along +Z. No triangle intersects the axial centerline.",
+    "anchors": {
+      "clearRadius": 0.36714,
+      "horizontal": [
+        -0.39552,
+        0.39553
+      ],
+      "vertical": [
+        -0.39482,
+        0.39482
+      ]
+    },
+    "caveat": "Inner fittings reduce the guaranteed centered circular clearance to radius 0.367 in model units.",
+    "triangles": 44234,
+    "vertices": 67794,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_8d8fcebd-e0b8-4d3b-94b7-6ef48c8f41f4",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.499756,
+        -0.499756,
+        -0.101807
+      ],
+      "max": [
+        0.499756,
+        0.499756,
+        0.101807
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.999512,
+        0.999512,
+        0.203613
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.499756,
+        -0.499756,
+        -0.101807
+      ],
+      "max": [
+        0.499756,
+        0.499756,
+        0.101807
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.999512,
+        0.999512,
+        0.203613
+      ]
+    },
+    "uv": {
+      "min": [
+        0.00129,
+        0.00129
+      ],
+      "max": [
+        0.995894,
+        0.99871
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006427,
+    "textures": {
+      "color": {
+        "bits": 8,
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 4217760,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 1059440
+      },
+      "mr": {
+        "bits": 6,
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 3208055,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 603328
+      },
+      "normal": {
+        "bits": 7,
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 11362748,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 616152
+      }
+    },
+    "colorQuality": 88,
+    "repaired": [],
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 52
+  },
+  "harvest3": {
+    "name": "harvest3",
+    "source": "higgsfield/harvest3.glb",
+    "dest": "studio/payload/harvest3.glb",
+    "role": "Tomato plant",
+    "parts": "Planter, lower fittings, stalk, branches, leaves and fruit.",
+    "sourceBytes": 14622948,
+    "packedBytes": 2643920,
+    "yawDegrees": -66,
+    "yaw": -1.1519173063162575,
+    "orientationEvidence": "The planter has nearly radial symmetry. The azimuth is an estimate from its base normals.",
+    "anchors": {},
+    "caveat": "One rigid mesh. Use the upper vertices for sway and keep the pot stationary.",
+    "triangles": 31147,
+    "vertices": 24902,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_ba1a7e3c-14fd-48b6-a0fc-fa99d479546f",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.340088,
+        -0.499756,
+        -0.334717
+      ],
+      "max": [
+        0.340088,
+        0.499756,
+        0.334717
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.680176,
+        0.999512,
+        0.669434
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.32653,
+        -0.499756,
+        -0.311809
+      ],
+      "max": [
+        0.340435,
+        0.499756,
+        0.352892
+      ],
+      "center": [
+        0.006953,
+        0,
+        0.020541
+      ],
+      "size": [
+        0.666965,
+        0.999512,
+        0.664701
+      ]
+    },
+    "uv": {
+      "min": [
+        0,
+        0
+      ],
+      "max": [
+        1,
+        1
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006458,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2636391,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 931216,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2885774,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 713478,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 7828155,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 380992,
+        "bits": 8
+      }
+    },
+    "colorQuality": 92,
+    "repaired": [
+      5062,
+      11731
+    ],
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": false,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 2,
+    "roll": 0,
+    "rollDegrees": 0
+  },
+  "passage3": {
+    "name": "passage3",
+    "source": "higgsfield/passage3.glb",
+    "dest": "studio/payload/passage3.glb",
+    "role": "Transfer lockers",
+    "parts": "Raised cabinet frame, small doors, vent grilles, handles and a stowed pouch.",
+    "sourceBytes": 14747516,
+    "packedBytes": 3118604,
+    "yawDegrees": -90,
+    "yaw": -1.5707963267948966,
+    "orientationEvidence": "The yellow latch marks and dark handle insets face positive X in the source.",
+    "anchors": {},
+    "caveat": "One rigid mesh. Door lettering is in the supplied texture.",
+    "triangles": 33303,
+    "vertices": 44090,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_c61d6055-8dc3-41e1-afc7-3658ffc12029",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.14624,
+        -0.499756,
+        -0.282959
+      ],
+      "max": [
+        0.14624,
+        0.499756,
+        0.282959
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.29248,
+        0.999512,
+        0.565918
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.282959,
+        -0.499756,
+        -0.14624
+      ],
+      "max": [
+        0.282959,
+        0.499756,
+        0.14624
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.565918,
+        0.999512,
+        0.29248
+      ]
+    },
+    "uv": {
+      "min": [
+        0.00118,
+        0.00118
+      ],
+      "max": [
+        0.996068,
+        0.99882
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006188,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2887786,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 912632,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 3072862,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 810720,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 6997571,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 345172,
+        "bits": 8
+      }
+    },
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 81,
+    "colorQuality": 92,
+    "repaired": [],
+    "roll": 0,
+    "rollDegrees": 0
+  },
+  "pilot3": {
+    "name": "pilot3",
+    "source": "higgsfield/pilot3.glb",
+    "dest": "studio/payload/pilot3.glb",
+    "role": "Operations tablet",
+    "parts": "Raised bezel, recessed display, corner guards, side controls and orange thumb key.",
+    "sourceBytes": 14265504,
+    "packedBytes": 2796848,
+    "yawDegrees": -90,
+    "yaw": -1.5707963267948966,
+    "orientationEvidence": "Two wide triangles form the dark recessed LCD. The orange key projects to its right.",
+    "anchors": {
+      "screen": [
+        -0.0187,
+        -0.0186,
+        0.047
+      ],
+      "screenSize": [
+        0.604,
+        0.401
+      ],
+      "key": [
+        0.392,
+        0.052,
+        0.111
+      ]
+    },
+    "caveat": "The LCD surface is at Z = 0.04565. Place display content slightly ahead of the screen within the bezel.",
+    "triangles": 32781,
+    "vertices": 40529,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_ca5c7fef-ae94-4df1-9eb1-2d254212fe0e",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.111084,
+        -0.320068,
+        -0.499756
+      ],
+      "max": [
+        0.111084,
+        0.320068,
+        0.499756
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.222168,
+        0.640137,
+        0.999512
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.499756,
+        -0.320068,
+        -0.111084
+      ],
+      "max": [
+        0.499756,
+        0.320068,
+        0.111084
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.999512,
+        0.640137,
+        0.222168
+      ]
+    },
+    "uv": {
+      "min": [
+        0.001061,
+        0.001051
+      ],
+      "max": [
+        0.987572,
+        0.998949
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006313,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2762941,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 879835,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2320789,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 564910,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 7523805,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 413478,
+        "bits": 8
+      }
+    },
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 61,
+    "colorQuality": 92,
+    "repaired": [],
+    "roll": 0,
+    "rollDegrees": 0
+  },
+  "rib3": {
+    "name": "rib3",
+    "source": "higgsfield/rib3.glb",
+    "dest": "studio/payload/rib3.glb",
+    "role": "Transfer portal",
+    "parts": "Outer shell, recessed sill, vertical side panels, fittings and lamps.",
+    "sourceBytes": 12478364,
+    "packedBytes": 2266580,
+    "rollDegrees": 0,
+    "roll": 0,
+    "yawDegrees": -90,
+    "yaw": -1.5707963267948966,
+    "orientationEvidence": "A rotation from +X to +Z clears the axial centerline through the square opening.",
+    "anchors": {
+      "clearRadius": 0.32203,
+      "horizontal": [
+        -0.33058,
+        0.32203
+      ],
+      "vertical": [
+        -0.34399,
+        0.34146
+      ]
+    },
+    "caveat": "The opening is slightly off center. Allow clearance for the inner lip.",
+    "triangles": 18165,
+    "vertices": 22811,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_012eb13d-8bee-4fc3-90e9-df7ffb1f39fc",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.171143,
+        -0.488037,
+        -0.499756
+      ],
+      "max": [
+        0.171143,
+        0.488037,
+        0.499756
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.342285,
+        0.976074,
+        0.999512
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.499756,
+        -0.488037,
+        -0.171143
+      ],
+      "max": [
+        0.499756,
+        0.488037,
+        0.171143
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.999512,
+        0.976074,
+        0.342285
+      ]
+    },
+    "uv": {
+      "min": [
+        0.000936,
+        0.041542
+      ],
+      "max": [
+        0.999064,
+        0.999064
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006188,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2791970,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 861329,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2218801,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 518560,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 6535161,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 331228,
+        "bits": 8
+      }
+    },
+    "colorQuality": 92,
+    "repaired": [],
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 2
+  },
+  "salvage3": {
+    "name": "salvage3",
+    "source": "higgsfield/salvage3.glb",
+    "dest": "studio/payload/salvage3.glb",
+    "role": "Flight recorder",
+    "parts": "Orange case, end fittings, side hinge, projecting grip and five instrument lenses.",
+    "sourceBytes": 12966444,
+    "packedBytes": 2172980,
+    "yawDegrees": -90,
+    "yaw": -1.5707963267948966,
+    "orientationEvidence": "The handle is to the right. Five raised circular lens sockets form a row near the lower edge.",
+    "anchors": {
+      "grip": [
+        0.45,
+        0,
+        0.423
+      ],
+      "lenses": [
+        [
+          -0.321,
+          -0.129,
+          0.172
+        ],
+        [
+          -0.231,
+          -0.129,
+          0.172
+        ],
+        [
+          -0.143,
+          -0.129,
+          0.172
+        ],
+        [
+          -0.056,
+          -0.129,
+          0.172
+        ],
+        [
+          0.033,
+          -0.129,
+          0.172
+        ]
+      ],
+      "lensRadius": 0.024
+    },
+    "caveat": "Grip extends well beyond the lens plane. Align the grip and lenses independently. Latch levers are not separate nodes.",
+    "triangles": 34573,
+    "vertices": 22251,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_6795bffc-d063-43d9-9c3b-7ede80a2852c",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.473389,
+        -0.250732,
+        -0.499756
+      ],
+      "max": [
+        0.473389,
+        0.250244,
+        0.499756
+      ],
+      "center": [
+        0,
+        -0.000244,
+        0
+      ],
+      "size": [
+        0.946777,
+        0.500977,
+        0.999512
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.499756,
+        -0.250732,
+        -0.473389
+      ],
+      "max": [
+        0.499756,
+        0.250244,
+        0.473389
+      ],
+      "center": [
+        0,
+        -0.000244,
+        0
+      ],
+      "size": [
+        0.999512,
+        0.500977,
+        0.946777
+      ]
+    },
+    "uv": {
+      "min": [
+        0,
+        0
+      ],
+      "max": [
+        1,
+        1
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006458,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2513560,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 893099,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 1333747,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 362488,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 7900852,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 361436,
+        "bits": 8
+      }
+    },
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": false,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 24,
+    "colorQuality": 92,
+    "repaired": [],
+    "roll": 0,
+    "rollDegrees": 0
+  },
+  "stick3": {
+    "name": "stick3",
+    "source": "higgsfield/stick3.glb",
+    "dest": "studio/payload/stick3.glb",
+    "role": "Pilot control stick",
+    "parts": "Mounting flange, bellows, molded grip, red trigger and lamp.",
+    "sourceBytes": 17482860,
+    "packedBytes": 2901456,
+    "rollDegrees": 0,
+    "roll": 0,
+    "yawDegrees": -90,
+    "yaw": -1.5707963267948966,
+    "orientationEvidence": "The pale upper indicator faces positive X in the source. The trigger sits to its left.",
+    "anchors": {
+      "base": [
+        0.001,
+        -0.48,
+        0.024
+      ],
+      "grip": [
+        0.002,
+        0.053,
+        0.005
+      ],
+      "trigger": [
+        -0.072,
+        0.302,
+        -0.025
+      ],
+      "lamp": [
+        0.014,
+        0.477,
+        0.031
+      ]
+    },
+    "caveat": "The mounting flange is wider than the grip. Rotate around the base.",
+    "triangles": 22382,
+    "vertices": 24497,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_f41eb29c-55b6-4efc-a416-7b9e4a6c73e1",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.291748,
+        -0.499756,
+        -0.268311
+      ],
+      "max": [
+        0.291748,
+        0.499756,
+        0.268311
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.583496,
+        0.999512,
+        0.536621
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.268311,
+        -0.499756,
+        -0.291748
+      ],
+      "max": [
+        0.268311,
+        0.499756,
+        0.291748
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.536621,
+        0.999512,
+        0.583496
+      ]
+    },
+    "uv": {
+      "min": [
+        0.001254,
+        0.001254
+      ],
+      "max": [
+        0.997275,
+        0.998746
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006188,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2868705,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 964849,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2519107,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 732010,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 11076629,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 602942,
+        "bits": 8
+      }
+    },
+    "colorQuality": 92,
+    "repaired": [],
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 9
+  },
+  "towboat3": {
+    "name": "towboat3",
+    "source": "higgsfield/towboat3.glb",
+    "dest": "studio/payload/towboat3.glb",
+    "role": "Tug 9",
+    "parts": "Pressure pod, forward collar, canopy, reinforcing hoop and four aft engine bells.",
+    "sourceBytes": 20619860,
+    "packedBytes": 3690100,
+    "yawDegrees": -50,
+    "yaw": -0.8726646259971648,
+    "orientationEvidence": "The small forward collar sits below the cockpit. The four aft bells form two rows.",
+    "anchors": {
+      "nose": [
+        -0.035,
+        -0.158,
+        0.61
+      ],
+      "jets": [
+        [
+          -0.219,
+          -0.176,
+          -0.394
+        ],
+        [
+          -0.194,
+          0.275,
+          -0.41
+        ],
+        [
+          0.208,
+          -0.16,
+          -0.421
+        ],
+        [
+          0.209,
+          0.241,
+          -0.408
+        ]
+      ]
+    },
+    "caveat": "The tow axis is slightly inclined. The forward collar is below the box center.",
+    "triangles": 34855,
+    "vertices": 43650,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_85cf1292-cc3b-4861-b8fc-007d0d661ab6",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.499756,
+        -0.39624,
+        -0.499756
+      ],
+      "max": [
+        0.499756,
+        0.392334,
+        0.499756
+      ],
+      "center": [
+        0,
+        -0.001953,
+        0
+      ],
+      "size": [
+        0.999512,
+        0.788574,
+        0.999512
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.386839,
+        -0.39624,
+        -0.421607
+      ],
+      "max": [
+        0.359238,
+        0.392334,
+        0.619215
+      ],
+      "center": [
+        -0.0138,
+        -0.001953,
+        0.098804
+      ],
+      "size": [
+        0.746077,
+        0.788574,
+        1.040822
+      ]
+    },
+    "uv": {
+      "min": [
+        0.001629,
+        0.001629
+      ],
+      "max": [
+        0.998057,
+        0.998371
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006407,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 3662070,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 1201779,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2385536,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 746662,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 12789490,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 628424,
+        "bits": 8
+      }
+    },
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 2,
+    "colorQuality": 92,
+    "repaired": [],
+    "roll": 0,
+    "rollDegrees": 0
+  },
+  "wheel3": {
+    "name": "wheel3",
+    "source": "higgsfield/wheel3.glb",
+    "dest": "studio/payload/wheel3.glb",
+    "role": "Hatch crank",
+    "parts": "Hub, ring, radial spokes, grip bracket and offset handgrip.",
+    "sourceBytes": 18619044,
+    "packedBytes": 3480076,
+    "yawDegrees": -90,
+    "yaw": -1.5707963267948966,
+    "orientationEvidence": "The black grip projects toward positive X in the source. The spindle is below the box center.",
+    "anchors": {
+      "pivot": [
+        0,
+        -0.088,
+        -0.097
+      ],
+      "back": [
+        0,
+        -0.088,
+        -0.344
+      ],
+      "grip": [
+        0.02,
+        0.265,
+        0.31
+      ],
+      "outerRadius": 0.415
+    },
+    "caveat": "Use the spindle as the pivot. Centering on the full bounds produces an eccentric rotation.",
+    "triangles": 35194,
+    "vertices": 37138,
+    "meshCount": 1,
+    "transforms": [
+      {
+        "node": "tripo_node_41fe97be-d0c8-4b45-a65e-489e8ad021c2",
+        "world": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    ],
+    "attributes": {
+      "POSITION": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "NORMAL": {
+        "type": "Float32Array",
+        "normalized": false
+      },
+      "TANGENT": {
+        "type": "Int8Array",
+        "normalized": true
+      },
+      "TEXCOORD_0": {
+        "type": "Float32Array",
+        "normalized": false
+      }
+    },
+    "bounds": {
+      "min": [
+        -0.343994,
+        -0.499756,
+        -0.415771
+      ],
+      "max": [
+        0.343994,
+        0.499756,
+        0.415771
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.687988,
+        0.999512,
+        0.831543
+      ]
+    },
+    "facingBounds": {
+      "min": [
+        -0.415771,
+        -0.499756,
+        -0.343994
+      ],
+      "max": [
+        0.415771,
+        0.499756,
+        0.343994
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ],
+      "size": [
+        0.831543,
+        0.999512,
+        0.687988
+      ]
+    },
+    "uv": {
+      "min": [
+        0.001195,
+        0.003155
+      ],
+      "max": [
+        0.998805,
+        0.998805
+      ]
+    },
+    "maxNormalError": 0,
+    "maxTangentError": 0.006674,
+    "textures": {
+      "color": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 3281277,
+        "format": "jpeg",
+        "size": [
+          2048,
+          2048
+        ],
+        "bytes": 1239181,
+        "bits": 8
+      },
+      "mr": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 2612211,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 710954,
+        "bits": 7
+      },
+      "normal": {
+        "source": [
+          4096,
+          4096
+        ],
+        "sourceBytes": 11175195,
+        "format": "webp",
+        "size": [
+          1024,
+          1024
+        ],
+        "bytes": 627306,
+        "bits": 8
+      }
+    },
+    "material": {
+      "baseColor": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "metallic": 1,
+      "roughness": 1,
+      "normalScale": 1,
+      "doubleSided": true,
+      "alphaMode": "OPAQUE",
+      "occlusion": false
+    },
+    "requiredExtensions": [
+      "EXT_meshopt_compression",
+      "EXT_texture_webp",
+      "KHR_mesh_quantization"
+    ],
+    "sourceDegenerates": 65,
+    "colorQuality": 92,
+    "repaired": [],
+    "roll": 0,
+    "rollDegrees": 0
+  }
+}

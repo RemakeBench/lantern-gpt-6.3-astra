@@ -1,0 +1,3 @@
+fd93c6ab2d6f2070d580372d089c3e89ced3d68afa9a92da40456f57627aaaec  code.tgz
+cd0e122fcff3499f978a4b5c523e47cedbbb0d5596931bd54dbbb4f5d8744718  tests/lantern
+3fbcdb44d48c3142f19b1265e282701a89d94395a7882cefdd5b1536c3f46f7c  tests/lantern_trace.ptx

@@ -1,0 +1,15 @@
+{
+  "id": "crown",
+  "source": "higgsfield/crown.png",
+  "sourceBytes": 8174026,
+  "sourceSize": [
+    8192,
+    2048
+  ],
+  "path": "studio/payload/crown.webp",
+  "width": 2048,
+  "height": 512,
+  "quality": 96,
+  "alpha": false,
+  "bytes": 53792
+}

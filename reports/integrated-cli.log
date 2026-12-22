@@ -1,0 +1,45 @@
+-- Configuring done (0.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: .local/complete
+[  5%] Building CXX object CMakeFiles/lantern_audio.dir/src/audio.cpp.o
+[ 10%] Building CXX object CMakeFiles/lantern.dir/src/scenes/choice.cpp.o
+[ 15%] Building CXX object CMakeFiles/lantern.dir/src/scenes/garden.cpp.o
+[ 20%] Linking CXX executable lantern_audio
+[ 20%] Built target lantern_audio
+[ 25%] Building CXX object CMakeFiles/lantern_film.dir/src/film.cpp.o
+[ 30%] Linking CXX executable lantern
+[ 95%] Built target lantern
+[100%] Linking CXX executable lantern_film
+[100%] Built target lantern_film
+INVENTORY frame=1 meshes=870 vertices=444462 triangles=487216 instances=13326 expanded_triangles=8575208 materials=35 lights=3 beams=0 planet=1
+INVENTORY frame=147 meshes=870 vertices=444462 triangles=487216 instances=13326 expanded_triangles=8575208 materials=35 lights=3 beams=0 planet=1
+INVENTORY frame=300 meshes=870 vertices=444462 triangles=487216 instances=13326 expanded_triangles=8575208 materials=35 lights=3 beams=0 planet=1
+INVENTORY frame=301 meshes=1285 vertices=720340 triangles=831836 instances=15571 expanded_triangles=9379032 materials=82 lights=7 beams=0 planet=1
+INVENTORY frame=407 meshes=1287 vertices=722524 triangles=832904 instances=15571 expanded_triangles=9379212 materials=82 lights=7 beams=0 planet=1
+INVENTORY frame=600 meshes=1283 vertices=717436 triangles=830564 instances=15572 expanded_triangles=9378576 materials=83 lights=7 beams=0 planet=1
+INVENTORY frame=601 meshes=436 vertices=283502 triangles=360016 instances=9114 expanded_triangles=2692612 materials=55 lights=13 beams=5 planet=0
+INVENTORY frame=673 meshes=436 vertices=283502 triangles=360016 instances=9114 expanded_triangles=2692612 materials=55 lights=13 beams=5 planet=0
+INVENTORY frame=784 meshes=436 vertices=283502 triangles=360016 instances=9114 expanded_triangles=2692612 materials=55 lights=13 beams=5 planet=0
+INVENTORY frame=900 meshes=436 vertices=283502 triangles=360016 instances=9114 expanded_triangles=2692612 materials=55 lights=13 beams=5 planet=0
+INVENTORY frame=901 meshes=385 vertices=209822 triangles=250840 instances=11834 expanded_triangles=3242808 materials=48 lights=15 beams=1 planet=0
+INVENTORY frame=1120 meshes=385 vertices=209822 triangles=250840 instances=11834 expanded_triangles=3242808 materials=49 lights=15 beams=1 planet=0
+INVENTORY frame=1200 meshes=385 vertices=209822 triangles=250840 instances=11834 expanded_triangles=3242808 materials=48 lights=15 beams=1 planet=0
+INVENTORY frame=1201 meshes=772 vertices=1233260 triangles=2182908 instances=26836 expanded_triangles=77893432 materials=143 lights=33 beams=6 planet=1
+INVENTORY frame=1277 meshes=817 vertices=1313438 triangles=2308356 instances=26924 expanded_triangles=78029300 materials=164 lights=33 beams=6 planet=1
+INVENTORY frame=1338 meshes=817 vertices=1313438 triangles=2308356 instances=26924 expanded_triangles=78029300 materials=164 lights=34 beams=9 planet=1
+INVENTORY frame=1463 meshes=772 vertices=1233260 triangles=2182908 instances=26836 expanded_triangles=77893432 materials=143 lights=29 beams=3 planet=1
+INVENTORY frame=1533 meshes=774 vertices=1233416 triangles=2183212 instances=27012 expanded_triangles=77908952 materials=145 lights=29 beams=4 planet=1
+INVENTORY frame=1560 meshes=774 vertices=1233416 triangles=2183212 instances=26985 expanded_triangles=77906792 materials=145 lights=29 beams=3 planet=1
+INVENTORY frame=1561 meshes=1014 vertices=1289618 triangles=2245644 instances=10440 expanded_triangles=16705160 materials=158 lights=13 beams=2 planet=1
+INVENTORY frame=1636 meshes=1014 vertices=1289618 triangles=2245644 instances=10440 expanded_triangles=16705160 materials=158 lights=13 beams=2 planet=1
+INVENTORY frame=1773 meshes=1014 vertices=1289618 triangles=2245644 instances=10440 expanded_triangles=16705160 materials=158 lights=13 beams=2 planet=1
+INVENTORY frame=1860 meshes=1014 vertices=1289618 triangles=2245644 instances=10440 expanded_triangles=16705160 materials=158 lights=13 beams=2 planet=1
+INVENTORY frame=1861 meshes=1203 vertices=1497538 triangles=2525012 instances=10973 expanded_triangles=17095756 materials=204 lights=16 beams=2 planet=1
+INVENTORY frame=1910 meshes=1203 vertices=1497538 triangles=2525012 instances=10973 expanded_triangles=17095756 materials=204 lights=16 beams=2 planet=1
+INVENTORY frame=1969 meshes=1203 vertices=1497538 triangles=2525012 instances=10973 expanded_triangles=17095756 materials=204 lights=16 beams=2 planet=1
+INVENTORY frame=2008 meshes=1195 vertices=1495008 triangles=2523796 instances=10951 expanded_triangles=17088952 materials=203 lights=16 beams=2 planet=1
+INVENTORY frame=2040 meshes=1195 vertices=1495008 triangles=2523796 instances=10951 expanded_triangles=17088952 materials=203 lights=16 beams=2 planet=1
+INVENTORY frame=2041 meshes=1012 vertices=502978 triangles=558824 instances=14356 expanded_triangles=8929224 materials=38 lights=8 beams=8 planet=1
+INVENTORY frame=2157 meshes=1012 vertices=502978 triangles=558824 instances=14356 expanded_triangles=8929224 materials=38 lights=8 beams=8 planet=1
+INVENTORY frame=2250 meshes=1012 vertices=502978 triangles=558824 instances=14356 expanded_triangles=8929224 materials=38 lights=8 beams=8 planet=1
+COMPLETE frames=31 elapsed=1.3228

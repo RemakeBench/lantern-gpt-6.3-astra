@@ -1,0 +1,11 @@
+# Absolute frames start at 1. Eight entries follow the shot order in CONTINUITY.md.
+spp=192,224,240,224,320,240,224,224
+lookdev=147,407,673,1120,1463,1643,1910,2157
+profile=58,247,339,472,588,637,743,861,962,1116,1227,1356,1512,1595,1699,1832,1920,1983,2072,2203
+animatic-spp=8
+batch=16
+bounces=4
+sky-spp=3
+volume-steps=8
+raw-mix=.01
+threads=8
